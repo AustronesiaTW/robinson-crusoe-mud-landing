@@ -32,6 +32,11 @@
       "aria": "Get it on Google Play",
       "small": "GET IT ON",
       "big": "Google Play"
+    },
+    "web": {
+      "aria": "Play free in your browser",
+      "small": "No download",
+      "big": "Play in Browser"
     }
   },
   "features": {
@@ -207,7 +212,8 @@
         "heading": "9. This website",
         "paragraphs": [
           "The site uses no cookies, no analytics, no tracking pixels, no advertising, and no third-party scripts. Nothing you do here is recorded by us.",
-          "The site is served through GitHub Pages. As with any web host, GitHub's servers may record technical request information such as your IP address and browser user agent in order to deliver the page and protect the service. That processing is governed by GitHub's own privacy statement."
+          "The site is served through GitHub Pages. As with any web host, GitHub's servers may record technical request information such as your IP address and browser user agent in order to deliver the page and protect the service. That processing is governed by GitHub's own privacy statement.",
+          "This site also hosts a free browser version of the game at /play/. It keeps your saved game, voyage log, and settings only in your browser's local storage (localStorage) on this device; nothing is uploaded, and clearing this site's data in your browser deletes them. The browser version shows no ads and uses no analytics. Its story text, images, and game data are downloaded from this site, so the GitHub Pages request information described above also applies."
         ]
       },
       {

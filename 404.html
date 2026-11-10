@@ -5,6 +5,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
+<script>
+  // 網頁版遊戲的深層網址（例如 /play/game）在 GitHub Pages 會落到這裡；導回遊戲入口，排除 /play/ 本身以免迴圈
+  (function () {
+    var p = location.pathname;
+    if (p.indexOf('/play/') === 0 && p !== '/play/' && p !== '/play/index.html') location.replace('/play/');
+  })();
+</script>
 <title>This page has washed ashore elsewhere</title>
 <link rel="icon" type="image/png" href="https://robinson-crusoe.austronesia.tw/assets/favicon.png">
 <style>

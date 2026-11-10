@@ -32,6 +32,11 @@
       "aria": "Consíguelo en Google Play",
       "small": "CONSÍGUELO EN",
       "big": "Google Play"
+    },
+    "web": {
+      "aria": "Juega gratis en tu navegador",
+      "small": "Sin descargas",
+      "big": "Jugar en el navegador"
     }
   },
   "features": {
@@ -207,7 +212,8 @@
         "heading": "9. Este sitio web",
         "paragraphs": [
           "El sitio no utiliza cookies, análisis, píxeles de seguimiento, publicidad ni secuencias de comandos de terceros. Nada de lo que hagas aquí será registrado por nosotros.",
-          "El sitio se brinda a través de páginas de GitHub. Al igual que con cualquier proveedor de alojamiento web, los servidores de GitHub pueden registrar información de solicitud técnica, como su dirección IP y el agente de usuario del navegador, para entregar la página y proteger el servicio. Ese procesamiento se rige por la propia declaración de privacidad de GitHub."
+          "El sitio se brinda a través de páginas de GitHub. Al igual que con cualquier proveedor de alojamiento web, los servidores de GitHub pueden registrar información de solicitud técnica, como su dirección IP y el agente de usuario del navegador, para entregar la página y proteger el servicio. Ese procesamiento se rige por la propia declaración de privacidad de GitHub.",
+          "Este sitio también ofrece una versión gratuita del juego para navegador en /play/. Guarda tu partida, el diario de viaje y la configuración solo en el almacenamiento local de tu navegador (localStorage) en este dispositivo; no se sube nada, y al borrar los datos de este sitio en tu navegador se eliminan. La versión para navegador no muestra anuncios ni utiliza analíticas. Sus textos, imágenes y datos del juego se descargan de este sitio, por lo que también se aplica la información sobre las solicitudes a GitHub Pages descrita arriba."
         ]
       },
       {

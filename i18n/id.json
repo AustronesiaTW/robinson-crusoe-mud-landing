@@ -32,6 +32,11 @@
       "aria": "Unduh di Google Play",
       "small": "Unduh di",
       "big": "Google Play"
+    },
+    "web": {
+      "aria": "Main gratis di browser",
+      "small": "Tanpa unduhan",
+      "big": "Main di Browser"
     }
   },
   "features": {
@@ -207,7 +212,8 @@
         "heading": "9. Situs web ini",
         "paragraphs": [
           "Situs ini tidak menggunakan cookie, tidak ada analitik, tidak ada piksel pelacakan, tidak ada iklan, dan tidak ada skrip pihak ketiga. Tidak ada yang Anda lakukan di sini yang kami rekam.",
-          "Situs ini disajikan melalui Halaman GitHub. Seperti halnya host web mana pun, server GitHub dapat mencatat informasi permintaan teknis seperti alamat IP Anda dan agen pengguna browser untuk mengirimkan halaman dan melindungi layanan. Pemrosesan tersebut diatur oleh pernyataan privasi GitHub sendiri."
+          "Situs ini disajikan melalui Halaman GitHub. Seperti halnya host web mana pun, server GitHub dapat mencatat informasi permintaan teknis seperti alamat IP Anda dan agen pengguna browser untuk mengirimkan halaman dan melindungi layanan. Pemrosesan tersebut diatur oleh pernyataan privasi GitHub sendiri.",
+          "Situs ini juga menyediakan versi browser gratis dari game ini di /play/. Versi ini hanya menyimpan simpanan game, catatan pelayaran, dan pengaturan Anda di penyimpanan lokal browser (localStorage) pada perangkat ini; tidak ada yang diunggah, dan menghapus data situs ini di browser akan menghapusnya. Versi browser tidak menampilkan iklan dan tidak menggunakan analitik. Teks cerita, ilustrasi, dan data game diunduh dari situs ini, sehingga informasi tentang permintaan ke GitHub Pages yang dijelaskan di atas juga berlaku."
         ]
       },
       {

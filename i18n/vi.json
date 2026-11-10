@@ -32,6 +32,11 @@
       "aria": "Tải xuống trên Google Play",
       "small": "Tải xuống trên",
       "big": "Google Play"
+    },
+    "web": {
+      "aria": "Chơi miễn phí trên trình duyệt",
+      "small": "Không cần tải",
+      "big": "Chơi trên trình duyệt"
     }
   },
   "features": {
@@ -207,7 +212,8 @@
         "heading": "9. Trang web này",
         "paragraphs": [
           "Trang web không sử dụng cookie, không phân tích, không pixel theo dõi, không quảng cáo và không có tập lệnh của bên thứ ba. Không có gì bạn làm ở đây được ghi lại bởi chúng tôi.",
-          "Trang web được phục vụ thông qua Trang GitHub. Giống như bất kỳ máy chủ web nào, máy chủ của GitHub có thể ghi lại thông tin yêu cầu kỹ thuật như địa chỉ IP và tác nhân người dùng trình duyệt của bạn để phân phối trang và bảo vệ dịch vụ. Quá trình xử lý đó được điều chỉnh bởi tuyên bố về quyền riêng tư của GitHub."
+          "Trang web được phục vụ thông qua Trang GitHub. Giống như bất kỳ máy chủ web nào, máy chủ của GitHub có thể ghi lại thông tin yêu cầu kỹ thuật như địa chỉ IP và tác nhân người dùng trình duyệt của bạn để phân phối trang và bảo vệ dịch vụ. Quá trình xử lý đó được điều chỉnh bởi tuyên bố về quyền riêng tư của GitHub.",
+          "Trang web này còn cung cấp phiên bản trò chơi miễn phí chơi trên trình duyệt tại /play/. Phiên bản này chỉ lưu tiến trình, nhật ký hành trình và cài đặt của bạn trong bộ nhớ cục bộ của trình duyệt (localStorage) trên thiết bị này; không có gì được tải lên, và xóa dữ liệu của trang này trong trình duyệt sẽ xóa chúng. Phiên bản trình duyệt không hiển thị quảng cáo và không dùng công cụ phân tích. Văn bản, hình minh họa và dữ liệu trò chơi được tải từ trang này, vì vậy thông tin về yêu cầu tới GitHub Pages nêu trên cũng được áp dụng."
         ]
       },
       {
