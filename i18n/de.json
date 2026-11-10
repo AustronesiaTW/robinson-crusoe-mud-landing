@@ -32,6 +32,11 @@
       "aria": "herunterladen Bei Google Play herunterladen",
       "small": "Laden bei",
       "big": "Google Play"
+    },
+    "web": {
+      "aria": "Kostenlos im Browser spielen",
+      "small": "Ohne Download",
+      "big": "Im Browser spielen"
     }
   },
   "features": {
@@ -207,7 +212,8 @@
         "heading": "9. Diese Website",
         "paragraphs": [
           "Die Website verwendet keine Cookies, keine Analysen, keine Tracking-Pixel, keine Werbung und keine Skripte von Drittanbietern. Nichts, was Sie hier tun, wird von uns aufgezeichnet.",
-          "Die Website wird über GitHub Pages bereitgestellt. Wie bei jedem Webhost können die Server von GitHub technische Anfrageinformationen wie Ihre IP-Adresse und Ihren Browser-Benutzeragenten aufzeichnen, um die Seite bereitzustellen und den Dienst zu schützen. Diese Verarbeitung unterliegt der eigenen Datenschutzerklärung von GitHub."
+          "Die Website wird über GitHub Pages bereitgestellt. Wie bei jedem Webhost können die Server von GitHub technische Anfrageinformationen wie Ihre IP-Adresse und Ihren Browser-Benutzeragenten aufzeichnen, um die Seite bereitzustellen und den Dienst zu schützen. Diese Verarbeitung unterliegt der eigenen Datenschutzerklärung von GitHub.",
+          "Diese Website bietet außerdem eine kostenlose Browserversion des Spiels unter /play/ an. Sie speichert deinen Spielstand, dein Reisetagebuch und deine Einstellungen nur im lokalen Speicher deines Browsers (localStorage) auf diesem Gerät; nichts wird hochgeladen, und das Löschen der Daten dieser Website in deinem Browser entfernt sie. Die Browserversion zeigt keine Werbung und verwendet keine Analysedienste. Texte, Bilder und Spieldaten werden von dieser Website geladen, daher gelten auch die oben beschriebenen Angaben zu Anfragen an GitHub Pages."
         ]
       },
       {
