@@ -1,0 +1,68 @@
+# 由主專案 landing/.github/ 經 subtree 同步而來；請在主專案修改
+name: Deploy Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  WEB_RELEASE_TAG: ${{ vars.WEB_RELEASE_TAG }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Require a web release tag
+        run: test -n "$WEB_RELEASE_TAG" || { echo 'Set the WEB_RELEASE_TAG repository variable' >&2; exit 1; }
+
+      - name: Copy landing
+        run: rsync -a --exclude .git --exclude .github --exclude README.md ./ "$RUNNER_TEMP/site/"
+
+      - name: Download and unpack the web build
+        run: |
+          gh release download "$WEB_RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern 'robinson-crusoe-web-*.zip' --dir "$RUNNER_TEMP/dl"
+          count=$(find "$RUNNER_TEMP/dl" -name 'robinson-crusoe-web-*.zip' | wc -l)
+          test "$count" -eq 1 || { echo "expected exactly one web zip, found $count" >&2; exit 1; }
+          mkdir -p "$RUNNER_TEMP/site/play"
+          unzip -q "$RUNNER_TEMP"/dl/robinson-crusoe-web-*.zip -d "$RUNNER_TEMP/site/play"
+
+      - name: Verify assembled site
+        run: |
+          for f in 404.html app-ads.txt play/index.html; do
+            test -f "$RUNNER_TEMP/site/$f" || { echo "missing $f" >&2; exit 1; }
+          done
+          grep -Eq '<base[^>]*href="/play/"' "$RUNNER_TEMP/site/play/index.html" || { echo 'play/index.html must use <base href="/play/">' >&2; exit 1; }
+
+      - name: Set up Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
