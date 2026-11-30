@@ -118,10 +118,10 @@
   },
   "privacy": {
     "title": "Política de privacidade",
-    "metaDescription": "Política de privacidade para Robinson Crusoe: The Castaway's Journal — o progresso do jogo permanece no seu dispositivo; anúncios premiados opcionais são entregues por um provedor de publicidade terceirizado.",
+    "metaDescription": "Política de privacidade para Robinson Crusoe: The Castaway's Journal — o progresso do jogo permanece no seu dispositivo; o Google Mobile Ads pode processar dados do dispositivo e do aplicativo para anúncios premiados e anúncios de abertura do app; o Firebase Analytics coleta estatísticas de uso somente se você permitir.",
     "backLabel": "Voltar para casa",
     "lastUpdatedLabel": "Última atualização",
-    "intro": "Em resumo: não mantemos contas de jogo nem um servidor próprio de progresso, e seus dados salvos permanecem no dispositivo. O jogo usa o Google Mobile Ads para anúncios com recompensa opcionais. O SDK pode coletar e compartilhar automaticamente dados do dispositivo e do aplicativo para publicidade, análise, medição e prevenção de fraude, inclusive quando você não assiste a um anúncio. Veja abaixo os detalhes e controles.",
+    "intro": "Em resumo: não mantemos contas de jogo nem um servidor próprio de progresso, e seus dados salvos permanecem no dispositivo. O jogo usa o Google Mobile Ads para anúncios com recompensa e anúncios de abertura do app. O SDK pode coletar e compartilhar automaticamente dados do dispositivo e do aplicativo para publicidade, análise, medição e prevenção de fraude, inclusive quando você não assiste a um anúncio. Se você permitir, o jogo também envia estatísticas de uso pelo Firebase Analytics (nunca seus dados salvos), e você pode desativar isso a qualquer momento no menu do jogo. Veja abaixo os detalhes e controles.",
     "sections": [
       {
         "heading": "1. Quem cobre esta apólice",
@@ -152,14 +152,14 @@
         "bullets": [
           "Jogo salvo: seu capítulo atual, resistência, recursos, conteúdo da mochila e as escolhas que você fez na corrida atual",
           "Registro de viagem: um registro de corridas concluídas — pontuação, nota, final, duração, capítulos concluídos e recursos finais",
-          "Configurações: suas preferências, como o idioma da interface e se há dicas no jogo são mostrados"
+          "Configurações: suas preferências, como o idioma da interface, se há dicas no jogo são mostrados e se você permite a análise"
         ]
       },
       {
-        "heading": "4. Publicidade premiada",
+        "heading": "4. Publicidade",
         "paragraphs": [
-          "O jogo é gratuito e é financiado por publicidade premiada. Os anúncios nunca são forçados a você e nunca interrompem a história: um anúncio é reproduzido apenas quando você opta ativamente por assisti-lo em troca de um benefício no jogo – atualmente, revivendo após o término do jogo e restaurando a resistência extra. Não há banners nem anúncios intersticiais. Você pode terminar o jogo inteiro sem assistir a um único anúncio.",
-          "Os anúncios com recompensa são fornecidos por {adProvider}, um serviço de publicidade de terceiros. O SDK pode coletar, processar e compartilhar automaticamente os dados a seguir para publicidade, análise, medição e prevenção de fraude, inclusive quando você não assiste a anúncios:"
+          "O jogo é gratuito e é financiado por publicidade. Os anúncios premiados são reproduzidos apenas quando você opta ativamente por assisti-los em troca de um benefício no jogo – atualmente, revivendo após o término do jogo e restaurando a resistência extra. Além disso, um anúncio de abertura do app pode aparecer quando você inicia o jogo ou volta a ele do segundo plano, no máximo uma vez a cada 4 horas. Não há banners nem anúncios intersticiais. Você pode terminar o jogo inteiro sem assistir a um único anúncio premiado.",
+          "Os anúncios são fornecidos por {adProvider}, um serviço de publicidade de terceiros. O SDK pode coletar, processar e compartilhar automaticamente os dados a seguir para publicidade, análise, medição e prevenção de fraude, inclusive quando você não assiste a anúncios:"
         ],
         "bullets": [
           "O identificador de publicidade do seu dispositivo — um identificador que pode ser redefinido e usado para limitar anúncios repetidos e medir o desempenho dos anúncios",
@@ -173,6 +173,7 @@
         "heading": "5. O que recebemos e o que nunca fazemos",
         "paragraphs": [
           "O aplicativo não envia seus dados salvos, diário de viagem ou perfil de jogador criado pelo aplicativo para servidores operados por nós. O Google pode nos fornecer relatórios agregados de publicidade. O Google e parceiros de publicidade podem processar dados do SDK conforme os termos de privacidade aplicáveis; as funções e os usos dependem do serviço e da configuração.",
+          "Se você escolher Permitir quando o jogo perguntar pela primeira vez, ou ativar a análise mais tarde no menu do jogo, o aplicativo usa o Firebase Analytics do Google para coletar estatísticas de uso que nos ajudam a entender a retenção de jogadores e a melhorar o jogo. Isso inclui um ID de instância do app, interações com o app (como primeira abertura, início de sessão e visualizações de tela), localização aproximada derivada do seu endereço IP, e a versão do app e o modelo do dispositivo. Seus dados salvos e seu diário de viagem nunca são enviados. A análise não coleta o ID de publicidade, e suas configurações de consentimento relacionadas a anúncios ficam negadas por padrão. Se você escolher Não, obrigado, ou ainda não tiver respondido, a coleta permanece desativada. Os dados de análise em nível de usuário são mantidos por no máximo 2 meses.",
           "Não combinamos dados do SDK de publicidade com seus dados salvos ou diário de viagem. Esses registros do jogo permanecem no dispositivo e não são enviados pela lógica do jogo.",
           "O Google explica aqui como os dados são usados quando aplicativos de terceiros utilizam os serviços do Google:"
         ],
@@ -198,7 +199,7 @@
         "heading": "7. Acesso à rede",
         "paragraphs": [
           "Todos os textos da história, traduções, imagens e dados do jogo são agrupados dentro do aplicativo e carregados do armazenamento local. O aplicativo não baixa conteúdo do jogo e não entra em contato com nenhum servidor operado por nós – nós não operamos nenhum.",
-          "O aplicativo não tem um servidor de progresso do jogo. O Google Mobile Ads e a UMP são inicializados quando o aplicativo é aberto e podem fazer solicitações de rede para gerenciar consentimento, exibir anúncios, medir resultados e prevenir fraude; o processamento de dados não se limita ao momento em que um anúncio é assistido."
+          "O aplicativo não tem um servidor de progresso do jogo. O Google Mobile Ads e a UMP são inicializados quando o aplicativo é aberto e podem fazer solicitações de rede para gerenciar consentimento, exibir anúncios, medir resultados e prevenir fraude; o processamento de dados não se limita ao momento em que um anúncio é assistido. Se você permitir a análise, o Firebase Analytics também envia estatísticas de uso."
         ]
       },
       {
@@ -229,7 +230,7 @@
         "paragraphs": [
           "As leis de privacidade, como o GDPR e o CCPA, dão a você o direito de acessar, corrigir, exportar ou excluir dados pessoais mantidos sobre você, de retirar o consentimento e de se opor à venda ou compartilhamento de seus dados.",
           "Não mantemos contas de jogadores nem perfis de jogo em servidores. O Google e, conforme a entrega dos anúncios, seus parceiros processam dados do SDK de publicidade; não os combinamos com seus dados salvos localmente.",
-          "Para consultar dados de publicidade e os direitos de privacidade disponíveis, use os recursos do Google indicados na seção 5 e os controles de publicidade do dispositivo. As opções de privacidade da UMP ficam no menu do jogo quando o serviço exige esse acesso. O endereço de contato publicado precisa estar ativo antes do lançamento para que você possa enviar perguntas ou solicitações."
+          "Para consultar dados de publicidade e os direitos de privacidade disponíveis, use os recursos do Google indicados na seção 5 e os controles de publicidade do dispositivo. As opções de privacidade da UMP ficam no menu do jogo quando o serviço exige esse acesso. O endereço de contato publicado precisa estar ativo antes do lançamento para que você possa enviar perguntas ou solicitações. Você pode desativar a análise a qualquer momento no menu do jogo."
         ]
       },
       {

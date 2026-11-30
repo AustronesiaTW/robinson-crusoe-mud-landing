@@ -118,10 +118,10 @@
   },
   "privacy": {
     "title": "Politique de confidentialité",
-    "metaDescription": "Politique de confidentialité de Robinson Crusoé : Le Journal du naufragé — votre progression dans le jeu reste sur votre appareil ; les annonces avec récompense facultatives sont diffusées par un fournisseur de publicité tiers.",
+    "metaDescription": "Politique de confidentialité de Robinson Crusoé : Le Journal du naufragé — votre progression dans le jeu reste sur votre appareil ; Google Mobile Ads peut traiter des données sur l’appareil et l’application pour les publicités avec récompense et les publicités d’ouverture d’application ; Firebase Analytics ne collecte des statistiques d’utilisation que si vous l’autorisez.",
     "backLabel": "Retour à l'accueil",
     "lastUpdatedLabel": "Dernière mise à jour",
-    "intro": "En bref : nous ne gérons ni comptes de jeu ni serveur de progression, et vos sauvegardes restent sur votre appareil. Le jeu utilise Google Mobile Ads pour proposer des publicités avec récompense facultatives. Son SDK peut collecter et partager automatiquement des données sur l’appareil et l’application à des fins publicitaires, d’analyse, de mesure et de prévention de la fraude, même lorsque vous ne regardez pas de publicité. Vous trouverez les détails et les moyens de contrôle ci-dessous.",
+    "intro": "En bref : nous ne gérons ni comptes de jeu ni serveur de progression, et vos sauvegardes restent sur votre appareil. Le jeu utilise Google Mobile Ads pour proposer des publicités avec récompense et des publicités d’ouverture d’application. Son SDK peut collecter et partager automatiquement des données sur l’appareil et l’application à des fins publicitaires, d’analyse, de mesure et de prévention de la fraude, même lorsque vous ne regardez pas de publicité. Si vous l’autorisez, le jeu envoie aussi des statistiques d’utilisation via Firebase Analytics (jamais vos sauvegardes), et vous pouvez le désactiver à tout moment dans le menu du jeu. Vous trouverez les détails et les moyens de contrôle ci-dessous.",
     "sections": [
       {
         "heading": "1. Qui est couvert par cette police",
@@ -152,14 +152,14 @@
         "bullets": [
           "Partie enregistrée : votre chapitre actuel, votre endurance, vos ressources, le contenu de votre sac à dos et les choix que vous avez faits lors de la partie en cours.",
           "Journal de voyage : un enregistrement des parties terminées : score, note, fin, durée, chapitres terminés et ressources finales.",
-          "Paramètres : vos préférences, telles que la langue de l'interface et l'affichage des astuces dans le jeu."
+          "Paramètres : vos préférences, telles que la langue de l'interface, l'affichage des astuces dans le jeu et l'autorisation de l'analyse."
         ]
       },
       {
-        "heading": "4. Publicité avec récompense",
+        "heading": "4. Publicité",
         "paragraphs": [
-          "Le jeu est gratuit et est financé par de la publicité avec récompense. Les publicités ne vous sont jamais imposées et n’interrompent jamais l’histoire : une publicité n’est diffusée que lorsque vous choisissez activement d’en regarder une en échange d’un avantage dans le jeu – actuellement, elle revient après la fin d’une partie et restaure une endurance supplémentaire. Il n'y a pas de bannières publicitaires ni d'annonces interstitielles. Vous pouvez terminer le jeu en entier sans regarder une seule publicité.",
-          "Les publicités avec récompense sont fournies par {adProvider}, un service publicitaire tiers. Son SDK peut collecter, traiter et partager automatiquement les données suivantes à des fins publicitaires, d’analyse, de mesure et de prévention de la fraude, même si vous ne regardez aucune publicité :"
+          "Le jeu est gratuit et est financé par de la publicité. Les publicités avec récompense ne sont diffusées que lorsque vous choisissez activement d’en regarder une en échange d’un avantage dans le jeu – actuellement, elle revient après la fin d’une partie et restaure une endurance supplémentaire. En outre, une publicité d’ouverture d’application peut apparaître lorsque vous lancez le jeu ou y revenez depuis l’arrière-plan, au maximum une fois toutes les 4 heures. Il n'y a pas de bannières publicitaires ni d'annonces interstitielles. Vous pouvez terminer le jeu en entier sans regarder une seule publicité avec récompense.",
+          "Les publicités sont fournies par {adProvider}, un service publicitaire tiers. Son SDK peut collecter, traiter et partager automatiquement les données suivantes à des fins publicitaires, d’analyse, de mesure et de prévention de la fraude, même si vous ne regardez aucune publicité :"
         ],
         "bullets": [
           "L’identifiant publicitaire de votre appareil, un identifiant réinitialisable pouvant servir à limiter les annonces répétées et à mesurer leurs performances",
@@ -173,6 +173,7 @@
         "heading": "5. Ce que nous recevons et ce que nous ne faisons jamais",
         "paragraphs": [
           "L’application n’envoie ni vos sauvegardes, ni votre journal de voyage, ni un profil de joueur créé par l’application à un serveur que nous exploitons. Google peut nous fournir des rapports publicitaires agrégés. Google et ses partenaires publicitaires peuvent traiter les données du SDK selon leurs conditions de confidentialité applicables ; leurs rôles et usages dépendent du service et de sa configuration.",
+          "Si vous choisissez Autoriser lors de la première demande du jeu, ou activez plus tard l’analyse dans le menu du jeu, l’application utilise Firebase Analytics de Google pour collecter des statistiques d’utilisation qui nous aident à comprendre la fidélisation des joueurs et à améliorer le jeu. Cela comprend un identifiant d’instance de l’application, les interactions avec l’application (comme la première ouverture, le début de session et les vues d’écran), une position approximative déduite de votre adresse IP, ainsi que la version de l’application et le modèle de l’appareil. Vos sauvegardes et votre journal de voyage ne sont jamais envoyés. L’analyse ne collecte pas l’identifiant publicitaire, et ses paramètres de consentement liés à la publicité sont refusés par défaut. Si vous choisissez Non merci, ou n’avez pas encore répondu, la collecte reste désactivée. Les données d’analyse au niveau de l’utilisateur sont conservées 2 mois au maximum.",
           "Nous ne combinons pas les données du SDK publicitaire avec vos sauvegardes ni votre journal de voyage. Ces données de jeu restent sur votre appareil et ne sont pas envoyées par la logique du jeu.",
           "Google explique ici l’utilisation des données lorsque des applications tierces utilisent ses services :"
         ],
@@ -198,7 +199,7 @@
         "heading": "7. Accès au réseau",
         "paragraphs": [
           "Tous les textes de l'histoire, les traductions, les images et les données du jeu sont regroupés dans l'application et chargés à partir du stockage local. L'application ne télécharge pas le contenu du jeu et ne contacte aucun serveur que nous exploitons - nous n'en exploitons aucun.",
-          "L’application ne possède pas de serveur de progression. Google Mobile Ads et UMP sont initialisés au démarrage de l’application et peuvent effectuer des requêtes réseau pour gérer le consentement, diffuser les publicités, mesurer les résultats et prévenir la fraude ; le traitement des données ne se limite pas au moment où une publicité est regardée."
+          "L’application ne possède pas de serveur de progression. Google Mobile Ads et UMP sont initialisés au démarrage de l’application et peuvent effectuer des requêtes réseau pour gérer le consentement, diffuser les publicités, mesurer les résultats et prévenir la fraude ; le traitement des données ne se limite pas au moment où une publicité est regardée. Si vous autorisez l’analyse, Firebase Analytics envoie aussi des statistiques d’utilisation."
         ]
       },
       {
@@ -229,7 +230,7 @@
         "paragraphs": [
           "Les lois sur la confidentialité telles que le RGPD et le CCPA vous donnent le droit d'accéder, de corriger, d'exporter ou de supprimer les données personnelles vous concernant, de retirer votre consentement et de vous opposer à la vente ou au partage de vos données.",
           "Nous ne gérons ni comptes de joueurs ni profils de jeu côté serveur. Google et, selon la diffusion des annonces, ses partenaires traitent les données du SDK publicitaire ; nous ne les associons pas à votre sauvegarde locale.",
-          "Pour les données publicitaires et les droits applicables, consultez les ressources Google liées à la section 5 et les commandes publicitaires de votre appareil. Les options de confidentialité UMP sont accessibles depuis le menu du jeu lorsque le service l’exige. Notre adresse de contact publiée devra être active avant le lancement afin que vous puissiez nous adresser vos questions ou demandes."
+          "Pour les données publicitaires et les droits applicables, consultez les ressources Google liées à la section 5 et les commandes publicitaires de votre appareil. Les options de confidentialité UMP sont accessibles depuis le menu du jeu lorsque le service l’exige. Notre adresse de contact publiée devra être active avant le lancement afin que vous puissiez nous adresser vos questions ou demandes. Vous pouvez désactiver l’analyse à tout moment dans le menu du jeu."
         ]
       },
       {

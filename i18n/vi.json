@@ -118,10 +118,10 @@
   },
   "privacy": {
     "title": "Chính sách bảo mật",
-    "metaDescription": "Chính sách quyền riêng tư dành cho Robinson Crusoe: The Castaway's Journal — tiến trình trò chơi của bạn vẫn được lưu trên thiết bị của bạn; quảng cáo có tặng thưởng tùy chọn được phân phối bởi nhà cung cấp quảng cáo bên thứ ba.",
+    "metaDescription": "Chính sách quyền riêng tư dành cho Robinson Crusoe: The Castaway's Journal — tiến trình trò chơi của bạn vẫn được lưu trên thiết bị của bạn; Google Mobile Ads có thể xử lý dữ liệu thiết bị và ứng dụng cho quảng cáo có tặng thưởng và quảng cáo khi mở ứng dụng; Firebase Analytics chỉ thu thập thống kê sử dụng nếu bạn cho phép.",
     "backLabel": "Trở về nhà",
     "lastUpdatedLabel": "Cập nhật lần cuối",
-    "intro": "Tóm lại: chúng tôi không vận hành tài khoản trò chơi hoặc máy chủ lưu tiến trình; dữ liệu đã lưu vẫn ở trên thiết bị của bạn. Trò chơi dùng Google Mobile Ads cho quảng cáo có thưởng tùy chọn. SDK này có thể tự động thu thập và chia sẻ dữ liệu thiết bị và ứng dụng để quảng cáo, phân tích, đo lường và chống gian lận, kể cả khi bạn không xem quảng cáo. Chi tiết và cách kiểm soát được trình bày bên dưới.",
+    "intro": "Tóm lại: chúng tôi không vận hành tài khoản trò chơi hoặc máy chủ lưu tiến trình; dữ liệu đã lưu vẫn ở trên thiết bị của bạn. Trò chơi dùng Google Mobile Ads cho quảng cáo có thưởng và quảng cáo khi mở ứng dụng. SDK này có thể tự động thu thập và chia sẻ dữ liệu thiết bị và ứng dụng để quảng cáo, phân tích, đo lường và chống gian lận, kể cả khi bạn không xem quảng cáo. Nếu bạn cho phép, trò chơi cũng gửi thống kê sử dụng qua Firebase Analytics (không bao giờ gồm dữ liệu đã lưu của bạn), và bạn có thể tắt bất cứ lúc nào trong menu trò chơi. Chi tiết và cách kiểm soát được trình bày bên dưới.",
     "sections": [
       {
         "heading": "1. Chính sách này áp dụng cho ai",
@@ -152,14 +152,14 @@
         "bullets": [
           "Trò chơi đã lưu: chương hiện tại, thể lực, tài nguyên, nội dung trong ba lô và những lựa chọn bạn đã thực hiện trong lần chạy hiện tại",
           "Nhật ký hành trình: bản ghi các lần chạy đã hoàn thành - điểm số, điểm, kết thúc, thời lượng, các chương đã hoàn thành và tài nguyên cuối cùng",
-          "Cài đặt: tùy chọn của bạn, chẳng hạn như ngôn ngữ giao diện và liệu các gợi ý trong trò chơi có được hiển thị hay không"
+          "Cài đặt: tùy chọn của bạn, chẳng hạn như ngôn ngữ giao diện, liệu các gợi ý trong trò chơi có được hiển thị hay không và liệu bạn có cho phép phân tích hay không"
         ]
       },
       {
-        "heading": "4. Quảng cáo có tặng thưởng",
+        "heading": "4. Quảng cáo",
         "paragraphs": [
-          "Trò chơi này miễn phí và được tài trợ bởi quảng cáo có tặng thưởng. Quảng cáo không bao giờ bị ép buộc đối với bạn và không bao giờ làm gián đoạn câu chuyện: quảng cáo chỉ phát khi bạn chủ động chọn xem một quảng cáo để đổi lấy lợi ích trong trò chơi — hiện tại, quảng cáo sẽ phục hồi sau khi trò chơi kết thúc và khôi phục thêm thể lực. Không có quảng cáo biểu ngữ và không có quảng cáo xen kẽ. Bạn có thể hoàn thành toàn bộ trò chơi mà không cần xem một quảng cáo nào.",
-          "Quảng cáo có thưởng do dịch vụ quảng cáo bên thứ ba {adProvider} cung cấp. SDK có thể tự động thu thập, xử lý và chia sẻ các dữ liệu sau để quảng cáo, phân tích, đo lường và chống gian lận, kể cả khi bạn không xem quảng cáo:"
+          "Trò chơi này miễn phí và được tài trợ bởi quảng cáo. Quảng cáo có tặng thưởng chỉ phát khi bạn chủ động chọn xem để đổi lấy lợi ích trong trò chơi — hiện tại, quảng cáo sẽ phục hồi sau khi trò chơi kết thúc và khôi phục thêm thể lực. Ngoài ra, một quảng cáo khi mở ứng dụng có thể xuất hiện khi bạn khởi động trò chơi hoặc quay lại từ chế độ nền, tối đa 4 giờ một lần. Không có quảng cáo biểu ngữ và không có quảng cáo xen kẽ. Bạn có thể hoàn thành toàn bộ trò chơi mà không cần xem một quảng cáo có tặng thưởng nào.",
+          "Quảng cáo do dịch vụ quảng cáo bên thứ ba {adProvider} cung cấp. SDK có thể tự động thu thập, xử lý và chia sẻ các dữ liệu sau để quảng cáo, phân tích, đo lường và chống gian lận, kể cả khi bạn không xem quảng cáo:"
         ],
         "bullets": [
           "Mã nhận dạng quảng cáo của thiết bị — mã có thể đặt lại, được dùng để giới hạn quảng cáo lặp lại và đo lường hiệu quả quảng cáo",
@@ -173,6 +173,7 @@
         "heading": "5. Những gì chúng ta nhận được và những gì chúng ta không bao giờ làm",
         "paragraphs": [
           "Ứng dụng không gửi dữ liệu đã lưu, nhật ký hành trình hoặc hồ sơ người chơi do ứng dụng tạo đến máy chủ do chúng tôi vận hành. Google có thể cung cấp cho chúng tôi báo cáo quảng cáo tổng hợp. Google và đối tác quảng cáo có thể xử lý dữ liệu SDK theo điều khoản quyền riêng tư áp dụng; vai trò và mục đích tùy thuộc dịch vụ và cấu hình.",
+          "Nếu bạn chọn Cho phép khi trò chơi hỏi lần đầu, hoặc sau đó bật phân tích trong menu trò chơi, ứng dụng sẽ dùng Firebase Analytics của Google để thu thập thống kê sử dụng giúp chúng tôi hiểu mức độ giữ chân người chơi và cải thiện trò chơi. Dữ liệu gồm ID phiên bản ứng dụng, tương tác trong ứng dụng (như lần mở đầu tiên, bắt đầu phiên và lượt xem màn hình), vị trí gần đúng suy ra từ địa chỉ IP của bạn, cùng phiên bản ứng dụng và kiểu thiết bị. Dữ liệu đã lưu và nhật ký hành trình của bạn không bao giờ được gửi đi. Phân tích không thu thập ID quảng cáo, và các cài đặt đồng ý liên quan đến quảng cáo mặc định là từ chối. Nếu bạn chọn Không, cảm ơn hoặc chưa trả lời, việc thu thập vẫn tắt. Dữ liệu phân tích cấp người dùng được lưu giữ tối đa 2 tháng.",
           "Chúng tôi không kết hợp dữ liệu SDK quảng cáo với dữ liệu đã lưu hoặc nhật ký hành trình của bạn. Những hồ sơ trò chơi này vẫn ở trên thiết bị và logic trò chơi không tải chúng lên.",
           "Google giải thích cách dữ liệu được sử dụng khi ứng dụng bên thứ ba dùng dịch vụ Google tại đây:"
         ],
@@ -198,7 +199,7 @@
         "heading": "7. Truy cập mạng",
         "paragraphs": [
           "Tất cả văn bản câu chuyện, bản dịch, hình ảnh và dữ liệu trò chơi đều được gói bên trong ứng dụng và được tải từ bộ nhớ cục bộ. Ứng dụng không tải xuống nội dung trò chơi và không liên hệ với bất kỳ máy chủ nào do chúng tôi vận hành - chúng tôi không vận hành.",
-          "Ứng dụng không có máy chủ lưu tiến trình trò chơi. Google Mobile Ads và UMP được khởi tạo khi ứng dụng bắt đầu và có thể gửi yêu cầu mạng để quản lý sự đồng ý, phân phối quảng cáo, đo lường và chống gian lận; việc xử lý dữ liệu không chỉ diễn ra khi bạn xem quảng cáo."
+          "Ứng dụng không có máy chủ lưu tiến trình trò chơi. Google Mobile Ads và UMP được khởi tạo khi ứng dụng bắt đầu và có thể gửi yêu cầu mạng để quản lý sự đồng ý, phân phối quảng cáo, đo lường và chống gian lận; việc xử lý dữ liệu không chỉ diễn ra khi bạn xem quảng cáo. Nếu bạn cho phép phân tích, Firebase Analytics cũng gửi thống kê sử dụng."
         ]
       },
       {
@@ -229,7 +230,7 @@
         "paragraphs": [
           "Các luật về quyền riêng tư như GDPR và CCPA cung cấp cho bạn quyền truy cập, chỉnh sửa, xuất hoặc xóa dữ liệu cá nhân được lưu giữ về bạn, rút ​​lại sự đồng ý và phản đối việc bán hoặc chia sẻ dữ liệu của bạn.",
           "Chúng tôi không duy trì tài khoản người chơi hoặc hồ sơ trò chơi trên máy chủ. Google và, tùy cách phân phối quảng cáo, các đối tác của Google xử lý dữ liệu SDK quảng cáo; chúng tôi không kết hợp dữ liệu đó với trò chơi đã lưu trên thiết bị.",
-          "Để tìm hiểu về dữ liệu quảng cáo và các quyền riêng tư hiện có, hãy dùng tài nguyên của Google được liên kết ở phần 5 và các tùy chọn quảng cáo trên thiết bị. Có thể mở lựa chọn quyền riêng tư UMP từ menu trò chơi khi dịch vụ yêu cầu lối truy cập đó. Địa chỉ liên hệ được công bố phải hoạt động trước khi phát hành để bạn có thể gửi câu hỏi hoặc yêu cầu."
+          "Để tìm hiểu về dữ liệu quảng cáo và các quyền riêng tư hiện có, hãy dùng tài nguyên của Google được liên kết ở phần 5 và các tùy chọn quảng cáo trên thiết bị. Có thể mở lựa chọn quyền riêng tư UMP từ menu trò chơi khi dịch vụ yêu cầu lối truy cập đó. Địa chỉ liên hệ được công bố phải hoạt động trước khi phát hành để bạn có thể gửi câu hỏi hoặc yêu cầu. Bạn có thể tắt phân tích bất cứ lúc nào trong menu trò chơi."
         ]
       },
       {

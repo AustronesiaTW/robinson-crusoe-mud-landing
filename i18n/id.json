@@ -118,10 +118,10 @@
   },
   "privacy": {
     "title": "Kebijakan Privasi",
-    "metaDescription": "Kebijakan privasi untuk Robinson Crusoe: The Castaway's Journal — kemajuan game Anda tetap ada di perangkat Anda; iklan reward opsional ditayangkan oleh penyedia periklanan pihak ketiga.",
+    "metaDescription": "Kebijakan privasi untuk Robinson Crusoe: The Castaway's Journal — kemajuan game Anda tetap ada di perangkat Anda; Google Mobile Ads dapat memproses data perangkat dan aplikasi untuk iklan reward dan iklan pembuka aplikasi; Firebase Analytics hanya mengumpulkan statistik penggunaan jika Anda mengizinkannya.",
     "backLabel": "Kembali ke rumah",
     "lastUpdatedLabel": "Terakhir diperbarui",
-    "intro": "Singkatnya: kami tidak mengoperasikan akun game atau server progres game, dan data game tersimpan tetap ada di perangkat Anda. Game ini menggunakan Google Mobile Ads untuk iklan berhadiah opsional. SDK-nya dapat secara otomatis mengumpulkan dan membagikan data perangkat dan aplikasi untuk iklan, analitik, pengukuran, dan pencegahan penipuan, termasuk saat Anda tidak menonton iklan. Detail dan kontrol tersedia di bawah.",
+    "intro": "Singkatnya: kami tidak mengoperasikan akun game atau server progres game, dan data game tersimpan tetap ada di perangkat Anda. Game ini menggunakan Google Mobile Ads untuk iklan berhadiah dan iklan pembuka aplikasi. SDK-nya dapat secara otomatis mengumpulkan dan membagikan data perangkat dan aplikasi untuk iklan, analitik, pengukuran, dan pencegahan penipuan, termasuk saat Anda tidak menonton iklan. Jika Anda mengizinkan, game ini juga mengirim statistik penggunaan melalui Firebase Analytics (tidak pernah data game tersimpan Anda), dan Anda dapat mematikannya kapan saja di menu game. Detail dan kontrol tersedia di bawah.",
     "sections": [
       {
         "heading": "1. Siapa yang dicakup dalam kebijakan ini",
@@ -152,14 +152,14 @@
         "bullets": [
           "Permainan tersimpan: bab Anda saat ini, stamina, sumber daya, isi ransel, dan pilihan yang telah Anda buat dalam perjalanan saat ini",
           "Log perjalanan: catatan perjalanan yang telah diselesaikan — skor, tingkatan, akhir, durasi, bab yang diselesaikan, dan sumber daya akhir",
-          "Pengaturan: preferensi Anda, seperti bahasa antarmuka dan apakah petunjuk dalam game ditampilkan"
+          "Pengaturan: preferensi Anda, seperti bahasa antarmuka, apakah petunjuk dalam game ditampilkan, dan apakah Anda mengizinkan analitik"
         ]
       },
       {
-        "heading": "4. Iklan berhadiah",
+        "heading": "4. Iklan",
         "paragraphs": [
-          "Game ini gratis dan didanai oleh iklan berhadiah. Iklan tidak pernah dipaksakan kepada Anda dan tidak pernah mengganggu cerita: iklan hanya diputar ketika Anda secara aktif memilih untuk menontonnya dengan imbalan keuntungan dalam game — saat ini, muncul kembali setelah permainan selesai dan memulihkan stamina ekstra. Tidak ada iklan banner dan tidak ada iklan interstisial. Anda dapat menyelesaikan seluruh permainan tanpa menonton satu iklan pun.",
-          "Iklan berhadiah disediakan oleh {adProvider}, layanan iklan pihak ketiga. SDK-nya dapat secara otomatis mengumpulkan, memproses, dan membagikan data berikut untuk iklan, analitik, pengukuran, dan pencegahan penipuan, termasuk saat Anda tidak menonton iklan:"
+          "Game ini gratis dan didanai oleh iklan. Iklan berhadiah hanya diputar ketika Anda secara aktif memilih untuk menontonnya dengan imbalan keuntungan dalam game — saat ini, muncul kembali setelah permainan selesai dan memulihkan stamina ekstra. Selain itu, iklan pembuka aplikasi dapat muncul saat Anda membuka game atau kembali dari latar belakang, paling banyak sekali setiap 4 jam. Tidak ada iklan banner dan tidak ada iklan interstisial. Anda dapat menyelesaikan seluruh permainan tanpa menonton satu iklan berhadiah pun.",
+          "Iklan disediakan oleh {adProvider}, layanan iklan pihak ketiga. SDK-nya dapat secara otomatis mengumpulkan, memproses, dan membagikan data berikut untuk iklan, analitik, pengukuran, dan pencegahan penipuan, termasuk saat Anda tidak menonton iklan:"
         ],
         "bullets": [
           "ID iklan perangkat Anda — pengenal yang dapat direset dan dapat digunakan untuk membatasi iklan berulang serta mengukur kinerja iklan",
@@ -173,6 +173,7 @@
         "heading": "5. Apa yang kita terima, dan apa yang tidak pernah kita lakukan",
         "paragraphs": [
           "Aplikasi tidak mengirim data tersimpan, jurnal perjalanan, atau profil pemain yang dibuat aplikasi ke server yang kami operasikan. Google dapat memberikan laporan iklan agregat kepada kami. Google dan mitra iklan dapat memproses data SDK sesuai ketentuan privasi yang berlaku; peran dan penggunaannya bergantung pada layanan dan konfigurasi.",
+          "Jika Anda memilih Izinkan saat game pertama kali menanyakan, atau kemudian mengaktifkan analitik di menu game, aplikasi menggunakan Firebase Analytics milik Google untuk mengumpulkan statistik penggunaan yang membantu kami memahami retensi pemain dan meningkatkan game. Ini mencakup ID instance aplikasi, interaksi aplikasi (seperti pembukaan pertama, awal sesi, dan tampilan layar), perkiraan lokasi dari alamat IP Anda, serta versi aplikasi dan model perangkat. Data game tersimpan dan jurnal perjalanan Anda tidak pernah dikirim. Analitik tidak mengumpulkan ID iklan, dan pengaturan persetujuan terkait iklannya secara default ditolak. Jika Anda memilih Tidak, terima kasih, atau belum menjawab, pengumpulan tetap nonaktif. Data analitik tingkat pengguna disimpan paling lama 2 bulan.",
           "Kami tidak menggabungkan data SDK iklan dengan data tersimpan atau jurnal perjalanan Anda. Catatan game tersebut tetap ada di perangkat dan tidak diunggah oleh logika game.",
           "Google menjelaskan penggunaan data saat aplikasi pihak ketiga menggunakan layanan Google di:"
         ],
@@ -198,7 +199,7 @@
         "heading": "7. Akses jaringan",
         "paragraphs": [
           "Semua teks cerita, terjemahan, gambar, dan data game digabungkan di dalam aplikasi dan dimuat dari penyimpanan lokal. Aplikasi ini tidak mengunduh konten game, dan tidak menghubungi server mana pun yang kami operasikan — kami tidak mengoperasikan apa pun.",
-          "Aplikasi tidak memiliki server progres game. Google Mobile Ads dan UMP diinisialisasi saat aplikasi dimulai dan dapat membuat permintaan jaringan untuk mengelola persetujuan, menayangkan iklan, melakukan pengukuran, dan mencegah penipuan; pemrosesan data tidak hanya terjadi saat iklan ditonton."
+          "Aplikasi tidak memiliki server progres game. Google Mobile Ads dan UMP diinisialisasi saat aplikasi dimulai dan dapat membuat permintaan jaringan untuk mengelola persetujuan, menayangkan iklan, melakukan pengukuran, dan mencegah penipuan; pemrosesan data tidak hanya terjadi saat iklan ditonton. Jika Anda mengizinkan analitik, Firebase Analytics juga mengirim statistik penggunaan."
         ]
       },
       {
@@ -229,7 +230,7 @@
         "paragraphs": [
           "Undang-undang privasi seperti GDPR dan CCPA memberi Anda hak untuk mengakses, mengoreksi, mengekspor, atau menghapus data pribadi yang disimpan tentang Anda, untuk membatalkan persetujuan, dan menolak data Anda dijual atau dibagikan.",
           "Kami tidak memiliki akun pemain atau profil game di server. Google dan, bergantung pada penayangan iklan, mitranya memproses data SDK iklan; kami tidak menggabungkannya dengan data tersimpan lokal Anda.",
-          "Untuk data iklan dan hak privasi yang tersedia, gunakan sumber privasi Google yang ditautkan di bagian 5 serta kontrol iklan pada perangkat Anda. Pilihan privasi UMP tersedia dari menu game saat layanan mewajibkan titik akses tersebut. Alamat kontak yang kami publikasikan harus aktif sebelum peluncuran agar Anda dapat mengirim pertanyaan atau permintaan."
+          "Untuk data iklan dan hak privasi yang tersedia, gunakan sumber privasi Google yang ditautkan di bagian 5 serta kontrol iklan pada perangkat Anda. Pilihan privasi UMP tersedia dari menu game saat layanan mewajibkan titik akses tersebut. Alamat kontak yang kami publikasikan harus aktif sebelum peluncuran agar Anda dapat mengirim pertanyaan atau permintaan. Anda dapat mematikan analitik kapan saja di menu game."
         ]
       },
       {
