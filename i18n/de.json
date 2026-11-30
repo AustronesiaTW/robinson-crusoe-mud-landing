@@ -118,10 +118,10 @@
   },
   "privacy": {
     "title": "Datenschutzrichtlinie",
-    "metaDescription": "Datenschutzrichtlinie für Robinson Crusoe: The Castaway's Journal – Ihr Spielfortschritt bleibt auf Ihrem Gerät; Optionale belohnte Anzeigen werden von einem Drittanbieter für Werbung bereitgestellt.",
+    "metaDescription": "Datenschutzrichtlinie für Robinson Crusoe: The Castaway's Journal – Ihr Spielfortschritt bleibt auf Ihrem Gerät; Google Mobile Ads kann Geräte- und App-Daten für belohnte Anzeigen und App-Open-Anzeigen verarbeiten; Firebase Analytics erfasst Nutzungsstatistiken nur, wenn Sie es erlauben.",
     "backLabel": "Zurück zur Startseite",
     "lastUpdatedLabel": "Letzte Aktualisierung",
-    "intro": "Kurz gesagt: Wir betreiben weder Spielkonten noch einen Server für Spielfortschritte, und Ihr Spielstand bleibt auf Ihrem Gerät. Das Spiel verwendet Google Mobile Ads für optionale Prämienanzeigen. Das SDK kann Geräte- und App-Daten automatisch für Werbung, Analysen und Erfolgsmessung sowie Betrugsprävention erfassen und weitergeben, auch wenn Sie keine Anzeige ansehen. Einzelheiten und Steuerungsmöglichkeiten finden Sie unten.",
+    "intro": "Kurz gesagt: Wir betreiben weder Spielkonten noch einen Server für Spielfortschritte, und Ihr Spielstand bleibt auf Ihrem Gerät. Das Spiel verwendet Google Mobile Ads für Prämienanzeigen und App-Open-Anzeigen. Das SDK kann Geräte- und App-Daten automatisch für Werbung, Analysen und Erfolgsmessung sowie Betrugsprävention erfassen und weitergeben, auch wenn Sie keine Anzeige ansehen. Wenn Sie es erlauben, sendet das Spiel außerdem Nutzungsstatistiken über Firebase Analytics (niemals Ihren Spielstand); Sie können dies jederzeit im Spielmenü ausschalten. Einzelheiten und Steuerungsmöglichkeiten finden Sie unten.",
     "sections": [
       {
         "heading": "1. Wen diese Police abdeckt",
@@ -152,14 +152,14 @@
         "bullets": [
           "Gespeichertes Spiel: Ihr aktuelles Kapitel, Ausdauer, Ressourcen, Rucksackinhalte und die Entscheidungen, die Sie im aktuellen Lauf getroffen haben.",
           "Reiseprotokoll: eine Aufzeichnung der abgeschlossenen Läufe – Punktzahl, Note, Ende, Dauer, abgeschlossene Kapitel und endgültige Ressourcen.",
-          "Einstellungen: Ihre Einstellungen, wie z. B. die Sprache der Benutzeroberfläche und ob Hinweise im Spiel vorhanden sind angezeigt"
+          "Einstellungen: Ihre Einstellungen, wie z. B. die Sprache der Benutzeroberfläche, ob Hinweise im Spiel angezeigt werden und ob Sie Analysen erlauben"
         ]
       },
       {
-        "heading": "4. Belohnte Werbung",
+        "heading": "4. Werbung",
         "paragraphs": [
-          "Das Spiel ist kostenlos und wird durch belohnte Werbung finanziert. Werbung wird Ihnen niemals aufgezwungen und unterbricht niemals die Geschichte: Eine Werbung wird nur dann abgespielt, wenn Sie sich aktiv dafür entscheiden, sie im Austausch für einen Vorteil im Spiel anzusehen – derzeit zum Wiederaufleben nach einem Spielende und zur Wiederherstellung zusätzlicher Ausdauer. Es gibt keine Bannerwerbung und keine Interstitial-Werbung. Sie können das gesamte Spiel beenden, ohne eine einzige Werbung anzusehen.",
-          "Prämienanzeigen werden von {adProvider}, einem Drittanbieter für Werbung, bereitgestellt. Das SDK kann automatisch folgende Daten für Werbung, Analysen, Messung und Betrugsprävention erfassen, verarbeiten und weitergeben — auch wenn Sie keine Anzeige ansehen:"
+          "Das Spiel ist kostenlos und wird durch Werbung finanziert. Belohnte Werbung wird nur abgespielt, wenn Sie sich aktiv dafür entscheiden, sie im Austausch für einen Vorteil im Spiel anzusehen – derzeit zum Wiederaufleben nach einem Spielende und zur Wiederherstellung zusätzlicher Ausdauer. Außerdem kann beim Start des Spiels oder bei der Rückkehr aus dem Hintergrund eine App-Open-Anzeige erscheinen, höchstens einmal alle 4 Stunden. Es gibt keine Bannerwerbung und keine Interstitial-Werbung. Sie können das gesamte Spiel beenden, ohne eine einzige belohnte Werbung anzusehen.",
+          "Anzeigen werden von {adProvider}, einem Drittanbieter für Werbung, bereitgestellt. Das SDK kann automatisch folgende Daten für Werbung, Analysen, Messung und Betrugsprävention erfassen, verarbeiten und weitergeben — auch wenn Sie keine Anzeige ansehen:"
         ],
         "bullets": [
           "Die Werbekennung Ihres Geräts — eine zurücksetzbare Kennung, mit der wiederholte Anzeigen begrenzt und die Anzeigenleistung gemessen werden kann",
@@ -173,6 +173,7 @@
         "heading": "5. Was wir erhalten und was wir niemals tun",
         "paragraphs": [
           "Die App sendet Ihren Spielstand, Ihr Reisetagebuch oder ein von der App erstelltes Spielerprofil nicht an einen von uns betriebenen Server. Google kann uns aggregierte Werbeberichte bereitstellen. Google und Werbepartner können SDK-Daten gemäß den jeweils geltenden Datenschutzbedingungen verarbeiten; Rollen und Zwecke hängen vom Dienst und der Konfiguration ab.",
+          "Wenn Sie bei der ersten Abfrage des Spiels Erlauben wählen oder die Analyse später im Spielmenü einschalten, verwendet die App Firebase Analytics von Google, um Nutzungsstatistiken zu erfassen, die uns helfen, die Spielerbindung zu verstehen und das Spiel zu verbessern. Dazu gehören eine App-Instanz-ID, App-Interaktionen (z. B. erstes Öffnen, Sitzungsbeginn und Bildschirmaufrufe), der aus Ihrer IP-Adresse abgeleitete ungefähre Standort sowie App-Version und Gerätemodell. Ihr Spielstand und Ihr Reisetagebuch werden nie gesendet. Die Analyse erfasst nicht die Werbe-ID, und ihre werbebezogenen Einwilligungseinstellungen sind standardmäßig abgelehnt. Wenn Sie Nein, danke wählen oder noch nicht geantwortet haben, bleibt die Erfassung ausgeschaltet. Analysedaten auf Nutzerebene werden höchstens 2 Monate aufbewahrt.",
           "Wir verknüpfen SDK-Werbedaten nicht mit Ihrem Spielstand oder Reisetagebuch. Diese Spieldaten bleiben auf Ihrem Gerät und werden nicht durch die Spiellogik hochgeladen.",
           "Google erläutert die Datennutzung, wenn Apps von Drittanbietern Google-Dienste verwenden, hier:"
         ],
@@ -198,7 +199,7 @@
         "heading": "7. Netzwerkzugriff",
         "paragraphs": [
           "Alle Story-Texte, Übersetzungen, Bilder und Spieldaten werden in der App gebündelt und aus dem lokalen Speicher geladen. Die App lädt keine Spielinhalte herunter und kontaktiert keinen von uns betriebenen Server – wir betreiben keinen.",
-          "Die App hat keinen Server für Spielfortschritte. Google Mobile Ads und UMP werden beim Start der App initialisiert und können Netzwerkanfragen für die Einwilligungsverwaltung, Werbeauslieferung, Messung und Betrugsprävention senden; die Datenverarbeitung ist nicht auf den Zeitpunkt beschränkt, an dem eine Anzeige angesehen wird."
+          "Die App hat keinen Server für Spielfortschritte. Google Mobile Ads und UMP werden beim Start der App initialisiert und können Netzwerkanfragen für die Einwilligungsverwaltung, Werbeauslieferung, Messung und Betrugsprävention senden; die Datenverarbeitung ist nicht auf den Zeitpunkt beschränkt, an dem eine Anzeige angesehen wird. Wenn Sie Analysen erlauben, sendet Firebase Analytics außerdem Nutzungsstatistiken."
         ]
       },
       {
@@ -229,7 +230,7 @@
         "paragraphs": [
           "Datenschutzgesetze wie die DSGVO und der CCPA geben Ihnen das Recht, auf die über Sie gespeicherten personenbezogenen Daten zuzugreifen, diese zu korrigieren, zu exportieren oder zu löschen, Ihre Einwilligung zu widerrufen und dem Verkauf oder der Weitergabe Ihrer Daten zu widersprechen.",
           "Wir führen weder Spielerkonten noch serverseitige Spielerprofile. Werbe-SDK-Daten werden von Google und je nach Werbeauslieferung auch von Partnern verarbeitet; wir verknüpfen sie nicht mit Ihrem lokal gespeicherten Spielstand.",
-          "Für Werbedaten und verfügbare Datenschutzrechte nutzen Sie die in Abschnitt 5 verlinkten Datenschutzressourcen von Google und die Werbeeinstellungen Ihres Geräts. UMP-Datenschutzoptionen sind über das Spielmenü verfügbar, wenn der Dienst diesen Einstiegspunkt verlangt. Unsere veröffentlichte Kontaktadresse muss vor der Veröffentlichung erreichbar sein, damit Sie uns Fragen oder Anfragen senden können."
+          "Für Werbedaten und verfügbare Datenschutzrechte nutzen Sie die in Abschnitt 5 verlinkten Datenschutzressourcen von Google und die Werbeeinstellungen Ihres Geräts. UMP-Datenschutzoptionen sind über das Spielmenü verfügbar, wenn der Dienst diesen Einstiegspunkt verlangt. Unsere veröffentlichte Kontaktadresse muss vor der Veröffentlichung erreichbar sein, damit Sie uns Fragen oder Anfragen senden können. Sie können die Analyse jederzeit im Spielmenü ausschalten."
         ]
       },
       {

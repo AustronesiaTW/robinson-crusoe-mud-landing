@@ -118,10 +118,10 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "metaDescription": "Privacy policy for Robinson Crusoe: The Castaway's Journal — game progress stays on your device; Google Mobile Ads may automatically process device and app data for rewarded advertising.",
+    "metaDescription": "Privacy policy for Robinson Crusoe: The Castaway's Journal — game progress stays on your device; Google Mobile Ads may process device and app data for rewarded and app open ads; Firebase Analytics collects usage statistics only if you allow it.",
     "backLabel": "Back to home",
     "lastUpdatedLabel": "Last updated",
-    "intro": "In short: we do not operate a game account or game-progress server, and your saved progress stays on your device. The game uses Google Mobile Ads for optional rewarded ads. Its SDK may automatically collect and share device and app data for advertising, analytics, and fraud prevention, including when you are not watching an ad. Details and controls are below.",
+    "intro": "In short: we do not operate a game account or game-progress server, and your saved progress stays on your device. The game uses Google Mobile Ads for rewarded ads and app open ads. Its SDK may automatically collect and share device and app data for advertising, analytics, and fraud prevention, including when you are not watching an ad. If you allow it, the game also sends usage statistics through Firebase Analytics (never your saved game), and you can turn this off at any time in the game menu. Details and controls are below.",
     "sections": [
       {
         "heading": "1. Who this policy covers",
@@ -152,14 +152,14 @@
         "bullets": [
           "Saved game: your current chapter, stamina, resources, backpack contents, and the choices you have made in the current run",
           "Voyage log: a record of completed runs — score, grade, ending, duration, chapters completed, and final resources",
-          "Settings: your preferences, such as the interface language and whether in-game hints are shown"
+          "Settings: your preferences, such as the interface language, whether in-game hints are shown, and whether you allow analytics"
         ]
       },
       {
-        "heading": "4. Rewarded advertising",
+        "heading": "4. Advertising",
         "paragraphs": [
-          "The game is free and is funded by rewarded advertising. Ads are never forced on you and never interrupt the story: an ad plays only when you actively choose to watch one in exchange for an in-game benefit — currently, reviving after a game over and restoring extra stamina. There are no banner ads and no interstitial ads. You can finish the entire game without watching a single ad.",
-          "Rewarded ads are delivered by {adProvider}, a third-party advertising service. Its SDK may automatically collect, process, and share the following data to deliver ads, support analytics, and prevent fraud, including when no ad is being watched:"
+          "The game is free and is funded by advertising. Rewarded ads play only when you actively choose to watch one in exchange for an in-game benefit — currently, reviving after a game over and restoring extra stamina. In addition, an app open ad may appear when you launch the game or return to it from the background, at most once every 4 hours. There are no banner ads and no interstitial ads. You can finish the entire game without watching a single rewarded ad.",
+          "Ads are delivered by {adProvider}, a third-party advertising service. Its SDK may automatically collect, process, and share the following data to deliver ads, support analytics, and prevent fraud, including when no ad is being watched:"
         ],
         "bullets": [
           "Your device's advertising identifier — a resettable ID used to limit repeated ads and to measure ad performance",
@@ -173,6 +173,7 @@
         "heading": "5. What we receive, and what we never do",
         "paragraphs": [
           "The app does not send your saved game, voyage history, or an app-generated player profile to a server we operate. Google may provide us with aggregate advertising reports. Google and advertising partners may process SDK data under their applicable privacy terms; their roles and uses depend on the service and configuration.",
+          "If you choose Allow when the game first asks, or later turn analytics on in the game menu, the app uses Google's Firebase Analytics to collect usage statistics that help us understand player retention and improve the game. This includes an app-instance ID, app interactions (such as first open, session start, and screen views), approximate location derived from your IP address, and the app version and device model. Your saved game and voyage log are never sent. Analytics does not collect the advertising ID, and its ad-related consent settings default to denied. If you choose No thanks, or have not answered yet, collection stays off. User-level analytics data is kept for at most 2 months.",
           "We do not combine ad SDK data with your saved game or voyage history. Those game records remain on your device and are not uploaded by the game logic.",
           "For Google's explanation of data use when third-party apps use Google services, see:"
         ],
@@ -198,7 +199,7 @@
         "heading": "7. Network access",
         "paragraphs": [
           "All story text, translations, images, and game data are bundled inside the app and loaded from local storage. The app does not download game content, and it does not contact any server operated by us — we operate none.",
-          "The app has no game-progress server. The Google Mobile Ads and UMP SDKs are initialized as the app starts and may make network requests for consent handling, ad delivery, analytics and measurement, and fraud prevention; data processing is not limited to the moment an ad is watched."
+          "The app has no game-progress server. The Google Mobile Ads and UMP SDKs are initialized as the app starts and may make network requests for consent handling, ad delivery, analytics and measurement, and fraud prevention; data processing is not limited to the moment an ad is watched. If you allow analytics, Firebase Analytics also sends usage statistics."
         ]
       },
       {
@@ -229,7 +230,7 @@
         "paragraphs": [
           "Privacy laws such as the GDPR and the CCPA give you rights to access, correct, export, or delete personal data held about you, to withdraw consent, and to object to your data being sold or shared.",
           "We do not maintain a player account or server-side game profile. Advertising SDK data is processed by Google and, depending on ad delivery, its partners; we do not combine it with your local saved game.",
-          "For advertising data and available privacy rights, use Google's privacy resources linked in section 5 and your device's advertising controls. UMP privacy options are available from the game menu when the service requires that entry point. Our published contact address must be active before release so you can reach us with questions or requests."
+          "For advertising data and available privacy rights, use Google's privacy resources linked in section 5 and your device's advertising controls. UMP privacy options are available from the game menu when the service requires that entry point. Our published contact address must be active before release so you can reach us with questions or requests. You can turn analytics off at any time in the game menu."
         ]
       },
       {
