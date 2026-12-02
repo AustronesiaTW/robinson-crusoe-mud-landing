@@ -126,7 +126,8 @@
       {
         "heading": "1. Who this policy covers",
         "paragraphs": [
-          "This policy applies to the mobile game Robinson Crusoe: The Castaway's Journal (Android package identifier com.austronesiatw.robinsoncrusoe) and to this website, which presents the game.",
+          "This policy applies to the Android mobile game Robinson Crusoe: The Castaway's Journal (package identifier com.austronesiatw.robinsoncrusoe), to this website, which presents the game, and to the browser version of the game hosted on this website at /play/ (see section 9).",
+          "The data controller for the app, the site, and the browser version is Austronesia TW, based in Taiwan. You can reach us at the address in section 13.",
           "Throughout this policy, “the app” means the mobile game and “the site” means this website."
         ]
       },
@@ -178,20 +179,21 @@
           "For Google's explanation of data use when third-party apps use Google services, see:"
         ],
         "link": {
-          "label": "{adProvider} privacy policy",
+          "label": "How Google uses information from sites or apps that use its services (applies to {adProvider} and Firebase)",
           "url": "{adProviderPrivacyUrl}"
         }
       },
       {
         "heading": "6. Consent and your advertising choices",
         "paragraphs": [
-          "Where the advertising service requires a consent message, the app uses Google's User Messaging Platform (UMP) to present the available ad privacy choices. You may decline personalized advertising where that choice is offered; the game remains fully playable, and some non-personalized or limited ads may still be available. Declining personalization does not stop all SDK data processing, such as technical delivery, frequency capping, measurement, or fraud prevention. UMP privacy options appear in the game menu when UMP reports that an entry point is required.",
-          "The iOS privacy statements in this policy are provisional: the iOS build is not release-ready. Before an iOS release, we will verify the production SDK, tracking behavior, consent controls, and App Store disclosures and update this policy.",
+          "In the app, {adProvider}, Google's User Messaging Platform (UMP), and Google's ad technology partners may use local storage on your device, cookies inside ad views, and resettable device identifiers (such as the Android Advertising ID and App Set ID) for ad delivery, personalized advertising where you have consented, frequency capping, aggregate measurement, and fraud prevention.",
+          "For users in the European Economic Area, the United Kingdom, and Switzerland, and wherever else the law requires it, the app uses UMP to ask for your consent before this storage and these identifiers are used for personalized ads or other purposes that need consent. You may decline; the game remains fully playable, and non-personalized or limited ads may still be shown. Declining personalization does not stop all SDK data processing, such as technical delivery, frequency capping, measurement, or fraud prevention.",
+          "The consent message lets you view the list of ad technology partners. You can review your choices, see the partners, or withdraw consent at any time from the Privacy options button in the game menu, which appears whenever UMP reports that it is required.",
+          "This policy currently covers the Android version of the app. If an iOS version is released, this policy will be updated before that release.",
           "Independently of the app, you can control the advertising identifier at the system level:"
         ],
         "bullets": [
           "Android: Settings, then Privacy, then Ads — you can reset the advertising ID or delete it entirely",
-          "iOS: Settings, then Privacy and Security, then Tracking — you can switch off tracking requests for all apps",
           "You can also simply not watch rewarded ads; they are entirely optional"
         ]
       },
@@ -206,7 +208,8 @@
         "heading": "8. Deleting your data",
         "paragraphs": [
           "Uninstalling the app permanently deletes the saved game, the voyage log, and your settings from your device. Clearing the app's storage through your device's system settings has the same effect. We hold no server-side copy to delete, because none is ever created.",
-          "You can reset or delete your Android Advertising ID using your device's ad privacy settings, and you can change available ad privacy choices through UMP. These actions do not necessarily delete information already processed by Google or its ad partners. For provider-held data or privacy requests, use Google's privacy resources linked in section 5. We do not currently offer an in-app deletion control for advertising-provider records."
+          "You can reset or delete your Android Advertising ID using your device's ad privacy settings, and you can change available ad privacy choices through UMP. These actions do not necessarily delete information already processed by Google or its ad partners. For provider-held data or privacy requests, use Google's privacy resources linked in section 5. We do not currently offer an in-app deletion control for advertising-provider records.",
+          "Technical request logs created by GitHub Pages, and advertising and fraud-prevention records processed by Google and its ad partners, are kept according to GitHub's and Google's own retention policies."
         ]
       },
       {
@@ -220,17 +223,18 @@
       {
         "heading": "10. Children's privacy",
         "paragraphs": [
-          "The app's age audience and child-directed advertising configuration have not yet been finalized. Before distributing the app to an audience that includes children, we will verify the applicable requirements, configure ad requests accordingly, and update this policy.",
-          "We do not knowingly ask children to provide personal information. The advertising SDK may still process device or app data, so child-inclusive distribution requires a separate review of data collection and ad settings.",
-          "If you believe a child has provided personal information through the app, please contact us and we will act on it."
+          "The app is not directed at children under 13, and we do not knowingly collect personal information from children. Because the advertising SDK may automatically process device identifiers and technical data, children under 13 — or under the digital age of consent where you live — should not use the app without a parent's or guardian's consent.",
+          "If you believe a child has provided personal information through the app, please contact us and we will review and address it promptly."
         ]
       },
       {
         "heading": "11. Your rights",
         "paragraphs": [
-          "Privacy laws such as the GDPR and the CCPA give you rights to access, correct, export, or delete personal data held about you, to withdraw consent, and to object to your data being sold or shared.",
+          "Depending on where you live, privacy laws such as the GDPR and US state privacy laws (including the CCPA/CPRA) may give you rights to access, correct, export, or delete personal data held about you, to withdraw consent, to opt out of targeted advertising or data sharing, and not to be discriminated against for exercising these rights.",
+          "Legal bases for processing (EEA, UK, and Switzerland): personalized advertising and the related use of device storage and identifiers rely on your consent. Non-personalized or limited ad delivery, frequency capping, aggregate measurement, and fraud prevention rely on your consent where the law requires it, and otherwise on our legitimate interest in funding a free game and preventing abuse. Firebase Analytics relies on your consent and stays off until you allow it. Hosting logs for the site and the browser version rely on the legitimate interest in delivering the site and keeping it secure.",
+          "International transfers: Google LLC and GitHub, Inc. may process technical and SDK data on servers outside the EEA, the UK, and Switzerland, including in the United States. Where required, these transfers rely on recognized safeguards such as the European Commission's Standard Contractual Clauses or an applicable adequacy framework.",
           "We do not maintain a player account or server-side game profile. Advertising SDK data is processed by Google and, depending on ad delivery, its partners; we do not combine it with your local saved game.",
-          "For advertising data and available privacy rights, use Google's privacy resources linked in section 5 and your device's advertising controls. UMP privacy options are available from the game menu when the service requires that entry point. Our published contact address must be active before release so you can reach us with questions or requests. You can turn analytics off at any time in the game menu."
+          "To exercise your rights, you can delete local data on your device (section 8), turn analytics off or change your ad consent choices in the game menu, manage Google-held data through Google's privacy resources (section 5), or email us at the address in section 13. If you are in the EEA, the UK, or Switzerland, you also have the right to lodge a complaint with your local data protection supervisory authority."
         ]
       },
       {
