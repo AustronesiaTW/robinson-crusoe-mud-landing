@@ -1,0 +1,27 @@
+# Robinson Crusoe: The Castaway's Journal
+
+> Survive the island, one choice at a time. A text adventure survival game with a 10-chapter story, crafting, random events, and voyage ratings — in 13 languages.
+
+A text adventure survival game across ten chapters. Every choice is written into your journal. Available in 13 Languages.
+
+## Pages
+- [Robinson Crusoe: The Castaway's Journal | Text Adventure Survival Game](https://robinson-crusoe.austronesia.tw/index.md): Survive the island, one choice at a time. A text adventure survival game with a 10-chapter story, crafting, random events, and voyage ratings — in 13 languages.
+- [Play in Browser](https://robinson-crusoe.austronesia.tw/play/): Play free in your browser
+- [Privacy Policy | Robinson Crusoe: The Castaway's Journal](https://robinson-crusoe.austronesia.tw/privacy/index.md): Privacy policy for Robinson Crusoe: The Castaway's Journal — game progress stays on your device; Google Mobile Ads may process device and app data for rewarded and app open ads; Firebase Analytics collects usage statistics only if you allow it.
+
+## Other languages
+- [魯賓遜漂流記：荒島日誌](https://robinson-crusoe.austronesia.tw/zh-TW/index.md): 繁體中文
+- [鲁滨逊漂流记：荒岛日志](https://robinson-crusoe.austronesia.tw/zh-CN/index.md): 简体中文
+- [Robinson Crusoe: El diario del náufrago](https://robinson-crusoe.austronesia.tw/es/index.md): Español
+- [Robinson Crusoé: O Diário do Náufrago](https://robinson-crusoe.austronesia.tw/pt/index.md): Português
+- [Robinson Crusoé : le journal du naufragé](https://robinson-crusoe.austronesia.tw/fr/index.md): Français
+- [Robinson Crusoe: Il diario del naufrago](https://robinson-crusoe.austronesia.tw/it/index.md): Italiano
+- [Robinson Crusoe: Das Tagebuch des Schiffbrüchigen](https://robinson-crusoe.austronesia.tw/de/index.md): Deutsch
+- [ロビンソン・クルーソー：漂流日誌](https://robinson-crusoe.austronesia.tw/ja/index.md): 日本語
+- [로빈슨 크루소: 조난자의 일지](https://robinson-crusoe.austronesia.tw/ko/index.md): 한국어
+- [Robinson Crusoe: Nhật ký người sống sót](https://robinson-crusoe.austronesia.tw/vi/index.md): Tiếng Việt
+- [Robinson Crusoe: Jurnal Penyintas Kapal Karam](https://robinson-crusoe.austronesia.tw/id/index.md): Bahasa Indonesia
+- [Робинзон Крузо: Журнал потерпевшего кораблекрушение](https://robinson-crusoe.austronesia.tw/ru/index.md): Русский
+
+## Links
+- [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
