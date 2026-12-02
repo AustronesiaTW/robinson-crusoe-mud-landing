@@ -126,7 +126,8 @@
       {
         "heading": "1. Siapa yang dicakup dalam kebijakan ini",
         "paragraphs": [
-          "Kebijakan ini berlaku untuk game seluler Robinson Crusoe: The Castaway's Journal (pengidentifikasi paket Android com.austronesiatw.robinsoncrusoe) dan situs web ini, yang menyajikan game tersebut.",
+          "Kebijakan ini berlaku untuk game seluler Android Robinson Crusoe: The Castaway's Journal (pengidentifikasi paket com.austronesiatw.robinsoncrusoe), situs web ini, yang menyajikan game tersebut, serta versi browser game yang dihosting di situs web ini pada /play/ (lihat bagian 9).",
+          "Pengendali data untuk aplikasi, situs, dan versi browser adalah Austronesia TW, yang berbasis di Taiwan. Anda dapat menghubungi kami melalui alamat di bagian 13.",
           "Dalam kebijakan ini, “aplikasi” berarti game seluler dan “situs” berarti situs web ini."
         ]
       },
@@ -178,20 +179,21 @@
           "Google menjelaskan penggunaan data saat aplikasi pihak ketiga menggunakan layanan Google di:"
         ],
         "link": {
-          "label": "kebijakan privasi {adProvider}",
+          "label": "Cara Google menggunakan informasi dari situs atau aplikasi yang menggunakan layanannya (berlaku untuk {adProvider} dan Firebase)",
           "url": "{adProviderPrivacyUrl}"
         }
       },
       {
         "heading": "6. Persetujuan dan pilihan iklan Anda",
         "paragraphs": [
-          "Jika layanan iklan mewajibkan pesan persetujuan, aplikasi menggunakan User Messaging Platform (UMP) Google untuk menampilkan pilihan privasi iklan yang tersedia. Anda dapat menolak iklan yang dipersonalisasi jika pilihan itu tersedia; game tetap dapat dimainkan sepenuhnya dan iklan non-personalisasi atau terbatas mungkin masih tersedia. Menolak personalisasi tidak menghentikan semua pemrosesan data SDK, seperti penayangan teknis, pembatasan frekuensi, pengukuran, atau pencegahan penipuan. Pilihan privasi UMP muncul di menu game saat UMP menyatakan titik akses diperlukan.",
-          "Keterangan iOS dalam kebijakan ini masih sementara: versi iOS belum siap dirilis. Sebelum merilis versi iOS, kami akan memverifikasi SDK produksi, perilaku pelacakan, kontrol persetujuan, dan deklarasi App Store, lalu memperbarui kebijakan ini.",
+          "Di dalam aplikasi, {adProvider}, User Messaging Platform (UMP) Google, dan mitra teknologi iklan Google dapat menggunakan penyimpanan lokal di perangkat Anda, cookie di dalam tampilan iklan, dan pengidentifikasi perangkat yang dapat diatur ulang (seperti ID Iklan Android dan App Set ID) untuk penayangan iklan, iklan yang dipersonalisasi jika Anda telah menyetujui, pembatasan frekuensi, pengukuran agregat, dan pencegahan penipuan.",
+          "Bagi pengguna di Wilayah Ekonomi Eropa, Inggris Raya, dan Swiss, serta di mana pun hukum mewajibkannya, aplikasi menggunakan UMP untuk meminta persetujuan Anda sebelum penyimpanan dan pengidentifikasi ini digunakan untuk iklan yang dipersonalisasi atau tujuan lain yang memerlukan persetujuan. Anda boleh menolak; game tetap dapat dimainkan sepenuhnya, dan iklan nonpersonalisasi atau terbatas mungkin tetap ditampilkan. Menolak personalisasi tidak menghentikan semua pemrosesan data SDK, seperti penayangan teknis, pembatasan frekuensi, pengukuran, atau pencegahan penipuan.",
+          "Pesan persetujuan memungkinkan Anda melihat daftar mitra teknologi iklan. Anda dapat meninjau pilihan, melihat mitra, atau menarik persetujuan kapan saja melalui tombol Opsi privasi di menu game, yang muncul setiap kali UMP menyatakan bahwa tombol itu diperlukan.",
+          "Kebijakan ini saat ini mencakup versi Android dari aplikasi. Jika versi iOS dirilis, kebijakan ini akan diperbarui sebelum rilis tersebut.",
           "Terlepas dari aplikasinya, Anda dapat mengontrol pengidentifikasi iklan di tingkat sistem:"
         ],
         "bullets": [
           "Android: Setelan, lalu Privasi, lalu Iklan — Anda dapat menyetel ulang ID iklan atau menghapusnya seluruhnya",
-          "iOS: Pengaturan, lalu Privasi dan Keamanan, lalu Pelacakan — Anda dapat menonaktifkan permintaan pelacakan untuk semua aplikasi",
           "Anda juga tidak bisa menonton iklan berhadiah; semuanya opsional"
         ]
       },
@@ -206,7 +208,8 @@
         "heading": "8. Menghapus data Anda",
         "paragraphs": [
           "Mencopot pemasangan aplikasi secara permanen akan menghapus permainan yang disimpan, log perjalanan, dan pengaturan Anda dari perangkat Anda. Menghapus penyimpanan aplikasi melalui pengaturan sistem perangkat Anda memiliki efek yang sama. Kami tidak menyimpan salinan sisi server untuk dihapus, karena tidak ada yang pernah dibuat.",
-          "Anda dapat mereset atau menghapus ID Iklan Android melalui setelan privasi iklan perangkat, serta mengubah pilihan privasi iklan yang tersedia melalui UMP. Tindakan ini belum tentu menghapus informasi yang sudah diproses Google atau mitra iklannya. Untuk data yang disimpan penyedia atau permintaan privasi, gunakan sumber privasi Google yang ditautkan di bagian 5. Saat ini kami tidak menyediakan kontrol dalam aplikasi untuk menghapus catatan penyedia iklan."
+          "Anda dapat mereset atau menghapus ID Iklan Android melalui setelan privasi iklan perangkat, serta mengubah pilihan privasi iklan yang tersedia melalui UMP. Tindakan ini belum tentu menghapus informasi yang sudah diproses Google atau mitra iklannya. Untuk data yang disimpan penyedia atau permintaan privasi, gunakan sumber privasi Google yang ditautkan di bagian 5. Saat ini kami tidak menyediakan kontrol dalam aplikasi untuk menghapus catatan penyedia iklan.",
+          "Log permintaan teknis yang dibuat oleh GitHub Pages, serta catatan iklan dan pencegahan penipuan yang diproses oleh Google dan mitra iklannya, disimpan sesuai kebijakan retensi GitHub dan Google masing-masing."
         ]
       },
       {
@@ -220,17 +223,18 @@
       {
         "heading": "10. Privasi anak-anak",
         "paragraphs": [
-          "Kelompok usia sasaran game dan konfigurasi iklan yang ditujukan kepada anak belum ditetapkan. Sebelum mendistribusikan game kepada audiens yang mencakup anak-anak, kami akan memverifikasi persyaratan yang berlaku, mengonfigurasi permintaan iklan yang sesuai, dan memperbarui kebijakan ini.",
-          "Kami tidak dengan sengaja meminta anak-anak memberikan data pribadi. Namun, SDK iklan masih dapat memproses data perangkat atau aplikasi; distribusi kepada anak-anak memerlukan peninjauan terpisah atas pengumpulan data dan setelan iklan.",
-          "Jika Anda yakin ada anak yang memberikan informasi pribadi melalui aplikasi, silakan hubungi kami dan kami akan menindaklanjutinya."
+          "Aplikasi ini tidak ditujukan bagi anak di bawah usia 13 tahun, dan kami tidak dengan sengaja mengumpulkan informasi pribadi dari anak-anak. Karena SDK iklan dapat memproses pengidentifikasi perangkat dan data teknis secara otomatis, anak di bawah 13 tahun (atau di bawah usia persetujuan digital di tempat Anda tinggal) tidak boleh menggunakan aplikasi tanpa persetujuan orang tua atau wali.",
+          "Jika Anda yakin seorang anak telah memberikan informasi pribadi melalui aplikasi, silakan hubungi kami dan kami akan segera meninjau serta menanganinya."
         ]
       },
       {
         "heading": "11. Hak Anda",
         "paragraphs": [
-          "Undang-undang privasi seperti GDPR dan CCPA memberi Anda hak untuk mengakses, mengoreksi, mengekspor, atau menghapus data pribadi yang disimpan tentang Anda, untuk membatalkan persetujuan, dan menolak data Anda dijual atau dibagikan.",
+          "Bergantung pada tempat Anda tinggal, undang-undang privasi seperti GDPR dan undang-undang privasi negara bagian AS (termasuk CCPA/CPRA) dapat memberi Anda hak untuk mengakses, mengoreksi, mengekspor, atau menghapus data pribadi tentang Anda yang disimpan, menarik persetujuan, menolak iklan bertarget atau pembagian data, dan tidak didiskriminasi karena menggunakan hak-hak ini.",
+          "Dasar hukum pemrosesan (EEA, Inggris Raya, dan Swiss): iklan yang dipersonalisasi serta penggunaan penyimpanan dan pengidentifikasi perangkat yang terkait didasarkan pada persetujuan Anda. Penayangan iklan nonpersonalisasi atau terbatas, pembatasan frekuensi, pengukuran agregat, dan pencegahan penipuan didasarkan pada persetujuan Anda jika hukum mewajibkannya, dan selebihnya pada kepentingan sah kami untuk mendanai game gratis dan mencegah penyalahgunaan. Firebase Analytics didasarkan pada persetujuan Anda dan tetap nonaktif sampai Anda mengizinkannya. Log hosting untuk situs dan versi browser didasarkan pada kepentingan sah untuk menyediakan situs dan menjaga keamanannya.",
+          "Transfer internasional: Google LLC dan GitHub, Inc. dapat memproses data teknis dan data SDK di server di luar EEA, Inggris Raya, dan Swiss, termasuk di Amerika Serikat. Jika diwajibkan, transfer ini didasarkan pada perlindungan yang diakui, seperti Klausul Kontrak Standar Komisi Eropa atau kerangka kecukupan yang berlaku.",
           "Kami tidak memiliki akun pemain atau profil game di server. Google dan, bergantung pada penayangan iklan, mitranya memproses data SDK iklan; kami tidak menggabungkannya dengan data tersimpan lokal Anda.",
-          "Untuk data iklan dan hak privasi yang tersedia, gunakan sumber privasi Google yang ditautkan di bagian 5 serta kontrol iklan pada perangkat Anda. Pilihan privasi UMP tersedia dari menu game saat layanan mewajibkan titik akses tersebut. Alamat kontak yang kami publikasikan harus aktif sebelum peluncuran agar Anda dapat mengirim pertanyaan atau permintaan. Anda dapat mematikan analitik kapan saja di menu game."
+          "Untuk menggunakan hak Anda, Anda dapat menghapus data lokal di perangkat (bagian 8), mematikan analitik atau mengubah pilihan persetujuan iklan di menu game, mengelola data yang dipegang Google melalui sumber privasi Google (bagian 5), atau mengirim email kepada kami di alamat pada bagian 13. Jika Anda berada di EEA, Inggris Raya, atau Swiss, Anda juga berhak mengajukan keluhan kepada otoritas pengawas perlindungan data setempat."
         ]
       },
       {

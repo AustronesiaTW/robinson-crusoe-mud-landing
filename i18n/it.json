@@ -126,7 +126,8 @@
       {
         "heading": "1. Chi copre questa polizza",
         "paragraphs": [
-          "Questa politica si applica al gioco per cellulare Robinson Crusoe: The Castaway's Journal (identificatore del pacchetto Android com.austronesiatw.robinsoncrusoe) e a questo sito web, che presenta il gioco.",
+          "Questa politica si applica al gioco per cellulare Android Robinson Crusoe: The Castaway's Journal (identificatore del pacchetto com.austronesiatw.robinsoncrusoe), a questo sito web, che presenta il gioco, e alla versione del gioco per browser ospitata su questo sito all'indirizzo /play/ (vedi la sezione 9).",
+          "Il titolare del trattamento dei dati per l'app, il sito e la versione per browser è Austronesia TW, con sede a Taiwan. Puoi contattarci all'indirizzo indicato nella sezione 13.",
           "In questa politica, \"l'app\" indica il gioco per cellulare e \"il sito\" indica questo sito web."
         ]
       },
@@ -178,20 +179,21 @@
           "Google spiega qui come usa i dati quando le app di terze parti utilizzano i suoi servizi:"
         ],
         "link": {
-          "label": "Informativa sulla privacy di {adProvider}",
+          "label": "Come Google utilizza le informazioni dei siti o delle app che usano i suoi servizi (valido per {adProvider} e Firebase)",
           "url": "{adProviderPrivacyUrl}"
         }
       },
       {
         "heading": "6. Consenso e le tue scelte pubblicitarie",
         "paragraphs": [
-          "Quando il servizio pubblicitario richiede un messaggio di consenso, l’app usa la User Messaging Platform (UMP) di Google per mostrare le opzioni disponibili per la privacy degli annunci. Puoi rifiutare la pubblicità personalizzata quando l’opzione è disponibile; il gioco resta interamente giocabile e potrebbero essere disponibili annunci non personalizzati o limitati. Rifiutare la personalizzazione non interrompe ogni trattamento dei dati da parte dell’SDK, come la distribuzione tecnica, il limite di frequenza, la misurazione o la prevenzione delle frodi. Le opzioni privacy di UMP compaiono nel menu del gioco quando UMP segnala che è necessario un punto di accesso.",
-          "Le informazioni iOS di questa informativa sono provvisorie: la versione iOS non è ancora pronta per il rilascio. Prima del rilascio verificheremo l’SDK di produzione, il comportamento di tracciamento, i controlli del consenso e le dichiarazioni per l’App Store, quindi aggiorneremo questa informativa.",
+          "Nell'app, {adProvider}, la User Messaging Platform (UMP) di Google e i partner di tecnologia pubblicitaria di Google possono utilizzare l'archiviazione locale del tuo dispositivo, i cookie all'interno delle visualizzazioni degli annunci e identificatori del dispositivo reimpostabili (come l'ID pubblicità di Android e l'App Set ID) per la distribuzione degli annunci, la pubblicità personalizzata se hai dato il consenso, la limitazione della frequenza, la misurazione aggregata e la prevenzione delle frodi.",
+          "Per gli utenti dello Spazio economico europeo, del Regno Unito e della Svizzera, e ovunque la legge lo richieda, l'app usa UMP per chiedere il tuo consenso prima che questa archiviazione e questi identificatori vengano usati per annunci personalizzati o altre finalità che richiedono il consenso. Puoi rifiutare; il gioco resta pienamente giocabile e possono comunque essere mostrati annunci non personalizzati o limitati. Rifiutare la personalizzazione non interrompe ogni trattamento di dati da parte dell'SDK, come la distribuzione tecnica, la limitazione della frequenza, la misurazione o la prevenzione delle frodi.",
+          "Il messaggio di consenso ti permette di consultare l'elenco dei partner di tecnologia pubblicitaria. Puoi rivedere le tue scelte, vedere i partner o revocare il consenso in qualsiasi momento dal pulsante Opzioni sulla privacy nel menu del gioco, che compare ogni volta che UMP indica che è necessario.",
+          "Questa politica riguarda attualmente la versione Android dell'app. Se verrà rilasciata una versione iOS, questa politica sarà aggiornata prima di tale rilascio.",
           "Indipendentemente dall'app, puoi controllare l'identificatore della pubblicità a livello di sistema:"
         ],
         "bullets": [
           "Android: Impostazioni, poi Privacy, poi Annunci: puoi reimpostare l'ID pubblicità o eliminarlo completamente",
-          "iOS: Impostazioni, poi Privacy e sicurezza, poi Tracciamento: puoi disattivare le richieste di tracciamento per tutte le app",
           "Puoi anche semplicemente non guardare gli annunci con premio; sono del tutto facoltativi"
         ]
       },
@@ -206,7 +208,8 @@
         "heading": "8. Cancellazione dei tuoi dati",
         "paragraphs": [
           "La disinstallazione dell'app elimina definitivamente il gioco salvato, il registro di viaggio e le impostazioni dal tuo dispositivo. Cancellare lo spazio di archiviazione dell'app tramite le impostazioni di sistema del dispositivo ha lo stesso effetto. Non conserviamo alcuna copia lato server da eliminare, poiché non ne viene mai creata alcuna.",
-          "Puoi reimpostare o eliminare l’ID pubblicitario Android dalle impostazioni privacy degli annunci del dispositivo e modificare le opzioni disponibili tramite UMP. Queste azioni non eliminano necessariamente i dati già trattati da Google o dai suoi partner pubblicitari. Per i dati detenuti dal fornitore o per richieste privacy, usa le risorse Google collegate nella sezione 5. Al momento non offriamo nell’app un comando per eliminare i dati conservati dal fornitore pubblicitario."
+          "Puoi reimpostare o eliminare l’ID pubblicitario Android dalle impostazioni privacy degli annunci del dispositivo e modificare le opzioni disponibili tramite UMP. Queste azioni non eliminano necessariamente i dati già trattati da Google o dai suoi partner pubblicitari. Per i dati detenuti dal fornitore o per richieste privacy, usa le risorse Google collegate nella sezione 5. Al momento non offriamo nell’app un comando per eliminare i dati conservati dal fornitore pubblicitario.",
+          "I log tecnici delle richieste generati da GitHub Pages e i dati pubblicitari e di prevenzione delle frodi trattati da Google e dai suoi partner pubblicitari sono conservati secondo le politiche di conservazione di GitHub e di Google."
         ]
       },
       {
@@ -220,17 +223,18 @@
       {
         "heading": "10. Privacy dei bambini",
         "paragraphs": [
-          "Il pubblico per età del gioco e la configurazione degli annunci rivolti ai bambini non sono ancora stati definiti. Prima di distribuire il gioco a un pubblico che includa bambini, verificheremo i requisiti applicabili, configureremo di conseguenza le richieste pubblicitarie e aggiorneremo questa informativa.",
-          "Non chiediamo consapevolmente ai bambini di fornire dati personali. L’SDK pubblicitario può comunque trattare dati del dispositivo o dell’app; la distribuzione ai bambini richiede quindi una verifica specifica della raccolta dei dati e delle impostazioni pubblicitarie.",
-          "Se ritieni che un bambino abbia fornito informazioni personali tramite l'app, contattaci e agiremo di conseguenza."
+          "L'app non è rivolta ai minori di 13 anni e non raccogliamo consapevolmente informazioni personali da minori. Poiché l'SDK pubblicitario può trattare automaticamente identificatori del dispositivo e dati tecnici, i minori di 13 anni (o al di sotto dell'età del consenso digitale del luogo in cui vivi) non dovrebbero usare l'app senza il consenso di un genitore o tutore.",
+          "Se ritieni che un minore abbia fornito informazioni personali tramite l'app, contattaci e le esamineremo e gestiremo tempestivamente."
         ]
       },
       {
         "heading": "11. I tuoi diritti",
         "paragraphs": [
-          "Le leggi sulla privacy come il GDPR e il CCPA ti danno il diritto di accedere, correggere, esportare o eliminare i dati personali conservati su di te, di revocare il consenso e di opporti alla vendita o alla condivisione dei tuoi dati.",
+          "A seconda di dove vivi, leggi sulla privacy come il GDPR e le leggi statali statunitensi sulla privacy (inclusi CCPA/CPRA) possono riconoscerti i diritti di accedere ai dati personali che ti riguardano, correggerli, esportarli o eliminarli, di revocare il consenso, di rifiutare la pubblicità mirata o la condivisione dei dati e di non subire discriminazioni per l'esercizio di tali diritti.",
+          "Basi giuridiche del trattamento (SEE, Regno Unito e Svizzera): la pubblicità personalizzata e il relativo uso dell'archiviazione e degli identificatori del dispositivo si basano sul tuo consenso. La distribuzione di annunci non personalizzati o limitati, la limitazione della frequenza, la misurazione aggregata e la prevenzione delle frodi si basano sul tuo consenso quando la legge lo richiede e, altrimenti, sul nostro legittimo interesse a finanziare un gioco gratuito e a prevenire abusi. Firebase Analytics si basa sul tuo consenso e resta disattivato finché non lo consenti. I log di hosting del sito e della versione per browser si basano sul legittimo interesse a erogare il sito e a mantenerlo sicuro.",
+          "Trasferimenti internazionali: Google LLC e GitHub, Inc. possono trattare dati tecnici e dell'SDK su server situati al di fuori del SEE, del Regno Unito e della Svizzera, anche negli Stati Uniti. Ove richiesto, tali trasferimenti si basano su garanzie riconosciute, come le clausole contrattuali tipo della Commissione europea o un quadro di adeguatezza applicabile.",
           "Non gestiamo account giocatore né profili di gioco lato server. Google e, in base alla distribuzione degli annunci, i suoi partner trattano i dati dell’SDK pubblicitario; non li associamo ai tuoi salvataggi locali.",
-          "Per i dati pubblicitari e i diritti privacy disponibili, consulta le risorse Google collegate nella sezione 5 e i controlli pubblicitari del dispositivo. Le opzioni privacy UMP sono disponibili dal menu del gioco quando il servizio lo richiede. L’indirizzo di contatto pubblicato deve essere attivo prima del rilascio, così potrai inviarci domande o richieste. Puoi disattivare l’analisi in qualsiasi momento dal menu del gioco."
+          "Per esercitare i tuoi diritti puoi eliminare i dati locali sul tuo dispositivo (sezione 8), disattivare l'analisi o modificare le scelte di consenso pubblicitario nel menu del gioco, gestire i dati detenuti da Google tramite le risorse Google sulla privacy (sezione 5) oppure scriverci all'indirizzo indicato nella sezione 13. Se ti trovi nel SEE, nel Regno Unito o in Svizzera, hai inoltre il diritto di presentare un reclamo alla tua autorità locale per la protezione dei dati."
         ]
       },
       {
