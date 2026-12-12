@@ -60,7 +60,6 @@ Ombak melemparkan Anda ke pantai asing. Di antara terumbu karang, bangkai kapal 
 
 - Berenanglah ke bangkai kapal saat air surut dan selamatkan perbekalan (Stamina −20 · Peralatan dan makanan yang memungkinkan)
 - Cari di garis pantai untuk mencari air segar dan makanan (Stamina −10 · Jalur stabil)
-- Langsung menuju ke hutan untuk mencari jalan keluar (Stamina −30 · Bahaya yang tidak diketahui)
 
 ## Tersedia dalam 13 bahasa
 

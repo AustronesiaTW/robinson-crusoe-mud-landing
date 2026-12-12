@@ -91,10 +91,6 @@
       "safe": {
         "label": "Tìm kiếm nước ngọt và thức ăn dọc bờ biển",
         "cost": "Thể lực −10 · Con đường vững chắc"
-      },
-      "danger": {
-        "label": "Đi thẳng vào rừng tìm lối thoát",
-        "cost": "Thể lực −30 · Nguy hiểm chưa biết"
       }
     }
   },

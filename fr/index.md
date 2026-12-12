@@ -60,7 +60,6 @@ Les vagues vous projettent sur un rivage inconnu. Au milieu des récifs, l'épav
 
 - Nagez jusqu'à l'épave à marée basse et récupérez des provisions (Endurance −20 · Outils et nourriture possibles)
 - Cherchez de l'eau douce et de la nourriture sur le rivage (Endurance −10 · Le chemin stable)
-- Dirigez-vous directement dans la jungle pour trouver une issue (Endurance −30 · Dangers inconnus)
 
 ## Disponible en 13 langues
 

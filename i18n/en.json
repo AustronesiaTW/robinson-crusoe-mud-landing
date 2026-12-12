@@ -6,8 +6,8 @@
     "ledeFontStyle": "italic"
   },
   "meta": {
-    "title": "Robinson Crusoe: The Castaway's Journal | Text Adventure Survival Game",
-    "description": "Survive the island, one choice at a time. A text adventure survival game with a 10-chapter story, crafting, random events, and voyage ratings — in 13 languages.",
+    "title": "Robinson Crusoe: The Castaway's Journal | Survival Text Adventure",
+    "description": "A free survival text adventure: play Robinson Crusoe through 10 chapters of choices, crafting and random events. Play in your browser or on Android.",
     "ogTitle": "Robinson Crusoe: The Castaway's Journal",
     "ogDescription": "Survive the island, one choice at a time. A 10-chapter text adventure survival game.",
     "ogLocale": "en_US"
@@ -91,10 +91,6 @@
       "safe": {
         "label": "Search the shoreline for fresh water and food",
         "cost": "Stamina −10 · The steady path"
-      },
-      "danger": {
-        "label": "Head straight into the jungle to find a way out",
-        "cost": "Stamina −30 · Unknown dangers"
       }
     }
   },

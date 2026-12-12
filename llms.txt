@@ -1,11 +1,11 @@
 # Robinson Crusoe: The Castaway's Journal
 
-> Survive the island, one choice at a time. A text adventure survival game with a 10-chapter story, crafting, random events, and voyage ratings — in 13 languages.
+> A free survival text adventure: play Robinson Crusoe through 10 chapters of choices, crafting and random events. Play in your browser or on Android.
 
 A text adventure survival game across ten chapters. Every choice is written into your journal. Available in 13 Languages.
 
 ## Pages
-- [Robinson Crusoe: The Castaway's Journal | Text Adventure Survival Game](https://robinson-crusoe.austronesia.tw/index.md): Survive the island, one choice at a time. A text adventure survival game with a 10-chapter story, crafting, random events, and voyage ratings — in 13 languages.
+- [Robinson Crusoe: The Castaway's Journal | Survival Text Adventure](https://robinson-crusoe.austronesia.tw/index.md): A free survival text adventure: play Robinson Crusoe through 10 chapters of choices, crafting and random events. Play in your browser or on Android.
 - [Play in Browser](https://robinson-crusoe.austronesia.tw/play/): Play free in your browser
 - [Privacy Policy | Robinson Crusoe: The Castaway's Journal](https://robinson-crusoe.austronesia.tw/privacy/index.md): Privacy policy for Robinson Crusoe: The Castaway's Journal — game progress stays on your device; Google Mobile Ads may process device and app data for rewarded and app open ads; Firebase Analytics collects usage statistics only if you allow it.
 

@@ -91,10 +91,6 @@
       "safe": {
         "label": "Cherchez de l'eau douce et de la nourriture sur le rivage",
         "cost": "Endurance −10 · Le chemin stable"
-      },
-      "danger": {
-        "label": "Dirigez-vous directement dans la jungle pour trouver une issue",
-        "cost": "Endurance −30 · Dangers inconnus"
       }
     }
   },

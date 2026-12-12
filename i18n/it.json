@@ -91,10 +91,6 @@
       "safe": {
         "label": "Cerca acqua dolce e cibo lungo la costa",
         "cost": "Resistenza −10 · Il percorso sicuro"
-      },
-      "danger": {
-        "label": "Dirigiti dritto nella giungla per trovare una via d'uscita",
-        "cost": "Resistenza −30 · Pericoli sconosciuti"
       }
     }
   },

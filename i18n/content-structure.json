@@ -34,8 +34,7 @@
   "playPreview": {
     "options": [
       { "id": "risky", "className": "risky" },
-      { "id": "safe", "className": "safe" },
-      { "id": "danger", "className": "danger" }
+      { "id": "safe", "className": "safe" }
     ]
   }
 }

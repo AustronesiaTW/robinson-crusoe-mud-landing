@@ -1,6 +1,6 @@
 ---
-title: "Robinson Crusoe: The Castaway's Journal | Text Adventure Survival Game"
-description: "Survive the island, one choice at a time. A text adventure survival game with a 10-chapter story, crafting, random events, and voyage ratings — in 13 languages."
+title: "Robinson Crusoe: The Castaway's Journal | Survival Text Adventure"
+description: "A free survival text adventure: play Robinson Crusoe through 10 chapters of choices, crafting and random events. Play in your browser or on Android."
 url: "https://robinson-crusoe.austronesia.tw/"
 lang: "en"
 ---
@@ -60,7 +60,6 @@ The waves hurl you onto an unfamiliar shore. Out among the reefs, the wreck of y
 
 - Swim to the wreck at low tide and salvage supplies (Stamina −20 · Possible tools and food)
 - Search the shoreline for fresh water and food (Stamina −10 · The steady path)
-- Head straight into the jungle to find a way out (Stamina −30 · Unknown dangers)
 
 ## Available in 13 Languages
 

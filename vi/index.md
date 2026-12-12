@@ -60,7 +60,6 @@ Sóng đánh bạn dạt vào một bờ biển xa lạ. Giữa các rạn san h
 
 - Bơi đến xác tàu khi thủy triều xuống và cứu hộ vật dụng (Thể lực −20 · Công cụ và thực phẩm có thể)
 - Tìm kiếm nước ngọt và thức ăn dọc bờ biển (Thể lực −10 · Con đường vững chắc)
-- Đi thẳng vào rừng tìm lối thoát (Thể lực −30 · Nguy hiểm chưa biết)
 
 ## Có sẵn bằng 13 ngôn ngữ
 

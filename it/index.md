@@ -60,7 +60,6 @@ Le onde ti scagliano su una spiaggia sconosciuta. Tra le barriere coralline, il 
 
 - Nuota fino al relitto con la bassa marea e recupera i rifornimenti (Resistenza −20 · Possibili strumenti e cibo)
 - Cerca acqua dolce e cibo lungo la costa (Resistenza −10 · Il percorso sicuro)
-- Dirigiti dritto nella giungla per trovare una via d'uscita (Resistenza −30 · Pericoli sconosciuti)
 
 ## Disponibile in 13 lingue
 

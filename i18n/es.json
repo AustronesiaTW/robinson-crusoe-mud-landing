@@ -91,10 +91,6 @@
       "safe": {
         "label": "Busca en la costa agua dulce y alimentos",
         "cost": "Resistencia −10 · El camino firme"
-      },
-      "danger": {
-        "label": "Dirígete directamente a la jungla para encontrar una salida",
-        "cost": "Resistencia −30 · Peligros desconocidos"
       }
     }
   },
