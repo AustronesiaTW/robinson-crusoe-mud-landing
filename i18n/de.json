@@ -91,10 +91,6 @@
       "safe": {
         "label": "Suche die Küste nach frischem Wasser und Nahrung ab",
         "cost": "Ausdauer −10 · Der stetige Weg"
-      },
-      "danger": {
-        "label": "Gehe direkt in den Dschungel, um einen Ausweg zu finden",
-        "cost": "Ausdauer −30 · Unbekannte Gefahren"
       }
     }
   },

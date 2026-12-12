@@ -60,7 +60,6 @@ As ondas jogam você em uma costa desconhecida. Entre os recifes, os destroços 
 
 - Nade até os destroços na maré baixa e resgate suprimentos (Vigor −20 · Possíveis ferramentas e alimentos)
 - Procure água doce e comida na costa (Vigor −10 · O caminho constante)
-- Vá direto para a selva para encontrar uma saída (Vigor −30 · Perigos desconhecidos)
 
 ## Disponível em 13 idiomas
 

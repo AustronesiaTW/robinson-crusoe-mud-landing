@@ -91,10 +91,6 @@
       "safe": {
         "label": "Procure água doce e comida na costa",
         "cost": "Vigor −10 · O caminho constante"
-      },
-      "danger": {
-        "label": "Vá direto para a selva para encontrar uma saída",
-        "cost": "Vigor −30 · Perigos desconhecidos"
       }
     }
   },

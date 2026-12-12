@@ -60,7 +60,6 @@ Las olas te arrojan a una costa desconocida. Entre los arrecifes, los restos de 
 
 - Nadar hasta los restos del naufragio durante la marea baja y recuperar suministros (Resistencia −20 · Posibles herramientas y alimentos)
 - Busca en la costa agua dulce y alimentos (Resistencia −10 · El camino firme)
-- Dirígete directamente a la jungla para encontrar una salida (Resistencia −30 · Peligros desconocidos)
 
 ## Disponible en 13 idiomas
 

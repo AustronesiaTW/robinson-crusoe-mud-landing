@@ -91,10 +91,6 @@
       "safe": {
         "label": "Cari di garis pantai untuk mencari air segar dan makanan",
         "cost": "Stamina −10 · Jalur stabil"
-      },
-      "danger": {
-        "label": "Langsung menuju ke hutan untuk mencari jalan keluar",
-        "cost": "Stamina −30 · Bahaya yang tidak diketahui"
       }
     }
   },

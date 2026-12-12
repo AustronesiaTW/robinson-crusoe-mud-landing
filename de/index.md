@@ -60,7 +60,6 @@ Die Wellen schleudern dich an ein unbekanntes Ufer. Draußen zwischen den Riffen
 
 - Bei Ebbe zum Wrack schwimmen und Vorräte bergen (Ausdauer −20 · Mögliche Werkzeuge und Lebensmittel)
 - Suche die Küste nach frischem Wasser und Nahrung ab (Ausdauer −10 · Der stetige Weg)
-- Gehe direkt in den Dschungel, um einen Ausweg zu finden (Ausdauer −30 · Unbekannte Gefahren)
 
 ## Verfügbar in 13 Sprachen
 
