@@ -18,8 +18,9 @@
   },
   "hero": {
     "title": "Robinson Crusoe: Das Tagebuch des Schiffbrüchigen",
-    "tagline": "Überlebe die Insel, eine Entscheidung nach der anderen.",
-    "sub": "Ein Text-Adventure-Überlebensspiel mit zehn Kapiteln. Jede Wahl wird in dein Tagebuch geschrieben.",
+    "tagline": "Textabenteuer auf einer einsamen Insel: Überlebe mit zwei Optionen pro Level",
+    "stageImageAlt": "Startbild: ein gestrandetes Segelschiff vor einem einsamen Inselstrand",
+    "excerpt": "Tosende Wellen schleudern dich an den Strand. Du bist durchnässt und völlig erschöpft, liegst im warmen Sand.",
     "imageAlt": "„Robinson Crusoe: The Castaway's Journal“-Titelbild"
   },
   "stores": {
@@ -34,9 +35,9 @@
       "big": "Google Play"
     },
     "web": {
-      "aria": "Kostenlos im Browser spielen",
-      "small": "Ohne Download",
-      "big": "Im Browser spielen"
+      "aria": "Jetzt kostenlos im Browser losspielen",
+      "big": "Jetzt losspielen",
+      "small": "Gratis im Browser, ohne Download"
     }
   },
   "features": {
@@ -78,29 +79,13 @@
       "ch10": "Kap. 10 · Heimkehr"
     }
   },
-  "playPreview": {
-    "title": "Ein Blick auf das Spiel",
-    "lede": "— Lies, wähle und lebe mit den Folgen —",
-    "day": "— TAG 1 AUF DRIFT —",
-    "narrative": "Die Wellen schleudern dich an ein unbekanntes Ufer. Draußen zwischen den Riffen treibt das Wrack deines Schiffes immer wieder ins Blickfeld, während Gewitterwolken aufziehen. Du bist durchnässt – aber lebendig.",
-    "options": {
-      "risky": {
-        "label": "Bei Ebbe zum Wrack schwimmen und Vorräte bergen",
-        "cost": "Ausdauer −20 · Mögliche Werkzeuge und Lebensmittel"
-      },
-      "safe": {
-        "label": "Suche die Küste nach frischem Wasser und Nahrung ab",
-        "cost": "Ausdauer −10 · Der stetige Weg"
-      }
-    }
-  },
   "languages": {
     "title": "Verfügbar in 13 Sprachen",
     "lede": "– Lies dein Abenteuer in deinen eigenen Worten –"
   },
   "finalCta": {
     "title": "Deine Insel wartet",
-    "body": "Lade das Spiel kostenlos herunter und beginne dein Tagebuch als Schiffbrüchiger.",
+    "body": "Beginne dein Abenteuer und triff deine erste Entscheidung.",
     "renderStores": true
   },
   "footer": {
@@ -247,5 +232,27 @@
         ]
       }
     ]
+  },
+  "screenshots": {
+    "title": "Screenshots",
+    "regionLabel": "Screenshots, seitlich scrollen",
+    "items": {
+      "night": {
+        "caption": "Knappe Vorräte. Jeder Schritt zählt.",
+        "alt": "Screenshot: der nächtliche Regensturm mit Vorräten und zwei Optionen"
+      },
+      "crafting": {
+        "caption": "Mach aus Fundstücken nützliche Werkzeuge",
+        "alt": "Screenshot: das Herstellungsfenster mit einer Liste herstellbarer Werkzeuge"
+      },
+      "footprint": {
+        "caption": "Zehn Kapitel auf einer wilden Insel",
+        "alt": "Screenshot: die Szene mit dem rätselhaften Fußabdruck und einer Illustration im Stil eines Stichs"
+      },
+      "logbook": {
+        "caption": "Werte deine Reise aus. Plane die nächste.",
+        "alt": "Screenshot: das Logbuch mit Gesamtstatistik und früheren Reisen"
+      }
+    }
   }
 }

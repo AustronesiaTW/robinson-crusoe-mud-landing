@@ -7,13 +7,27 @@ lang: "ja"
 
 # ロビンソン・クルーソー：漂流日誌
 
-島で生き延びる。選択はひとつずつ。
+無人島サバイバルのテキストアドベンチャー。各ステージは二択
 
-10 章にわたるテキストアドベンチャー・サバイバルゲーム。すべての選択が日誌に刻まれます。
+## 無人島に上陸
 
-- [ブラウザでプレイ](https://robinson-crusoe.austronesia.tw/play/?lang=ja)
+荒れ狂う巨浪に浜へ叩き上げられ、全身ずぶ濡れのまま力尽きて温かな砂に倒れ込んだ。目を開けると、青い空と揺れるヤシの木。
+
+- 浜辺を探索して物資を探す — 海岸線を探索し、難破船から流れ着いた有用な物がないか確認する (スタミナ −10)
+- 島の内陸へ向かう — 密林へ入り水源や食料を探すが、未知の危険に遭うかもしれない (スタミナ −13)
+
+ブラウザで無料・ダウンロード不要
+
+- [漂流をはじめる](https://robinson-crusoe.austronesia.tw/play/?lang=ja)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [プライバシーポリシー](https://robinson-crusoe.austronesia.tw/ja/privacy/)
+
+## スクリーンショット
+
+- 限られた物資。一歩ずつ選ぼう
+- 拾った素材を道具に変えよう
+- 全10章、無人島での物語
+- 航海を振り返り、次の旅へ
 
 ## ゲームの特徴
 
@@ -50,17 +64,6 @@ lang: "ja"
 - 第 9 章・反乱
 - 第 10 章・帰郷
 
-## ゲームを少し紹介
-
-— 読み、選び、その結果を受け入れる —
-
-— 漂流 1 日目 —
-
-波があなたを見知らぬ海岸へと打ち上げます。岩礁の向こうで難破船が見え隠れし、嵐の雲が集まり始めます。ずぶ濡れですが、生きています。
-
-- 干潮時に難破船まで泳いで物資を回収 (スタミナ −20 · 可能な道具と食料)
-- 海岸線で淡水と食料を探す (スタミナ −10 · 安定した道)
-
 ## 13 言語に対応
 
 — 自分の言葉で冒険を読もう —
@@ -81,8 +84,10 @@ lang: "ja"
 
 ## あなたの島が待っています
 
-無料でダウンロードして、漂流日誌を始めましょう。
+冒険をはじめて、最初の選択をしましょう。
 
-- [ブラウザでプレイ](https://robinson-crusoe.austronesia.tw/play/?lang=ja)
+ブラウザで無料・ダウンロード不要
+
+- [漂流をはじめる](https://robinson-crusoe.austronesia.tw/play/?lang=ja)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [プライバシーポリシー](https://robinson-crusoe.austronesia.tw/ja/privacy/)

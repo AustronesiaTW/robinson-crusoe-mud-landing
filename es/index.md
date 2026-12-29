@@ -7,13 +7,27 @@ lang: "es"
 
 # Robinson Crusoe: El diario del náufrago
 
-Sobrevive a la isla, una elección a la vez.
+Aventura de texto de supervivencia en una isla desierta, con dos opciones por nivel
 
-Un juego de supervivencia de aventuras de texto en diez capítulos. Cada elección está escrita en tu diario.
+## Desembarco en la isla
 
-- [Jugar en el navegador](https://robinson-crusoe.austronesia.tw/play/?lang=es)
+Las olas furiosas te arrojaron a la playa; empapado y exhausto, yaces sobre la arena tibia. Abres los ojos y ves el cielo azul y las palmeras de coco meciéndose.
+
+- Explorar la playa en busca de suministros — Recorre la costa para ver si hay objetos útiles arrastrados por el naufragio (Resistencia −10)
+- Adentrarte en la isla — Internarte en la selva para buscar agua y comida, aunque puede haber peligros desconocidos (Resistencia −13)
+
+Gratis en tu navegador, sin descargas
+
+- [Empezar a jugar](https://robinson-crusoe.austronesia.tw/play/?lang=es)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Política de privacidad](https://robinson-crusoe.austronesia.tw/es/privacy/)
+
+## Capturas del juego
+
+- Recursos limitados. Cada paso cuenta.
+- Convierte materiales en herramientas
+- Diez capítulos en una isla salvaje
+- Revisa tu viaje. Prepárate para el próximo.
 
 ## Características
 
@@ -50,17 +64,6 @@ Obtén una valoración de S a F con una reseña escrita de tu partida. Repasa tu
 - Cap. 9 · Motín
 - Cap. 10 · Regreso a casa
 
-## Un vistazo al juego
-
-— Lee, elige y afronta las consecuencias —
-
-— DÍA 1 A LA DERIVA —
-
-Las olas te arrojan a una costa desconocida. Entre los arrecifes, los restos de tu barco aparecen y desaparecen de la vista mientras se acumulan nubes de tormenta. Estás empapado, pero vivo.
-
-- Nadar hasta los restos del naufragio durante la marea baja y recuperar suministros (Resistencia −20 · Posibles herramientas y alimentos)
-- Busca en la costa agua dulce y alimentos (Resistencia −10 · El camino firme)
-
 ## Disponible en 13 idiomas
 
 — Lee tu aventura con tus propias palabras —
@@ -81,8 +84,10 @@ Las olas te arrojan a una costa desconocida. Entre los arrecifes, los restos de 
 
 ## Tu isla te está esperando
 
-Descárgalo gratis y comienza tu diario de náufrago.
+Empieza tu aventura y toma tu primera decisión.
 
-- [Jugar en el navegador](https://robinson-crusoe.austronesia.tw/play/?lang=es)
+Gratis en tu navegador, sin descargas
+
+- [Empezar a jugar](https://robinson-crusoe.austronesia.tw/play/?lang=es)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Política de privacidad](https://robinson-crusoe.austronesia.tw/es/privacy/)

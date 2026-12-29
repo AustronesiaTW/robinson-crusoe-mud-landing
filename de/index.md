@@ -7,13 +7,27 @@ lang: "de"
 
 # Robinson Crusoe: Das Tagebuch des Schiffbrüchigen
 
-Überlebe die Insel, eine Entscheidung nach der anderen.
+Textabenteuer auf einer einsamen Insel: Überlebe mit zwei Optionen pro Level
 
-Ein Text-Adventure-Überlebensspiel mit zehn Kapiteln. Jede Wahl wird in dein Tagebuch geschrieben.
+## Landung auf der Insel
 
-- [Im Browser spielen](https://robinson-crusoe.austronesia.tw/play/?lang=de)
+Tosende Wellen schleudern dich an den Strand. Du bist durchnässt und völlig erschöpft, liegst im warmen Sand.
+
+- Erkunde den Strand nach Vorräten — Suche entlang der Küste, ob nützliche Dinge vom Wrack angeschwemmt wurden (Ausdauer −10)
+- Geh ins Inselinnere — Dringe in den Dschungel vor, um Wasser und Nahrung zu finden, doch dort lauern unbekannte Gefahren (Ausdauer −13)
+
+Gratis im Browser, ohne Download
+
+- [Jetzt losspielen](https://robinson-crusoe.austronesia.tw/play/?lang=de)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Datenschutzrichtlinie](https://robinson-crusoe.austronesia.tw/de/privacy/)
+
+## Screenshots
+
+- Knappe Vorräte. Jeder Schritt zählt.
+- Mach aus Fundstücken nützliche Werkzeuge
+- Zehn Kapitel auf einer wilden Insel
+- Werte deine Reise aus. Plane die nächste.
 
 ## Funktionen
 
@@ -50,17 +64,6 @@ Erhalte eine Bewertung von S bis F mit einer schriftlichen Rückschau auf deinen
 - Kap. 9 · Meuterei
 - Kap. 10 · Heimkehr
 
-## Ein Blick auf das Spiel
-
-— Lies, wähle und lebe mit den Folgen —
-
-— TAG 1 AUF DRIFT —
-
-Die Wellen schleudern dich an ein unbekanntes Ufer. Draußen zwischen den Riffen treibt das Wrack deines Schiffes immer wieder ins Blickfeld, während Gewitterwolken aufziehen. Du bist durchnässt – aber lebendig.
-
-- Bei Ebbe zum Wrack schwimmen und Vorräte bergen (Ausdauer −20 · Mögliche Werkzeuge und Lebensmittel)
-- Suche die Küste nach frischem Wasser und Nahrung ab (Ausdauer −10 · Der stetige Weg)
-
 ## Verfügbar in 13 Sprachen
 
 – Lies dein Abenteuer in deinen eigenen Worten –
@@ -81,8 +84,10 @@ Die Wellen schleudern dich an ein unbekanntes Ufer. Draußen zwischen den Riffen
 
 ## Deine Insel wartet
 
-Lade das Spiel kostenlos herunter und beginne dein Tagebuch als Schiffbrüchiger.
+Beginne dein Abenteuer und triff deine erste Entscheidung.
 
-- [Im Browser spielen](https://robinson-crusoe.austronesia.tw/play/?lang=de)
+Gratis im Browser, ohne Download
+
+- [Jetzt losspielen](https://robinson-crusoe.austronesia.tw/play/?lang=de)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Datenschutzrichtlinie](https://robinson-crusoe.austronesia.tw/de/privacy/)

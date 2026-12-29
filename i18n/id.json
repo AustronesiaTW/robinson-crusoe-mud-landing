@@ -18,8 +18,9 @@
   },
   "hero": {
     "title": "Robinson Crusoe: Jurnal Penyintas Kapal Karam",
-    "tagline": "Bertahan hidup di pulau, satu pilihan demi satu.",
-    "sub": "Game petualangan teks untuk bertahan hidup dalam sepuluh bab. Setiap pilihan dicatat dalam jurnal Anda.",
+    "tagline": "Petualangan teks untuk bertahan hidup di pulau terpencil, dengan dua pilihan di setiap tahap",
+    "stageImageAlt": "Ilustrasi pembuka: kapal layar yang kandas di pantai sebuah pulau terpencil",
+    "excerpt": "Ombak ganas menghantammu ke pantai, tubuhmu basah kuyup dan lelah terkapar di pasir hangat. Saat membuka mata, kamu melihat langit biru dan pohon kelapa yang bergoyang.",
     "imageAlt": "Sampul Robinson Crusoe: Jurnal Penyintas Kapal Karam"
   },
   "stores": {
@@ -34,9 +35,9 @@
       "big": "Google Play"
     },
     "web": {
-      "aria": "Main gratis di browser",
-      "small": "Tanpa unduhan",
-      "big": "Main di Browser"
+      "aria": "Mulai bermain gratis di browser",
+      "big": "Mulai bermain",
+      "small": "Gratis di browser, tanpa unduhan"
     }
   },
   "features": {
@@ -78,29 +79,13 @@
       "ch10": "Bab 10 · Pulang"
     }
   },
-  "playPreview": {
-    "title": "Sekilas Permainan",
-    "lede": "— Baca, pilih, dan jalani konsekuensinya —",
-    "day": "— HARI 1 TERDAMPAR —",
-    "narrative": "Ombak melemparkan Anda ke pantai asing. Di antara terumbu karang, bangkai kapal Anda melayang masuk dan keluar dari pandangan saat awan badai berkumpul. Anda basah kuyup - tetapi masih hidup.",
-    "options": {
-      "risky": {
-        "label": "Berenanglah ke bangkai kapal saat air surut dan selamatkan perbekalan",
-        "cost": "Stamina −20 · Peralatan dan makanan yang memungkinkan"
-      },
-      "safe": {
-        "label": "Cari di garis pantai untuk mencari air segar dan makanan",
-        "cost": "Stamina −10 · Jalur stabil"
-      }
-    }
-  },
   "languages": {
     "title": "Tersedia dalam 13 bahasa",
     "lede": "— Baca petualangan Anda dengan kata-kata sendiri —"
   },
   "finalCta": {
     "title": "Pulau Anda sedang menunggu",
-    "body": "Unduh gratis dan mulai jurnal penyintas kapal karam Anda.",
+    "body": "Mulai petualangan Anda dan tentukan pilihan pertama.",
     "renderStores": true
   },
   "footer": {
@@ -247,5 +232,27 @@
         ]
       }
     ]
+  },
+  "screenshots": {
+    "title": "Cuplikan game",
+    "regionLabel": "Cuplikan game, geser ke samping",
+    "items": {
+      "night": {
+        "caption": "Persediaan terbatas. Tiap langkah berarti",
+        "alt": "Cuplikan game: adegan hujan deras malam hari, sumber daya, dan dua pilihan"
+      },
+      "crafting": {
+        "caption": "Ubah bahan temuan menjadi peralatan",
+        "alt": "Cuplikan game: jendela pembuatan berisi alat yang bisa dibuat"
+      },
+      "footprint": {
+        "caption": "Sepuluh bab di pulau terpencil",
+        "alt": "Cuplikan game: adegan jejak kaki misterius dengan gambar ukirannya"
+      },
+      "logbook": {
+        "caption": "Tinjau perjalanan Anda. Rencanakan perjalanan berikutnya.",
+        "alt": "Cuplikan game: catatan pelayaran berisi statistik dan perjalanan sebelumnya"
+      }
+    }
   }
 }

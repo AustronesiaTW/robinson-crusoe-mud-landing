@@ -52,14 +52,14 @@
 <link rel="icon" type="image/png" href="https://robinson-crusoe.austronesia.tw/assets/favicon.png">
 <style>
   :root {
-    --parchment: #FAF3E0;
-    --parchment-light: #F5EBD8;
-    --ink: #3D2B1F;
-    --leather: #5C4033;
-    --faded-brown: #6D5D4D;
-    --muted-brown: #795548;
-    --gold: #D4AF37;
-    --shadow: rgba(92, 64, 51, 0.15);
+    --parchment: #EFE3C2;
+    --parchment-light: #E3D2A8;
+    --ink: #1F2A33;
+    --leather: #2C3E4C;
+    --faded-brown: #4B5B66;
+    --muted-brown: #4B5B66;
+    --gold: #2C3E4C;
+    --shadow: rgba(31, 42, 51, 0.15);
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -72,7 +72,7 @@
   .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
 
   header {
-    display: flex; justify-content: space-between; align-items: center;
+    display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center;
     padding: 14px 20px; max-width: 720px; margin: 0 auto;
   }
   .brand { font-weight: bold; letter-spacing: 1px; }
@@ -92,32 +92,40 @@
     border: 1px solid var(--faded-brown); border-radius: 20px;
     padding: 5px 32px 5px 14px; cursor: pointer;
     -webkit-appearance: none; -moz-appearance: none; appearance: none;
-    max-width: 60vw; text-overflow: ellipsis;
+    max-width: 60vw; min-height: 44px; text-overflow: ellipsis;
   }
   .lang-switcher select:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
   .back-link {
     font-size: 0.85rem; text-decoration: none;
     border: 1px solid var(--faded-brown); border-radius: 20px; padding: 4px 14px;
   }
+  .doc, header, footer { overflow-wrap: anywhere; }
+  header > * { min-width: 0; max-width: 100%; }
 
   .doc { padding: 24px 0 56px; }
   .doc h1 { font-size: 1.6rem; letter-spacing: 1px; margin-bottom: 8px; }
   .doc .updated { font-size: 0.85rem; color: var(--muted-brown); margin-bottom: 20px; }
   .doc .intro {
-    background: var(--parchment-light); border: 1px solid rgba(92,64,51,0.2);
+    background: var(--parchment-light); border: 1px solid rgba(44,62,76,0.3);
     border-left: 3px solid var(--gold); border-radius: 6px;
     padding: 16px 18px; margin-bottom: 32px; font-size: 0.95rem;
   }
   .doc section { padding: 0; margin-bottom: 28px; }
   .doc h2 {
     font-size: 1.1rem; letter-spacing: 1px; margin-bottom: 10px;
-    padding-bottom: 6px; border-bottom: 1px solid rgba(92,64,51,0.2);
+    padding-bottom: 6px; border-bottom: 1px solid rgba(44,62,76,0.3);
   }
   .doc p { font-size: 0.93rem; margin-bottom: 10px; }
   .doc ul { margin: 0 0 10px 22px; }
   .doc li { font-size: 0.93rem; margin-bottom: 6px; }
 
   footer { text-align: center; padding: 24px 20px; font-size: 0.8rem; color: var(--faded-brown); }
+
+  h1,h2,.brand {font-family: "Kaiti TC", STKaiti, "BiauKai", "DFKai-SB", Georgia, 'Times New Roman', serif;}
+  :focus-visible {outline:3px solid var(--ink);outline-offset:3px;}
+  .back-link,footer a,.doc a {border-radius:10px 4px 9px 5px;min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;padding-inline:8px;max-width:100%;}
+  .doc a {overflow-wrap:anywhere;}
+  footer p:last-child {display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;}
 </style>
 </head>
 <body>

@@ -7,13 +7,27 @@ lang: "pt"
 
 # Robinson Crusoé: O Diário do Náufrago
 
-Sobreviva à ilha, uma escolha de cada vez.
+Aventura de sobrevivência em texto em uma ilha deserta, com duas opções por fase
 
-Um jogo de sobrevivência e aventura em texto em dez capítulos. Cada escolha é escrita em seu diário.
+## Desembarque na ilha deserta
 
-- [Jogar no navegador](https://robinson-crusoe.austronesia.tw/play/?lang=pt)
+Ondas furiosas o arremessam na praia. Encharcado e exausto, você cai sobre a areia morna.
+
+- Explorar a praia em busca de suprimentos — Vasculhe a costa para ver se há itens úteis trazidos pelo naufrágio (Vigor −10)
+- Ir para o interior da ilha — Entre na selva em busca de água e comida, mas talvez encontre perigos (Vigor −13)
+
+Grátis no navegador, sem download
+
+- [Começar a jogar](https://robinson-crusoe.austronesia.tw/play/?lang=pt)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Política de Privacidade](https://robinson-crusoe.austronesia.tw/pt/privacy/)
+
+## Imagens do jogo
+
+- Recursos limitados. Cada passo importa.
+- Transforme materiais em ferramentas
+- Dez capítulos em uma ilha selvagem
+- Reveja sua jornada. Planeje a próxima.
 
 ## Recursos
 
@@ -50,17 +64,6 @@ Ganhe uma avaliação de viagem de S a F com uma análise escrita da sua jornada
 - Cap. 9 · Motim
 - Cap. 10 · Regresso a casa
 
-## Um vislumbre do jogo
-
-— Leia, escolha e viva com isso —
-
-— DIA 1 À DERIVA —
-
-As ondas jogam você em uma costa desconhecida. Entre os recifes, os destroços do seu navio aparecem e desaparecem à medida que as nuvens de tempestade se acumulam. Você está encharcado – mas vivo.
-
-- Nade até os destroços na maré baixa e resgate suprimentos (Vigor −20 · Possíveis ferramentas e alimentos)
-- Procure água doce e comida na costa (Vigor −10 · O caminho constante)
-
 ## Disponível em 13 idiomas
 
 — Leia sua aventura com suas próprias palavras —
@@ -81,8 +84,10 @@ As ondas jogam você em uma costa desconhecida. Entre os recifes, os destroços 
 
 ## Sua ilha está esperando
 
-Baixe gratuitamente e comece o diário do seu náufrago.
+Comece sua aventura e faça sua primeira escolha.
 
-- [Jogar no navegador](https://robinson-crusoe.austronesia.tw/play/?lang=pt)
+Grátis no navegador, sem download
+
+- [Começar a jogar](https://robinson-crusoe.austronesia.tw/play/?lang=pt)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Política de Privacidade](https://robinson-crusoe.austronesia.tw/pt/privacy/)

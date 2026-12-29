@@ -7,13 +7,27 @@ lang: "id"
 
 # Robinson Crusoe: Jurnal Penyintas Kapal Karam
 
-Bertahan hidup di pulau, satu pilihan demi satu.
+Petualangan teks untuk bertahan hidup di pulau terpencil, dengan dua pilihan di setiap tahap
 
-Game petualangan teks untuk bertahan hidup dalam sepuluh bab. Setiap pilihan dicatat dalam jurnal Anda.
+## Mendarat di pulau terpencil
 
-- [Main di Browser](https://robinson-crusoe.austronesia.tw/play/?lang=id)
+Ombak ganas menghantammu ke pantai, tubuhmu basah kuyup dan lelah terkapar di pasir hangat. Saat membuka mata, kamu melihat langit biru dan pohon kelapa yang bergoyang.
+
+- Jelajahi pantai mencari bahan — Telusuri garis pantai untuk melihat apakah ada barang berguna dari kapal karam (Stamina −10)
+- Masuk ke pedalaman pulau — Masuk hutan mencari air dan makanan, tetapi bisa bertemu bahaya tak dikenal (Stamina −13)
+
+Gratis di browser, tanpa unduhan
+
+- [Mulai bermain](https://robinson-crusoe.austronesia.tw/play/?lang=id)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Kebijakan Privasi](https://robinson-crusoe.austronesia.tw/id/privacy/)
+
+## Cuplikan game
+
+- Persediaan terbatas. Tiap langkah berarti
+- Ubah bahan temuan menjadi peralatan
+- Sepuluh bab di pulau terpencil
+- Tinjau perjalanan Anda. Rencanakan perjalanan berikutnya.
 
 ## Fitur
 
@@ -50,17 +64,6 @@ Dapatkan peringkat S hingga F dengan ulasan tertulis atas perjalanan Anda. Baca 
 - Bab 9 · Pemberontakan
 - Bab 10 · Pulang
 
-## Sekilas Permainan
-
-— Baca, pilih, dan jalani konsekuensinya —
-
-— HARI 1 TERDAMPAR —
-
-Ombak melemparkan Anda ke pantai asing. Di antara terumbu karang, bangkai kapal Anda melayang masuk dan keluar dari pandangan saat awan badai berkumpul. Anda basah kuyup - tetapi masih hidup.
-
-- Berenanglah ke bangkai kapal saat air surut dan selamatkan perbekalan (Stamina −20 · Peralatan dan makanan yang memungkinkan)
-- Cari di garis pantai untuk mencari air segar dan makanan (Stamina −10 · Jalur stabil)
-
 ## Tersedia dalam 13 bahasa
 
 — Baca petualangan Anda dengan kata-kata sendiri —
@@ -81,8 +84,10 @@ Ombak melemparkan Anda ke pantai asing. Di antara terumbu karang, bangkai kapal 
 
 ## Pulau Anda sedang menunggu
 
-Unduh gratis dan mulai jurnal penyintas kapal karam Anda.
+Mulai petualangan Anda dan tentukan pilihan pertama.
 
-- [Main di Browser](https://robinson-crusoe.austronesia.tw/play/?lang=id)
+Gratis di browser, tanpa unduhan
+
+- [Mulai bermain](https://robinson-crusoe.austronesia.tw/play/?lang=id)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Kebijakan Privasi](https://robinson-crusoe.austronesia.tw/id/privacy/)

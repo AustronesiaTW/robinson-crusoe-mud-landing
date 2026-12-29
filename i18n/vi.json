@@ -18,8 +18,9 @@
   },
   "hero": {
     "title": "Robinson Crusoe: Nhật ký người sống sót",
-    "tagline": "Sống sót trên đảo, từng lựa chọn một.",
-    "sub": "Trò chơi sinh tồn phiêu lưu bằng văn bản gồm mười chương. Mọi lựa chọn đều được ghi vào nhật ký của bạn.",
+    "tagline": "Game phiêu lưu sinh tồn bằng văn bản trên đảo hoang, mỗi màn có hai lựa chọn",
+    "stageImageAlt": "Tranh mở đầu: con tàu buồm mắc cạn trên bãi biển của một hòn đảo hoang",
+    "excerpt": "Sóng dữ dội hất bạn lên bãi biển, người ướt sũng, kiệt sức nằm trên lớp cát ấm. Mở mắt ra, bạn thấy bầu trời xanh thẳm và những hàng dừa đung đưa.",
     "imageAlt": "Ảnh bìa Robinson Crusoe: Nhật ký người sống sót"
   },
   "stores": {
@@ -34,9 +35,9 @@
       "big": "Google Play"
     },
     "web": {
-      "aria": "Chơi miễn phí trên trình duyệt",
-      "small": "Không cần tải",
-      "big": "Chơi trên trình duyệt"
+      "aria": "Bắt đầu chơi miễn phí trên trình duyệt",
+      "big": "Bắt đầu chơi",
+      "small": "Miễn phí trên trình duyệt, không cần tải"
     }
   },
   "features": {
@@ -78,29 +79,13 @@
       "ch10": "Chương 10 · Trở về"
     }
   },
-  "playPreview": {
-    "title": "Một thoáng gameplay",
-    "lede": "— Đọc, lựa chọn và sống với hệ quả —",
-    "day": "— NGÀY 1 TRÔI DẠT —",
-    "narrative": "Sóng đánh bạn dạt vào một bờ biển xa lạ. Giữa các rạn san hô, xác tàu lúc ẩn lúc hiện khi mây bão tụ lại. Bạn ướt sũng — nhưng còn sống.",
-    "options": {
-      "risky": {
-        "label": "Bơi đến xác tàu khi thủy triều xuống và cứu hộ vật dụng",
-        "cost": "Thể lực −20 · Công cụ và thực phẩm có thể"
-      },
-      "safe": {
-        "label": "Tìm kiếm nước ngọt và thức ăn dọc bờ biển",
-        "cost": "Thể lực −10 · Con đường vững chắc"
-      }
-    }
-  },
   "languages": {
     "title": "Có sẵn bằng 13 ngôn ngữ",
     "lede": "— Đọc cuộc phiêu lưu bằng ngôn ngữ của bạn —"
   },
   "finalCta": {
     "title": "Hòn đảo của bạn đang chờ",
-    "body": "Tải xuống miễn phí và bắt đầu nhật ký của người sống sót.",
+    "body": "Bắt đầu cuộc phiêu lưu và đưa ra lựa chọn đầu tiên.",
     "renderStores": true
   },
   "footer": {
@@ -247,5 +232,27 @@
         ]
       }
     ]
+  },
+  "screenshots": {
+    "title": "Ảnh trong game",
+    "regionLabel": "Ảnh trong game, vuốt ngang để xem",
+    "items": {
+      "night": {
+        "caption": "Ít vật tư. Mỗi bước đều quan trọng",
+        "alt": "Ảnh trong game: cảnh mưa lớn ban đêm, tài nguyên và hai lựa chọn"
+      },
+      "crafting": {
+        "caption": "Biến vật liệu nhặt được thành công cụ",
+        "alt": "Ảnh trong game: cửa sổ chế tạo với các công cụ có thể làm"
+      },
+      "footprint": {
+        "caption": "Mười chương truyện trên đảo hoang",
+        "alt": "Ảnh trong game: cảnh dấu chân bí ẩn kèm tranh khắc"
+      },
+      "logbook": {
+        "caption": "Xem lại hành trình. Chuẩn bị chuyến sau.",
+        "alt": "Ảnh trong game: nhật ký hải trình với thống kê và các chuyến đã qua"
+      }
+    }
   }
 }

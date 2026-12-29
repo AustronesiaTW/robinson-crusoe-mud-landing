@@ -18,8 +18,9 @@
   },
   "hero": {
     "title": "Robinson Crusoé : le journal du naufragé",
-    "tagline": "Survivez sur l'île, un choix à la fois.",
-    "sub": "Un jeu de survie et d'aventure textuel réparti en dix chapitres. Chaque choix est écrit dans votre journal.",
+    "tagline": "Aventure textuelle de survie sur une île déserte : deux options à chaque étape",
+    "stageImageAlt": "Illustration d’ouverture : un voilier échoué sur la plage d’une île déserte",
+    "excerpt": "Des vagues déchaînées te projettent sur la plage. Trempé et épuisé, tu t’étends sur le sable tiède.",
     "imageAlt": "Couverture de Robinson Crusoé : The Castaway's Journal"
   },
   "stores": {
@@ -34,9 +35,9 @@
       "big": "Google Play"
     },
     "web": {
-      "aria": "Jouer gratuitement dans votre navigateur",
-      "small": "Sans téléchargement",
-      "big": "Jouer dans le navigateur"
+      "aria": "Commencer à jouer gratuitement dans votre navigateur",
+      "big": "Commencer à jouer",
+      "small": "Gratuit en ligne, sans téléchargement"
     }
   },
   "features": {
@@ -78,29 +79,13 @@
       "ch10": "Ch. 10 · Retrouvailles"
     }
   },
-  "playPreview": {
-    "title": "Un aperçu du jeu",
-    "lede": "— Lisez, choisissez et assumez les conséquences —",
-    "day": "— JOUR 1 À LA DÉRIVE —",
-    "narrative": "Les vagues vous projettent sur un rivage inconnu. Au milieu des récifs, l'épave de votre navire dérive et disparaît à mesure que les nuages ​​​​orageux se rassemblent. Vous êtes trempé – mais vivant.",
-    "options": {
-      "risky": {
-        "label": "Nagez jusqu'à l'épave à marée basse et récupérez des provisions",
-        "cost": "Endurance −20 · Outils et nourriture possibles"
-      },
-      "safe": {
-        "label": "Cherchez de l'eau douce et de la nourriture sur le rivage",
-        "cost": "Endurance −10 · Le chemin stable"
-      }
-    }
-  },
   "languages": {
     "title": "Disponible en 13 langues",
     "lede": "— Lisez votre aventure avec vos propres mots —"
   },
   "finalCta": {
     "title": "Votre île vous attend",
-    "body": "Téléchargez gratuitement et commencez le journal de votre naufragé.",
+    "body": "Commencez l’aventure et faites votre premier choix.",
     "renderStores": true
   },
   "footer": {
@@ -247,5 +232,27 @@
         ]
       }
     ]
+  },
+  "screenshots": {
+    "title": "Captures d’écran",
+    "regionLabel": "Captures d’écran, faites défiler sur le côté",
+    "items": {
+      "night": {
+        "caption": "Peu de ressources. Chaque pas compte.",
+        "alt": "Capture du jeu : l’averse en pleine nuit, les ressources et deux choix"
+      },
+      "crafting": {
+        "caption": "Transformez vos trouvailles en outils",
+        "alt": "Capture du jeu : la fenêtre de fabrication et les outils à créer"
+      },
+      "footprint": {
+        "caption": "Dix chapitres sur une île sauvage",
+        "alt": "Capture du jeu : la mystérieuse empreinte et sa gravure"
+      },
+      "logbook": {
+        "caption": "Revivez votre voyage. Préparez le prochain.",
+        "alt": "Capture du jeu : le journal de bord avec statistiques et parties passées"
+      }
+    }
   }
 }

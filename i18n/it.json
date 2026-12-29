@@ -18,8 +18,9 @@
   },
   "hero": {
     "title": "Robinson Crusoe: Il diario del naufrago",
-    "tagline": "Sopravvivi sull'isola, una scelta alla volta.",
-    "sub": "Un gioco di sopravvivenza avventuroso testuale suddiviso in dieci capitoli. Ogni scelta è scritta nel tuo diario.",
+    "tagline": "Avventura testuale di sopravvivenza su un’isola deserta: due opzioni per livello",
+    "stageImageAlt": "Illustrazione iniziale: un veliero arenato sulla spiaggia di un’isola deserta",
+    "excerpt": "Onde furiose ti hanno scaraventato sulla spiaggia. Sei fradicio, esausto, disteso sulla sabbia tiepida.",
     "imageAlt": "Copertina di Robinson Crusoe: The Castaway's Journal"
   },
   "stores": {
@@ -34,9 +35,9 @@
       "big": "Google Play"
     },
     "web": {
-      "aria": "Gioca gratis nel browser",
-      "small": "Senza download",
-      "big": "Gioca nel browser"
+      "aria": "Inizia a giocare gratis nel browser",
+      "big": "Inizia a giocare",
+      "small": "Gratis nel browser, senza download"
     }
   },
   "features": {
@@ -78,29 +79,13 @@
       "ch10": "Cap. 10 · Ritorno a casa"
     }
   },
-  "playPreview": {
-    "title": "Uno sguardo al gioco",
-    "lede": "— Leggi, scegli e affronta le conseguenze —",
-    "day": "— GIORNO 1 ALLA DERIVA —",
-    "narrative": "Le onde ti scagliano su una spiaggia sconosciuta. Tra le barriere coralline, il relitto della tua nave fluttua dentro e fuori dalla vista mentre si accumulano nuvole temporalesche. Sei fradicio, ma vivo.",
-    "options": {
-      "risky": {
-        "label": "Nuota fino al relitto con la bassa marea e recupera i rifornimenti",
-        "cost": "Resistenza −20 · Possibili strumenti e cibo"
-      },
-      "safe": {
-        "label": "Cerca acqua dolce e cibo lungo la costa",
-        "cost": "Resistenza −10 · Il percorso sicuro"
-      }
-    }
-  },
   "languages": {
     "title": "Disponibile in 13 lingue",
     "lede": "— Leggi la tua avventura con parole tue —"
   },
   "finalCta": {
     "title": "La tua isola ti sta aspettando",
-    "body": "Scaricalo gratuitamente e inizia il diario del tuo naufrago.",
+    "body": "Inizia l’avventura e fai la tua prima scelta.",
     "renderStores": true
   },
   "footer": {
@@ -247,5 +232,27 @@
         ]
       }
     ]
+  },
+  "screenshots": {
+    "title": "Schermate del gioco",
+    "regionLabel": "Schermate del gioco, scorri di lato",
+    "items": {
+      "night": {
+        "caption": "Poche risorse. Ogni passo conta.",
+        "alt": "Schermata del gioco: il temporale notturno, le risorse e due scelte"
+      },
+      "crafting": {
+        "caption": "Trasforma i materiali in strumenti",
+        "alt": "Schermata del gioco: la finestra di creazione con gli strumenti da costruire"
+      },
+      "footprint": {
+        "caption": "Dieci capitoli su un’isola selvaggia",
+        "alt": "Schermata del gioco: la scena dell’impronta misteriosa con la sua incisione"
+      },
+      "logbook": {
+        "caption": "Ripensa al viaggio. Prepara il prossimo.",
+        "alt": "Schermata del gioco: il diario di bordo con statistiche e partite passate"
+      }
+    }
   }
 }

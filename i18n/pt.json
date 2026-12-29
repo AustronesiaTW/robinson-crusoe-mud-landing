@@ -18,8 +18,9 @@
   },
   "hero": {
     "title": "Robinson Crusoé: O Diário do Náufrago",
-    "tagline": "Sobreviva à ilha, uma escolha de cada vez.",
-    "sub": "Um jogo de sobrevivência e aventura em texto em dez capítulos. Cada escolha é escrita em seu diário.",
+    "tagline": "Aventura de sobrevivência em texto em uma ilha deserta, com duas opções por fase",
+    "stageImageAlt": "Ilustração de abertura: um veleiro encalhado na praia de uma ilha deserta",
+    "excerpt": "Ondas furiosas o arremessam na praia. Encharcado e exausto, você cai sobre a areia morna.",
     "imageAlt": "Capa de Robinson Crusoé: O Diário do Náufrago"
   },
   "stores": {
@@ -34,9 +35,9 @@
       "big": "Google Play"
     },
     "web": {
-      "aria": "Jogue grátis no seu navegador",
-      "small": "Sem download",
-      "big": "Jogar no navegador"
+      "aria": "Começar a jogar grátis no navegador",
+      "big": "Começar a jogar",
+      "small": "Grátis no navegador, sem download"
     }
   },
   "features": {
@@ -78,29 +79,13 @@
       "ch10": "Cap. 10 · Regresso a casa"
     }
   },
-  "playPreview": {
-    "title": "Um vislumbre do jogo",
-    "lede": "— Leia, escolha e viva com isso —",
-    "day": "— DIA 1 À DERIVA —",
-    "narrative": "As ondas jogam você em uma costa desconhecida. Entre os recifes, os destroços do seu navio aparecem e desaparecem à medida que as nuvens de tempestade se acumulam. Você está encharcado – mas vivo.",
-    "options": {
-      "risky": {
-        "label": "Nade até os destroços na maré baixa e resgate suprimentos",
-        "cost": "Vigor −20 · Possíveis ferramentas e alimentos"
-      },
-      "safe": {
-        "label": "Procure água doce e comida na costa",
-        "cost": "Vigor −10 · O caminho constante"
-      }
-    }
-  },
   "languages": {
     "title": "Disponível em 13 idiomas",
     "lede": "— Leia sua aventura com suas próprias palavras —"
   },
   "finalCta": {
     "title": "Sua ilha está esperando",
-    "body": "Baixe gratuitamente e comece o diário do seu náufrago.",
+    "body": "Comece sua aventura e faça sua primeira escolha.",
     "renderStores": true
   },
   "footer": {
@@ -247,5 +232,27 @@
         ]
       }
     ]
+  },
+  "screenshots": {
+    "title": "Imagens do jogo",
+    "regionLabel": "Imagens do jogo, deslize para os lados",
+    "items": {
+      "night": {
+        "caption": "Recursos limitados. Cada passo importa.",
+        "alt": "Tela do jogo: a chuva forte à noite, os recursos e duas escolhas"
+      },
+      "crafting": {
+        "caption": "Transforme materiais em ferramentas",
+        "alt": "Tela do jogo: a janela de criação com as ferramentas que dá para fazer"
+      },
+      "footprint": {
+        "caption": "Dez capítulos em uma ilha selvagem",
+        "alt": "Tela do jogo: a cena da pegada misteriosa com sua gravura"
+      },
+      "logbook": {
+        "caption": "Reveja sua jornada. Planeje a próxima.",
+        "alt": "Tela do jogo: o diário de viagem com estatísticas e partidas anteriores"
+      }
+    }
   }
 }

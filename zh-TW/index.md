@@ -7,13 +7,27 @@ lang: "zh-Hant"
 
 # 魯賓遜漂流記：荒島日誌
 
-一場文字裡的荒島求生
+荒島求生文字冒險，每一關兩個抉擇
 
-十章劇情的文字冒險生存遊戲。每一個選擇，都寫進你的日誌。
+## 登陸荒島
 
-- [瀏覽器遊玩](https://robinson-crusoe.austronesia.tw/play/?lang=zh-TW)
+狂暴的巨浪將你沖上了沙灘，你渾身濕透、筋疲力盡地躺在溫暖的沙地上。睜開眼睛，只見蔚藍的天空和搖曳的椰子樹。
+
+- 探索海灘尋找物資 — 沿著海岸線搜索，看看有沒有從沉船漂來的有用物品 (體力 −10)
+- 前往島嶼內陸探險 — 深入叢林尋找水源和食物，但可能會遇到未知危險 (體力 −13)
+
+瀏覽器免費玩・免下載
+
+- [開始漂流](https://robinson-crusoe.austronesia.tw/play/?lang=zh-TW)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [隱私權政策](https://robinson-crusoe.austronesia.tw/zh-TW/privacy/)
+
+## 遊戲截圖
+
+- 物資有限，每一步都要取捨
+- 把拾來的材料，變成求生工具
+- 十章故事，親歷荒島歲月
+- 回顧這次航程，下次走得更遠
 
 ## 遊戲特色
 
@@ -50,17 +64,6 @@ lang: "zh-Hant"
 - 第九章・叛變的商船
 - 第十章・重返文明
 
-## 玩法一瞥
-
-— 閱讀、抉擇、承擔後果 —
-
-— 漂流第 1 天 —
-
-海浪把你拋上陌生的沙灘。遠處的船骸在礁石間若隱若現，暴風雨前的烏雲正在聚攏。你渾身濕透，但還活著。
-
-- 趁退潮游向船骸，搶救物資 (體力 −20・可能獲得工具與食物)
-- 先在岸邊尋找淡水與食物 (體力 −10・穩紮穩打)
-
 ## 支援 13 種語言
 
 — 用你的語言，讀你的冒險 —
@@ -81,8 +84,10 @@ lang: "zh-Hant"
 
 ## 你的荒島，正在等待
 
-免費下載，開始你的漂流日誌。
+開始冒險，做出你的第一個選擇。
 
-- [瀏覽器遊玩](https://robinson-crusoe.austronesia.tw/play/?lang=zh-TW)
+瀏覽器免費玩・免下載
+
+- [開始漂流](https://robinson-crusoe.austronesia.tw/play/?lang=zh-TW)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [隱私權政策](https://robinson-crusoe.austronesia.tw/zh-TW/privacy/)
