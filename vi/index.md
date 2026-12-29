@@ -21,6 +21,7 @@ Miễn phí trên trình duyệt, không cần tải
 - [Bắt đầu chơi](https://robinson-crusoe.austronesia.tw/play/?lang=vi)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Chính sách bảo mật](https://robinson-crusoe.austronesia.tw/vi/privacy/)
+- [Hướng dẫn tân thủ](https://robinson-crusoe.austronesia.tw/vi/guide/)
 
 ## Ảnh trong game
 
@@ -41,6 +42,8 @@ Lấy cảm hứng từ cuốn tiểu thuyết kinh điển — từ vụ đắm
 
 Thu thập nguồn cung cấp, thu thập nguyên liệu trên đảo và chế tạo các công cụ bạn cần. Bất kỳ vật phẩm nào cũng có thể là thứ giúp bạn sống sót.
 
+[Xem tất cả công thức](https://robinson-crusoe.austronesia.tw/vi/guide/#recipes)
+
 ### Sự kiện ngẫu nhiên
 
 Bão tố, dã thú, khách không mời - không có chuyến đi nào giống nhau. Cùng một sự lựa chọn có thể dẫn đến một số phận rất khác nhau.
@@ -56,13 +59,13 @@ Nhận xếp hạng từ S đến F kèm bài đánh giá về hành trình củ
 - Chương 1 · Đắm tàu
 - Chương 2 · Thu hồi vật tư
 - Chương 3 · Nơi trú ẩn
-- Chương 4 · Khám phá
-- Chương 5 · Tự lực
-- Chương 6 · Bờ biển xa
-- Chương 7 · Dấu chân
-- Chương 8 · Thứ Sáu
-- Chương 9 · Cuộc nổi loạn
-- Chương 10 · Trở về
+- Chương 4 · Chuẩn bị ra khơi
+- Chương 5 · Dấu chân bí ẩn
+- Chương 6 · Hang động bí ẩn
+- Chương 7 · Lên đường khám phá
+- Chương 8 · Friday
+- Chương 9 · Đóng xuồng
+- Chương 10 · Lựa chọn định mệnh
 
 ## Có sẵn bằng 13 ngôn ngữ
 
@@ -91,3 +94,4 @@ Miễn phí trên trình duyệt, không cần tải
 - [Bắt đầu chơi](https://robinson-crusoe.austronesia.tw/play/?lang=vi)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Chính sách bảo mật](https://robinson-crusoe.austronesia.tw/vi/privacy/)
+- [Hướng dẫn tân thủ](https://robinson-crusoe.austronesia.tw/vi/guide/)

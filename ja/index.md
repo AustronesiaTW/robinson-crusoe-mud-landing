@@ -21,6 +21,7 @@ lang: "ja"
 - [漂流をはじめる](https://robinson-crusoe.austronesia.tw/play/?lang=ja)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [プライバシーポリシー](https://robinson-crusoe.austronesia.tw/ja/privacy/)
+- [初心者攻略](https://robinson-crusoe.austronesia.tw/ja/guide/)
 
 ## スクリーンショット
 
@@ -41,6 +42,8 @@ lang: "ja"
 
 物資を回収し、島の材料を集め、必要な道具を作ります。どのアイテムもあなたを生かしてくれるかもしれません。
 
+[作成レシピを見る](https://robinson-crusoe.austronesia.tw/ja/guide/#recipes)
+
 ### ランダムイベント
 
 嵐、野獣、招かれざる客 — 二つとして同じ航海はありません。同じ選択が、まったく異なる運命を招く可能性があります。
@@ -56,13 +59,13 @@ lang: "ja"
 - 第 1 章・難破
 - 第 2 章・物資の回収
 - 第 3 章・避難場所
-- 第 4 章・島の探索
-- 第 5 章・自給自足
-- 第 6 章・遠い海岸
-- 第 7 章・足跡
+- 第 4 章・出航準備
+- 第 5 章・謎の足跡
+- 第 6 章・謎の洞窟
+- 第 7 章・探索へ
 - 第 8 章・フライデー
-- 第 9 章・反乱
-- 第 10 章・帰郷
+- 第 9 章・丸木舟づくり
+- 第 10 章・運命の選択
 
 ## 13 言語に対応
 
@@ -91,3 +94,4 @@ lang: "ja"
 - [漂流をはじめる](https://robinson-crusoe.austronesia.tw/play/?lang=ja)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [プライバシーポリシー](https://robinson-crusoe.austronesia.tw/ja/privacy/)
+- [初心者攻略](https://robinson-crusoe.austronesia.tw/ja/guide/)

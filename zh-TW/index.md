@@ -21,6 +21,7 @@ lang: "zh-Hant"
 - [開始漂流](https://robinson-crusoe.austronesia.tw/play/?lang=zh-TW)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [隱私權政策](https://robinson-crusoe.austronesia.tw/zh-TW/privacy/)
+- [新手攻略](https://robinson-crusoe.austronesia.tw/zh-TW/guide/)
 
 ## 遊戲截圖
 
@@ -41,6 +42,8 @@ lang: "zh-Hant"
 
 拾取漂流物資、收集島上素材，合成工具與求生裝備。每一件物品，都可能是活下去的關鍵。
 
+[看合成配方](https://robinson-crusoe.austronesia.tw/zh-TW/guide/#recipes)
+
 ### 隨機事件
 
 風暴、野獸、不速之客——每一次航程都不一樣。相同的選擇，可能迎來截然不同的命運。
@@ -56,13 +59,13 @@ lang: "zh-Hant"
 - 第一章・船難
 - 第二章・搶救物資
 - 第三章・棲身之所
-- 第四章・探索荒島
-- 第五章・自給自足
-- 第六章・島的另一面
-- 第七章・沙灘上的腳印
+- 第四章・整備啟航
+- 第五章・神秘腳印
+- 第六章・神秘洞穴
+- 第七章・前往探索
 - 第八章・星期五
-- 第九章・叛變的商船
-- 第十章・重返文明
+- 第九章・打造獨木舟
+- 第十章・命運的抉擇
 
 ## 支援 13 種語言
 
@@ -91,3 +94,4 @@ lang: "zh-Hant"
 - [開始漂流](https://robinson-crusoe.austronesia.tw/play/?lang=zh-TW)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [隱私權政策](https://robinson-crusoe.austronesia.tw/zh-TW/privacy/)
+- [新手攻略](https://robinson-crusoe.austronesia.tw/zh-TW/guide/)

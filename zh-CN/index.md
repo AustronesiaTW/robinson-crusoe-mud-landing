@@ -21,6 +21,7 @@ lang: "zh-Hans"
 - [开始漂流](https://robinson-crusoe.austronesia.tw/play/?lang=zh-CN)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [隐私政策](https://robinson-crusoe.austronesia.tw/zh-CN/privacy/)
+- [新手攻略](https://robinson-crusoe.austronesia.tw/zh-CN/guide/)
 
 ## 游戏截图
 
@@ -41,6 +42,8 @@ lang: "zh-Hans"
 
 抢救物资、收集岛上材料，制作你需要的工具。任何一件物品都可能成为活下去的关键。
 
+[查看合成配方](https://robinson-crusoe.austronesia.tw/zh-CN/guide/#recipes)
+
 ### 随机事件
 
 风暴、野兽、不速之客——没有两次漂流完全相同。同一个选择也可能带来截然不同的命运。
@@ -56,13 +59,13 @@ lang: "zh-Hans"
 - 第 1 章・船难
 - 第 2 章・抢救物资
 - 第 3 章・栖身之所
-- 第 4 章・探索荒岛
-- 第 5 章・自给自足
-- 第 6 章・岛的另一面
-- 第 7 章・沙滩上的脚印
+- 第 4 章・整备启航
+- 第 5 章・神秘脚印
+- 第 6 章・神秘洞穴
+- 第 7 章・前往探索
 - 第 8 章・星期五
-- 第 9 章・叛变的商船
-- 第 10 章・重返文明
+- 第 9 章・打造独木舟
+- 第 10 章・命运的抉择
 
 ## 支持 13 种语言
 
@@ -91,3 +94,4 @@ lang: "zh-Hans"
 - [开始漂流](https://robinson-crusoe.austronesia.tw/play/?lang=zh-CN)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [隐私政策](https://robinson-crusoe.austronesia.tw/zh-CN/privacy/)
+- [新手攻略](https://robinson-crusoe.austronesia.tw/zh-CN/guide/)

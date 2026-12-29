@@ -21,6 +21,7 @@ Gratis nel browser, senza download
 - [Inizia a giocare](https://robinson-crusoe.austronesia.tw/play/?lang=it)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Informativa sulla privacy](https://robinson-crusoe.austronesia.tw/it/privacy/)
+- [Guida per principianti](https://robinson-crusoe.austronesia.tw/it/guide/)
 
 ## Schermate del gioco
 
@@ -41,6 +42,8 @@ Ispirata al romanzo classico: dal naufragio al salvataggio, dieci capitoli e doz
 
 Recupera le scorte, raccogli i materiali dell'isola e crea gli strumenti di cui hai bisogno. Qualsiasi oggetto potrebbe essere quello che ti mantiene in vita.
 
+[Vedi tutte le ricette](https://robinson-crusoe.austronesia.tw/it/guide/#recipes)
+
 ### Eventi casuali
 
 Tempeste, bestie feroci, ospiti non invitati: non esistono due viaggi uguali. La stessa scelta può portare a un destino molto diverso.
@@ -56,13 +59,13 @@ Ottieni una valutazione da S a F con una recensione scritta della tua partita. S
 - Cap. 1 · Naufragio
 - Cap. 2 · Recupero
 - Cap. 3 · Rifugio
-- Cap. 4 · Esplorazione
-- Cap. 5 · Autosufficienza
-- Cap. 6 · La sponda lontana
-- Cap. 7 · L'impronta
+- Cap. 4 · Prepararsi a salpare
+- Cap. 5 · Impronta misteriosa
+- Cap. 6 · Grotta misteriosa
+- Cap. 7 · Partire in esplorazione
 - Cap. 8 · Venerdì
-- Cap. 9 · Ammutinamento
-- Cap. 10 · Ritorno a casa
+- Cap. 9 · La canoa
+- Cap. 10 · Scelta del destino
 
 ## Disponibile in 13 lingue
 
@@ -91,3 +94,4 @@ Gratis nel browser, senza download
 - [Inizia a giocare](https://robinson-crusoe.austronesia.tw/play/?lang=it)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Informativa sulla privacy](https://robinson-crusoe.austronesia.tw/it/privacy/)
+- [Guida per principianti](https://robinson-crusoe.austronesia.tw/it/guide/)
