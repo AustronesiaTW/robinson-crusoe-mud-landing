@@ -8,6 +8,19 @@ A desert island survival text adventure with two choices per stage Available in 
 - [Robinson Crusoe: The Castaway's Journal | Survival Text Adventure](https://robinson-crusoe.austronesia.tw/index.md): A free survival text adventure: play Robinson Crusoe through 10 chapters of choices, crafting and random events. Play in your browser or on Android.
 - [Start playing](https://robinson-crusoe.austronesia.tw/play/): Start playing free in your browser
 - [Privacy Policy | Robinson Crusoe: The Castaway's Journal](https://robinson-crusoe.austronesia.tw/privacy/index.md): Privacy policy for Robinson Crusoe: The Castaway's Journal — game progress stays on your device; Google Mobile Ads may process device and app data for rewarded and app open ads; Firebase Analytics collects usage statistics only if you allow it.
+- [Robinson Crusoe Beginner's Guide: Stamina & Crafting](https://robinson-crusoe.austronesia.tw/guide/index.md): Compare the Chapter 1 routes, manage your stamina and check all 15 crafting recipes in this free survival text adventure.
+- [魯賓遜漂流記：荒島日誌｜新手攻略與合成配方](https://robinson-crusoe.austronesia.tw/zh-TW/guide/index.md): 第一章路線比較、體力管理、15 個合成配方一覽。免費荒島求生文字遊戲新手攻略。
+- [鲁滨逊漂流记：荒岛日志｜新手攻略与合成配方](https://robinson-crusoe.austronesia.tw/zh-CN/guide/index.md): 第1章路线对比、体力管理、15个合成配方一览。免费荒岛求生文字游戏新手攻略。
+- [Robinson Crusoe: guía para principiantes y recetas](https://robinson-crusoe.austronesia.tw/es/guide/index.md): Compara las rutas del capítulo 1, gestiona tu resistencia y consulta las 15 recetas de fabricación de esta aventura textual gratuita de supervivencia.
+- [Guia de Robinson Crusoé para iniciantes: resistência e receitas](https://robinson-crusoe.austronesia.tw/pt/guide/index.md): Compare as rotas do capítulo 1, gerencie sua resistência e confira as 15 receitas de fabricação desta aventura textual gratuita de sobrevivência.
+- [Robinson Crusoé : guide débutant, endurance et fabrication](https://robinson-crusoe.austronesia.tw/fr/guide/index.md): Compare les routes du chapitre 1, gère ton endurance et découvre les 15 recettes de fabrication de ce jeu de survie textuel gratuit.
+- [Guida a Robinson Crusoe per principianti: resistenza e ricette](https://robinson-crusoe.austronesia.tw/it/guide/index.md): Confronta i percorsi del capitolo 1, gestisci la resistenza e scopri le 15 ricette di questa avventura testuale di sopravvivenza gratis.
+- [Robinson Crusoe: Anfänger-Guide zu Ausdauer und Rezepten](https://robinson-crusoe.austronesia.tw/de/guide/index.md): Tipps für Anfänger: Vergleiche die Routen in Kapitel 1, teile deine Ausdauer ein und entdecke alle 15 Rezepte im kostenlosen Survival-Textabenteuer.
+- [ロビンソン・クルーソー：漂流日誌｜初心者攻略と作成レシピ](https://robinson-crusoe.austronesia.tw/ja/guide/index.md): 無料の無人島サバイバル・テキストアドベンチャーの初心者向け攻略ガイド。第1章のルート比較、体力管理、全15種のクラフトレシピを紹介。
+- [로빈슨 크루소: 조난자의 일지 | 초보 공략·제작법](https://robinson-crusoe.austronesia.tw/ko/guide/index.md): 1장 루트 비교, 체력 관리, 제작법 15가지 총정리. 무료 무인도 생존 텍스트 어드벤처 초보 공략.
+- [Hướng dẫn tân thủ Robinson Crusoe: Sức bền và chế tạo](https://robinson-crusoe.austronesia.tw/vi/guide/index.md): So sánh các lộ trình ở Chương 1, học cách quản lý sức bền và xem đủ 15 công thức chế tạo trong game phiêu lưu sinh tồn bằng văn bản miễn phí này.
+- [Panduan Pemula Robinson Crusoe: Stamina dan Crafting](https://robinson-crusoe.austronesia.tw/id/guide/index.md): Bandingkan rute di Bab 1, atur stamina, dan lihat 15 resep crafting dalam game petualangan teks gratis bertema survival ini.
+- [Робинзон Крузо: гайд для новичков и рецепты крафта](https://robinson-crusoe.austronesia.tw/ru/guide/index.md): Сравни маршруты главы 1, узнай, как беречь выносливость, и изучи все 15 рецептов крафта в бесплатном текстовом квесте на выживание.
 
 ## Other languages
 - [魯賓遜漂流記：荒島日誌](https://robinson-crusoe.austronesia.tw/zh-TW/index.md): 繁體中文

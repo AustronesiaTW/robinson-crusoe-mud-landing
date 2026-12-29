@@ -21,6 +21,7 @@ Gratis im Browser, ohne Download
 - [Jetzt losspielen](https://robinson-crusoe.austronesia.tw/play/?lang=de)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Datenschutzrichtlinie](https://robinson-crusoe.austronesia.tw/de/privacy/)
+- [Anfänger-Guide](https://robinson-crusoe.austronesia.tw/de/guide/)
 
 ## Screenshots
 
@@ -41,6 +42,8 @@ Inspiriert vom klassischen Roman – vom Schiffbruch bis zur Rettung – formen 
 
 Rette Vorräte, sammle Inselmaterialien und stelle die Werkzeuge her, die du brauchst. Jeder Gegenstand könnte derjenige sein, der dich am Leben hält.
 
+[Alle Rezepte ansehen](https://robinson-crusoe.austronesia.tw/de/guide/#recipes)
+
 ### Zufällige Ereignisse
 
 Stürme, wilde Tiere, ungebetene Gäste – keine Reise gleicht der anderen. Die gleiche Wahl kann zu einem ganz anderen Schicksal führen.
@@ -56,13 +59,13 @@ Erhalte eine Bewertung von S bis F mit einer schriftlichen Rückschau auf deinen
 - Kap. 1 · Schiffswrack
 - Kap. 2 · Bergung
 - Kap. 3 · Zuflucht
-- Kap. 4 · Erkundung
-- Kap. 5 · Eigenständigkeit
-- Kap. 6 · Das ferne Ufer
-- Kap. 7 · Der Fußabdruck
+- Kap. 4 · Aufbruch vorbereiten
+- Kap. 5 · Mysteriöser Fußabdruck
+- Kap. 6 · Geheime Höhle
+- Kap. 7 · Aufbruch zur Erkundung
 - Kap. 8 · Freitag
-- Kap. 9 · Meuterei
-- Kap. 10 · Heimkehr
+- Kap. 9 · Das Kanu
+- Kap. 10 · Schicksalsentscheidung
 
 ## Verfügbar in 13 Sprachen
 
@@ -91,3 +94,4 @@ Gratis im Browser, ohne Download
 - [Jetzt losspielen](https://robinson-crusoe.austronesia.tw/play/?lang=de)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Datenschutzrichtlinie](https://robinson-crusoe.austronesia.tw/de/privacy/)
+- [Anfänger-Guide](https://robinson-crusoe.austronesia.tw/de/guide/)

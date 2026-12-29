@@ -21,6 +21,7 @@ lang: "ru"
 - [Начать игру](https://robinson-crusoe.austronesia.tw/play/?lang=ru)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Политика конфиденциальности](https://robinson-crusoe.austronesia.tw/ru/privacy/)
+- [Гайд для новичков](https://robinson-crusoe.austronesia.tw/ru/guide/)
 
 ## Скриншоты
 
@@ -41,6 +42,8 @@ lang: "ru"
 
 Собирайте припасы, собирайте островные материалы и создавайте необходимые инструменты. Любой предмет может сохранить вам жизнь.
 
+[Все рецепты](https://robinson-crusoe.austronesia.tw/ru/guide/#recipes)
+
 ### Случайные события
 
 Штормы, дикие звери, незваные гости — нет двух одинаковых путешествий. Тот же выбор может привести к совершенно разной судьбе.
@@ -54,15 +57,15 @@ lang: "ru"
 — Десять глав, десять путешествий —
 
 - Гл. 1 · Кораблекрушение
-- Гл. 2 · Спасение
+- Гл. 2 · Спасение припасов
 - Гл. 3 · Укрытие
-- Гл. 4 · Исследование
-- Гл. 5 · Самостоятельность
-- Гл. 6 · Дальний берег
-- Гл. 7 · След
+- Гл. 4 · Подготовка к отплытию
+- Гл. 5 · Таинственный след
+- Гл. 6 · Таинственная пещера
+- Гл. 7 · Выход на разведку
 - Гл. 8 · Пятница
-- Гл. 9 · Мятеж
-- Гл. 10 · Возвращение домой
+- Гл. 9 · Каноэ
+- Гл. 10 · Выбор судьбы
 
 ## Доступно на 13 языках
 
@@ -91,3 +94,4 @@ lang: "ru"
 - [Начать игру](https://robinson-crusoe.austronesia.tw/play/?lang=ru)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Политика конфиденциальности](https://robinson-crusoe.austronesia.tw/ru/privacy/)
+- [Гайд для новичков](https://robinson-crusoe.austronesia.tw/ru/guide/)

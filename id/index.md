@@ -21,6 +21,7 @@ Gratis di browser, tanpa unduhan
 - [Mulai bermain](https://robinson-crusoe.austronesia.tw/play/?lang=id)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Kebijakan Privasi](https://robinson-crusoe.austronesia.tw/id/privacy/)
+- [Panduan Pemula](https://robinson-crusoe.austronesia.tw/id/guide/)
 
 ## Cuplikan game
 
@@ -41,6 +42,8 @@ Terinspirasi oleh novel klasik — mulai dari kapal karam hingga penyelamatan, s
 
 Simpan persediaan, kumpulkan bahan-bahan pulau, dan buat peralatan yang Anda butuhkan. Barang apa pun mungkin yang membuat Anda tetap hidup.
 
+[Lihat semua resep](https://robinson-crusoe.austronesia.tw/id/guide/#recipes)
+
 ### Peristiwa Acak
 
 Badai, binatang buas, tamu tak diundang — tidak ada dua pelayaran yang sama. Pilihan yang sama bisa membawa nasib yang sangat berbeda.
@@ -56,13 +59,13 @@ Dapatkan peringkat S hingga F dengan ulasan tertulis atas perjalanan Anda. Baca 
 - Bab 1 · Bangkai kapal
 - Bab 2 · Penyelamatan
 - Bab 3 · Tempat berlindung
-- Bab 4 · Eksplorasi
-- Bab 5 · Kemandirian
-- Bab 6 · Pantai Jauh
-- Bab 7 · Jejak Kaki
-- Bab 8 · Jumat
-- Bab 9 · Pemberontakan
-- Bab 10 · Pulang
+- Bab 4 · Bersiap untuk berlayar
+- Bab 5 · Jejak kaki misterius
+- Bab 6 · Gua misterius
+- Bab 7 · Berangkat menjelajah
+- Bab 8 · Friday
+- Bab 9 · Membuat kano
+- Bab 10 · Pilihan takdir
 
 ## Tersedia dalam 13 bahasa
 
@@ -91,3 +94,4 @@ Gratis di browser, tanpa unduhan
 - [Mulai bermain](https://robinson-crusoe.austronesia.tw/play/?lang=id)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Kebijakan Privasi](https://robinson-crusoe.austronesia.tw/id/privacy/)
+- [Panduan Pemula](https://robinson-crusoe.austronesia.tw/id/guide/)

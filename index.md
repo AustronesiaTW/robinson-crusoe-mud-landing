@@ -21,6 +21,7 @@ Free in your browser, no download
 - [Start playing](https://robinson-crusoe.austronesia.tw/play/?lang=en)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Privacy Policy](https://robinson-crusoe.austronesia.tw/privacy/)
+- [Beginner's Guide](https://robinson-crusoe.austronesia.tw/guide/)
 
 ## Screenshots
 
@@ -41,6 +42,8 @@ Inspired by the classic novel — from shipwreck to rescue, ten chapters and doz
 
 Salvage supplies, gather island materials, and craft the tools you need. Any item might be the one that keeps you alive.
 
+[See all recipes](https://robinson-crusoe.austronesia.tw/guide/#recipes)
+
 ### Random Events
 
 Storms, wild beasts, uninvited guests — no two voyages are alike. The same choice can lead to a very different fate.
@@ -56,13 +59,13 @@ Earn an S-to-F voyage grade with a written review of your run. Browse your voyag
 - Ch. 1 · Shipwreck
 - Ch. 2 · Salvage
 - Ch. 3 · Shelter
-- Ch. 4 · Exploration
-- Ch. 5 · Self-Reliance
-- Ch. 6 · The Far Shore
-- Ch. 7 · The Footprint
+- Ch. 4 · Setting Sail
+- Ch. 5 · The Footprint
+- Ch. 6 · The Cave
+- Ch. 7 · Setting Out
 - Ch. 8 · Friday
-- Ch. 9 · Mutiny
-- Ch. 10 · Homecoming
+- Ch. 9 · The Canoe
+- Ch. 10 · A Fateful Choice
 
 ## Available in 13 Languages
 
@@ -91,3 +94,4 @@ Free in your browser, no download
 - [Start playing](https://robinson-crusoe.austronesia.tw/play/?lang=en)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Privacy Policy](https://robinson-crusoe.austronesia.tw/privacy/)
+- [Beginner's Guide](https://robinson-crusoe.austronesia.tw/guide/)

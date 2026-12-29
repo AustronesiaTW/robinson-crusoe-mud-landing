@@ -21,6 +21,7 @@ Grátis no navegador, sem download
 - [Começar a jogar](https://robinson-crusoe.austronesia.tw/play/?lang=pt)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Política de Privacidade](https://robinson-crusoe.austronesia.tw/pt/privacy/)
+- [Guia para iniciantes](https://robinson-crusoe.austronesia.tw/pt/guide/)
 
 ## Imagens do jogo
 
@@ -41,6 +42,8 @@ Inspirado no romance clássico – do naufrágio ao resgate, dez capítulos e de
 
 Resgate suprimentos, reúna materiais da ilha e crie as ferramentas que você precisa. Qualquer item pode ser aquele que o mantém vivo.
 
+[Ver todas as receitas](https://robinson-crusoe.austronesia.tw/pt/guide/#recipes)
+
 ### Eventos Aleatórios
 
 Tempestades, feras, visitantes indesejados — não há duas viagens iguais. A mesma escolha pode levar a um destino muito diferente.
@@ -56,13 +59,13 @@ Ganhe uma avaliação de viagem de S a F com uma análise escrita da sua jornada
 - Cap. 1 · Naufrágio
 - Cap. 2 · Resgate
 - Cap. 3 · Abrigo
-- Cap. 4 · Exploração
-- Cap. 5 · Autossuficiência
-- Cap. 6 · A Costa Distante
-- Cap. 7 · A Pegada
+- Cap. 4 · Preparar-se para zarpar
+- Cap. 5 · Pegada misteriosa
+- Cap. 6 · Caverna misteriosa
+- Cap. 7 · Partir para explorar
 - Cap. 8 · Sexta-feira
-- Cap. 9 · Motim
-- Cap. 10 · Regresso a casa
+- Cap. 9 · A canoa
+- Cap. 10 · Escolha do destino
 
 ## Disponível em 13 idiomas
 
@@ -91,3 +94,4 @@ Grátis no navegador, sem download
 - [Começar a jogar](https://robinson-crusoe.austronesia.tw/play/?lang=pt)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Política de Privacidade](https://robinson-crusoe.austronesia.tw/pt/privacy/)
+- [Guia para iniciantes](https://robinson-crusoe.austronesia.tw/pt/guide/)

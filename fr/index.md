@@ -21,6 +21,7 @@ Gratuit en ligne, sans téléchargement
 - [Commencer à jouer](https://robinson-crusoe.austronesia.tw/play/?lang=fr)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Politique de confidentialité](https://robinson-crusoe.austronesia.tw/fr/privacy/)
+- [Guide du débutant](https://robinson-crusoe.austronesia.tw/fr/guide/)
 
 ## Captures d’écran
 
@@ -41,6 +42,8 @@ Inspirés du roman classique — du naufrage au sauvetage, dix chapitres et des 
 
 Récupérez les fournitures, rassemblez les matériaux de l'île et fabriquez les outils dont vous avez besoin. N’importe quel objet peut être celui qui vous maintient en vie.
 
+[Voir toutes les recettes](https://robinson-crusoe.austronesia.tw/fr/guide/#recipes)
+
 ### Événements aléatoires
 
 Tempêtes, bêtes sauvages, invités indésirables : il n'y a pas deux voyages pareils. Le même choix peut conduire à un sort très différent.
@@ -56,13 +59,13 @@ Obtenez une note de S à F accompagnée d’une évaluation écrite de votre par
 - Ch. 1 · Naufrage
 - Ch. 2 · Récupération
 - Ch. 3 · Refuge
-- Ch. 4 · Exploration
-- Ch. 5 · Autonomie
-- Ch. 6 · La rive lointaine
-- Ch. 7 · L'empreinte
+- Ch. 4 · Préparer le départ
+- Ch. 5 · Empreinte mystérieuse
+- Ch. 6 · Grotte mystérieuse
+- Ch. 7 · Partir en exploration
 - Ch. 8 · Vendredi
-- Ch. 9 · Mutinerie
-- Ch. 10 · Retrouvailles
+- Ch. 9 · La pirogue
+- Ch. 10 · Choix du destin
 
 ## Disponible en 13 langues
 
@@ -91,3 +94,4 @@ Gratuit en ligne, sans téléchargement
 - [Commencer à jouer](https://robinson-crusoe.austronesia.tw/play/?lang=fr)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Politique de confidentialité](https://robinson-crusoe.austronesia.tw/fr/privacy/)
+- [Guide du débutant](https://robinson-crusoe.austronesia.tw/fr/guide/)

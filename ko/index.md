@@ -21,6 +21,7 @@ lang: "ko"
 - [표류 시작하기](https://robinson-crusoe.austronesia.tw/play/?lang=ko)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [개인 정보 보호 정책](https://robinson-crusoe.austronesia.tw/ko/privacy/)
+- [초보 공략](https://robinson-crusoe.austronesia.tw/ko/guide/)
 
 ## 게임 스크린샷
 
@@ -41,6 +42,8 @@ lang: "ko"
 
 보급품을 회수하고, 섬 재료를 수집하고, 필요한 도구를 제작하세요. 어떤 아이템이라도 당신을 살아있게 해주는 아이템이 될 수 있습니다.
 
+[제작법 전체 보기](https://robinson-crusoe.austronesia.tw/ko/guide/#recipes)
+
 ### 무작위 이벤트
 
 폭풍, 야수, 불청객이 찾아옵니다. 똑같은 항해는 두 번 다시 없으며, 같은 선택도 전혀 다른 운명을 부를 수 있습니다.
@@ -56,13 +59,13 @@ lang: "ko"
 - 1장 · 난파
 - 2장 · 물자 회수
 - 3장 · 피난처
-- 4장 · 탐험
-- 5장 · 자립
-- 6장 · 먼 해안
-- 7장 · 발자국
+- 4장 · 출항 준비
+- 5장 · 수상한 발자국
+- 6장 · 수상한 동굴
+- 7장 · 탐사 출발
 - 8장 · 프라이데이
-- 9장 · 반란
-- 10장 · 귀환
+- 9장 · 카누 만들기
+- 10장 · 운명의 선택
 
 ## 13개 언어로 이용 가능
 
@@ -91,3 +94,4 @@ lang: "ko"
 - [표류 시작하기](https://robinson-crusoe.austronesia.tw/play/?lang=ko)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [개인 정보 보호 정책](https://robinson-crusoe.austronesia.tw/ko/privacy/)
+- [초보 공략](https://robinson-crusoe.austronesia.tw/ko/guide/)
