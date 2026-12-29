@@ -7,13 +7,27 @@ lang: "fr"
 
 # Robinson Crusoé : le journal du naufragé
 
-Survivez sur l'île, un choix à la fois.
+Aventure textuelle de survie sur une île déserte : deux options à chaque étape
 
-Un jeu de survie et d'aventure textuel réparti en dix chapitres. Chaque choix est écrit dans votre journal.
+## Accoster sur l’île déserte
 
-- [Jouer dans le navigateur](https://robinson-crusoe.austronesia.tw/play/?lang=fr)
+Des vagues déchaînées te projettent sur la plage. Trempé et épuisé, tu t’étends sur le sable tiède.
+
+- Explorer la plage pour trouver des ressources — Parcourir le rivage pour voir si des objets utiles ont dérivé de l’épave (Endurance −10)
+- Partir explorer l’intérieur de l’île — S’enfoncer dans la jungle pour chercher de l’eau et de la nourriture, mais tu peux rencontrer un danger inconnu (Endurance −13)
+
+Gratuit en ligne, sans téléchargement
+
+- [Commencer à jouer](https://robinson-crusoe.austronesia.tw/play/?lang=fr)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Politique de confidentialité](https://robinson-crusoe.austronesia.tw/fr/privacy/)
+
+## Captures d’écran
+
+- Peu de ressources. Chaque pas compte.
+- Transformez vos trouvailles en outils
+- Dix chapitres sur une île sauvage
+- Revivez votre voyage. Préparez le prochain.
 
 ## Fonctionnalités
 
@@ -50,17 +64,6 @@ Obtenez une note de S à F accompagnée d’une évaluation écrite de votre par
 - Ch. 9 · Mutinerie
 - Ch. 10 · Retrouvailles
 
-## Un aperçu du jeu
-
-— Lisez, choisissez et assumez les conséquences —
-
-— JOUR 1 À LA DÉRIVE —
-
-Les vagues vous projettent sur un rivage inconnu. Au milieu des récifs, l'épave de votre navire dérive et disparaît à mesure que les nuages ​​​​orageux se rassemblent. Vous êtes trempé – mais vivant.
-
-- Nagez jusqu'à l'épave à marée basse et récupérez des provisions (Endurance −20 · Outils et nourriture possibles)
-- Cherchez de l'eau douce et de la nourriture sur le rivage (Endurance −10 · Le chemin stable)
-
 ## Disponible en 13 langues
 
 — Lisez votre aventure avec vos propres mots —
@@ -81,8 +84,10 @@ Les vagues vous projettent sur un rivage inconnu. Au milieu des récifs, l'épav
 
 ## Votre île vous attend
 
-Téléchargez gratuitement et commencez le journal de votre naufragé.
+Commencez l’aventure et faites votre premier choix.
 
-- [Jouer dans le navigateur](https://robinson-crusoe.austronesia.tw/play/?lang=fr)
+Gratuit en ligne, sans téléchargement
+
+- [Commencer à jouer](https://robinson-crusoe.austronesia.tw/play/?lang=fr)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Politique de confidentialité](https://robinson-crusoe.austronesia.tw/fr/privacy/)

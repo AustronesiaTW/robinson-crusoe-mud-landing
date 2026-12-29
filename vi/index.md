@@ -7,13 +7,27 @@ lang: "vi"
 
 # Robinson Crusoe: Nhật ký người sống sót
 
-Sống sót trên đảo, từng lựa chọn một.
+Game phiêu lưu sinh tồn bằng văn bản trên đảo hoang, mỗi màn có hai lựa chọn
 
-Trò chơi sinh tồn phiêu lưu bằng văn bản gồm mười chương. Mọi lựa chọn đều được ghi vào nhật ký của bạn.
+## Đổ bộ lên đảo hoang
 
-- [Chơi trên trình duyệt](https://robinson-crusoe.austronesia.tw/play/?lang=vi)
+Sóng dữ dội hất bạn lên bãi biển, người ướt sũng, kiệt sức nằm trên lớp cát ấm. Mở mắt ra, bạn thấy bầu trời xanh thẳm và những hàng dừa đung đưa.
+
+- Khám phá bãi biển tìm vật tư — Dọc theo bờ biển tìm kiếm, xem có đồ hữu ích trôi từ xác tàu hay không (Thể lực −10)
+- Tiến vào nội đảo khám phá — Lún sâu vào rừng tìm nước và thức ăn, nhưng có thể gặp nguy hiểm chưa biết (Thể lực −13)
+
+Miễn phí trên trình duyệt, không cần tải
+
+- [Bắt đầu chơi](https://robinson-crusoe.austronesia.tw/play/?lang=vi)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Chính sách bảo mật](https://robinson-crusoe.austronesia.tw/vi/privacy/)
+
+## Ảnh trong game
+
+- Ít vật tư. Mỗi bước đều quan trọng
+- Biến vật liệu nhặt được thành công cụ
+- Mười chương truyện trên đảo hoang
+- Xem lại hành trình. Chuẩn bị chuyến sau.
 
 ## Tính năng
 
@@ -50,17 +64,6 @@ Nhận xếp hạng từ S đến F kèm bài đánh giá về hành trình củ
 - Chương 9 · Cuộc nổi loạn
 - Chương 10 · Trở về
 
-## Một thoáng gameplay
-
-— Đọc, lựa chọn và sống với hệ quả —
-
-— NGÀY 1 TRÔI DẠT —
-
-Sóng đánh bạn dạt vào một bờ biển xa lạ. Giữa các rạn san hô, xác tàu lúc ẩn lúc hiện khi mây bão tụ lại. Bạn ướt sũng — nhưng còn sống.
-
-- Bơi đến xác tàu khi thủy triều xuống và cứu hộ vật dụng (Thể lực −20 · Công cụ và thực phẩm có thể)
-- Tìm kiếm nước ngọt và thức ăn dọc bờ biển (Thể lực −10 · Con đường vững chắc)
-
 ## Có sẵn bằng 13 ngôn ngữ
 
 — Đọc cuộc phiêu lưu bằng ngôn ngữ của bạn —
@@ -81,8 +84,10 @@ Sóng đánh bạn dạt vào một bờ biển xa lạ. Giữa các rạn san h
 
 ## Hòn đảo của bạn đang chờ
 
-Tải xuống miễn phí và bắt đầu nhật ký của người sống sót.
+Bắt đầu cuộc phiêu lưu và đưa ra lựa chọn đầu tiên.
 
-- [Chơi trên trình duyệt](https://robinson-crusoe.austronesia.tw/play/?lang=vi)
+Miễn phí trên trình duyệt, không cần tải
+
+- [Bắt đầu chơi](https://robinson-crusoe.austronesia.tw/play/?lang=vi)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Chính sách bảo mật](https://robinson-crusoe.austronesia.tw/vi/privacy/)

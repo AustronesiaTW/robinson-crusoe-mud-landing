@@ -7,13 +7,27 @@ lang: "it"
 
 # Robinson Crusoe: Il diario del naufrago
 
-Sopravvivi sull'isola, una scelta alla volta.
+Avventura testuale di sopravvivenza su un’isola deserta: due opzioni per livello
 
-Un gioco di sopravvivenza avventuroso testuale suddiviso in dieci capitoli. Ogni scelta è scritta nel tuo diario.
+## Sbarco sull'isola deserta
 
-- [Gioca nel browser](https://robinson-crusoe.austronesia.tw/play/?lang=it)
+Onde furiose ti hanno scaraventato sulla spiaggia. Sei fradicio, esausto, disteso sulla sabbia tiepida.
+
+- Esplora la spiaggia in cerca di risorse — Segui la linea di costa e cerca oggetti utili arrivati dal relitto (Resistenza −10)
+- Avventurati nell'interno dell'isola — Addentrati nella giungla in cerca di acqua e cibo, ma potresti incontrare pericoli sconosciuti (Resistenza −13)
+
+Gratis nel browser, senza download
+
+- [Inizia a giocare](https://robinson-crusoe.austronesia.tw/play/?lang=it)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Informativa sulla privacy](https://robinson-crusoe.austronesia.tw/it/privacy/)
+
+## Schermate del gioco
+
+- Poche risorse. Ogni passo conta.
+- Trasforma i materiali in strumenti
+- Dieci capitoli su un’isola selvaggia
+- Ripensa al viaggio. Prepara il prossimo.
 
 ## Caratteristiche
 
@@ -50,17 +64,6 @@ Ottieni una valutazione da S a F con una recensione scritta della tua partita. S
 - Cap. 9 · Ammutinamento
 - Cap. 10 · Ritorno a casa
 
-## Uno sguardo al gioco
-
-— Leggi, scegli e affronta le conseguenze —
-
-— GIORNO 1 ALLA DERIVA —
-
-Le onde ti scagliano su una spiaggia sconosciuta. Tra le barriere coralline, il relitto della tua nave fluttua dentro e fuori dalla vista mentre si accumulano nuvole temporalesche. Sei fradicio, ma vivo.
-
-- Nuota fino al relitto con la bassa marea e recupera i rifornimenti (Resistenza −20 · Possibili strumenti e cibo)
-- Cerca acqua dolce e cibo lungo la costa (Resistenza −10 · Il percorso sicuro)
-
 ## Disponibile in 13 lingue
 
 — Leggi la tua avventura con parole tue —
@@ -81,8 +84,10 @@ Le onde ti scagliano su una spiaggia sconosciuta. Tra le barriere coralline, il 
 
 ## La tua isola ti sta aspettando
 
-Scaricalo gratuitamente e inizia il diario del tuo naufrago.
+Inizia l’avventura e fai la tua prima scelta.
 
-- [Gioca nel browser](https://robinson-crusoe.austronesia.tw/play/?lang=it)
+Gratis nel browser, senza download
+
+- [Inizia a giocare](https://robinson-crusoe.austronesia.tw/play/?lang=it)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Informativa sulla privacy](https://robinson-crusoe.austronesia.tw/it/privacy/)

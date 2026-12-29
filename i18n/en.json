@@ -18,8 +18,9 @@
   },
   "hero": {
     "title": "Robinson Crusoe: The Castaway's Journal",
-    "tagline": "Survive the island, one choice at a time.",
-    "sub": "A text adventure survival game across ten chapters. Every choice is written into your journal.",
+    "tagline": "A desert island survival text adventure with two choices per stage",
+    "stageImageAlt": "Opening illustration: a ship stranded on the beach of a deserted island",
+    "excerpt": "The raging waves have washed you onto the beach. Soaking wet and utterly exhausted, you lie on the warm sand.",
     "imageAlt": "Robinson Crusoe: The Castaway's Journal cover art"
   },
   "stores": {
@@ -34,9 +35,9 @@
       "big": "Google Play"
     },
     "web": {
-      "aria": "Play free in your browser",
-      "small": "No download",
-      "big": "Play in Browser"
+      "aria": "Start playing free in your browser",
+      "big": "Start playing",
+      "small": "Free in your browser, no download"
     }
   },
   "features": {
@@ -78,29 +79,13 @@
       "ch10": "Ch. 10 · Homecoming"
     }
   },
-  "playPreview": {
-    "title": "A Glimpse of Play",
-    "lede": "— Read, choose, and live with it —",
-    "day": "— DAY 1 ADRIFT —",
-    "narrative": "The waves hurl you onto an unfamiliar shore. Out among the reefs, the wreck of your ship drifts in and out of view as storm clouds gather. You are soaked through — but alive.",
-    "options": {
-      "risky": {
-        "label": "Swim to the wreck at low tide and salvage supplies",
-        "cost": "Stamina −20 · Possible tools and food"
-      },
-      "safe": {
-        "label": "Search the shoreline for fresh water and food",
-        "cost": "Stamina −10 · The steady path"
-      }
-    }
-  },
   "languages": {
     "title": "Available in 13 Languages",
     "lede": "— Read your adventure in your own words —"
   },
   "finalCta": {
     "title": "Your island is waiting",
-    "body": "Download for free and begin your castaway's journal.",
+    "body": "Start your adventure and make your first choice.",
     "renderStores": true
   },
   "footer": {
@@ -247,5 +232,27 @@
         ]
       }
     ]
+  },
+  "screenshots": {
+    "title": "Screenshots",
+    "regionLabel": "Screenshots, scroll sideways",
+    "items": {
+      "night": {
+        "caption": "Limited supplies. Lasting consequences.",
+        "alt": "Game screenshot: the night rainstorm scene with resources and two choices"
+      },
+      "crafting": {
+        "caption": "Turn gathered materials into tools",
+        "alt": "Game screenshot: the crafting window listing tools you can make"
+      },
+      "footprint": {
+        "caption": "Live a ten-chapter island adventure",
+        "alt": "Game screenshot: the mysterious footprint scene with its engraving"
+      },
+      "logbook": {
+        "caption": "Review your voyage. Plan your next.",
+        "alt": "Game screenshot: the Captain's Log with career statistics and past runs"
+      }
+    }
   }
 }

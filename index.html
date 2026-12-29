@@ -53,145 +53,224 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Robinson Crusoe: The Castaway's Journal","url":"https://robinson-crusoe.austronesia.tw/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Robinson Crusoe: The Castaway's Journal","description":"A free survival text adventure: play Robinson Crusoe through 10 chapters of choices, crafting and random events. Play in your browser or on Android.","url":"https://robinson-crusoe.austronesia.tw/","inLanguage":"en","image":"https://robinson-crusoe.austronesia.tw/assets/og-cover-game.jpg","genre":["Text adventure","Survival"],"gamePlatform":["Web browser","Android"],"applicationCategory":"Game","playMode":"SinglePlayer","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":"https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe","publisher":{"@type":"Organization","name":"Austronesia TW"},"potentialAction":{"@type":"PlayAction","target":"https://robinson-crusoe.austronesia.tw/play/?lang=en"}}</script>
 <style>
-  :root {
-    --parchment: #FAF3E0;
-    --parchment-light: #F5EBD8;
-    --ink: #3D2B1F;
-    --leather: #5C4033;
-    --faded-brown: #6D5D4D;
-    --muted-brown: #795548;
-    --gold: #D4AF37;
-    --green: #7A9D7A;
-    --amber: #D4A574;
-    --rust: #B7410E;
-    --shadow: rgba(92, 64, 51, 0.15);
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    background: var(--parchment) url('assets/paper_texture.webp');
-    color: var(--ink);
-    font-family: Georgia, 'Times New Roman', serif;
-    line-height: 1.7;
-  }
-  a { color: var(--leather); }
-  img { max-width: 100%; height: auto; display: block; }
-  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+:root{color-scheme:light;--paper:#EFE3C2;--paper-2:#E3D2A8;--ink:#1F2A33;--ink-soft:#4B5B66;--line:#2C3E4C;--safe:#2F6B5A;--mid:#9A6A1C;--danger:#8D3025;--white:#F8F2E5;
+--kai:Georgia, 'Times New Roman', serif;--sans:Georgia, 'Times New Roman', serif;--pad:40px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--ink);line-height:1.65;background-color:var(--paper);background-image:radial-gradient(#46576012 .7px,transparent .8px);background-size:7px 7px}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.icon{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.wrap{max-width:960px;margin-inline:auto;padding-inline:20px}
+.nw{display:inline-block}
+.title-part{display:inline-block;max-width:100%}
+html[lang=ko] .tagline{word-break:keep-all}
+html[lang=ja] .tagline{word-break:normal;word-break:auto-phrase;line-break:strict}
 
-  header {
-    display: flex; justify-content: space-between; align-items: center;
-    padding: 14px 20px; max-width: 960px; margin: 0 auto;
-  }
-  .brand { font-weight: bold; letter-spacing: 1px; }
-  .visually-hidden {
-    position: absolute; width: 1px; height: 1px; padding: 0;
-    margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
-  }
-  .lang-switcher { display: flex; align-items: center; }
-  .lang-switcher select {
-    font-family: inherit; font-size: 0.85rem; color: var(--leather);
-    background-color: var(--parchment-light);
-    background-image: linear-gradient(45deg, transparent 50%, var(--faded-brown) 50%),
-                      linear-gradient(135deg, var(--faded-brown) 50%, transparent 50%);
-    background-position: calc(100% - 16px) 52%, calc(100% - 11px) 52%;
-    background-size: 5px 5px, 5px 5px;
-    background-repeat: no-repeat;
-    border: 1px solid var(--faded-brown); border-radius: 20px;
-    padding: 5px 32px 5px 14px; cursor: pointer;
-    -webkit-appearance: none; -moz-appearance: none; appearance: none;
-    max-width: 60vw; text-overflow: ellipsis;
-  }
-  .lang-switcher select:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.top{display:flex;justify-content:space-between;align-items:center;min-height:56px;padding-top:4px;padding-bottom:7px;position:relative}
+.top::after{content:"";position:absolute;left:20px;right:20px;bottom:0;height:3px;border-top:2px solid var(--line);border-bottom:1px dashed var(--line);height:5px;bottom:-3px}
+.brand{min-width:0;display:flex;align-items:center;gap:9px;font:700 20px/1.2 var(--kai);letter-spacing:.06em}
+.bicon{width:30px;height:30px}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.lang-switcher{flex:none;margin-left:10px}
+.lang-switcher select{display:block;min-height:44px;max-width:52vw;padding:6px 30px 6px 12px;font:14px var(--sans);color:var(--ink);cursor:pointer;-webkit-appearance:none;appearance:none;text-overflow:ellipsis;border:1.5px solid var(--line);border-radius:12px 4px 11px 5px;
+background-color:color-mix(in srgb,var(--white) 39%,transparent);background-image:linear-gradient(45deg,transparent 50%,var(--line) 50%),linear-gradient(135deg,var(--line) 50%,transparent 50%);background-position:calc(100% - 16px) 52%,calc(100% - 11px) 52%;background-size:5px 5px,5px 5px;background-repeat:no-repeat}
 
-  .hero { text-align: center; padding: 32px 0 48px; }
-  .hero h1 { font-size: 1.9rem; letter-spacing: 1px; margin-bottom: 10px; }
-  .hero .tagline { font-size: 1.15rem; color: var(--muted-brown); margin-bottom: 6px; }
-  .hero .sub { font-size: 0.95rem; color: var(--faded-brown); margin-bottom: 26px; }
-  .hero-img {
-    margin: 0 auto 30px; max-width: 420px;
-    border: 3px solid var(--gold); border-radius: 6px;
-    box-shadow: 0 8px 24px var(--shadow); overflow: hidden;
-  }
-  .divider { color: var(--gold); letter-spacing: 6px; margin: 4px 0 18px; }
+h1{font:700 32px/1.3 var(--kai);letter-spacing:.05em;text-wrap:balance}
 
-  .stores { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
-  .store-btn {
-    display: flex; align-items: center; gap: 10px;
-    background: var(--leather); color: var(--parchment); text-decoration: none;
-    padding: 10px 20px; border-radius: 10px; min-width: 170px;
-    box-shadow: 0 4px 10px var(--shadow); transition: opacity 0.2s;
-  }
-  .store-btn:active { opacity: 0.85; }
-  .store-btn svg { width: 26px; height: 26px; fill: var(--parchment); flex-shrink: 0; }
-  .store-btn .txt { text-align: left; line-height: 1.25; }
-  .store-btn .small { font-size: 0.68rem; opacity: 0.85; display: block; }
-  .store-btn .big { font-size: 1.02rem; }
+h2{font:700 25px/1.35 var(--kai);letter-spacing:.08em;text-align:center}
+h3{font:700 18px/1.4 var(--kai);letter-spacing:.04em}
+.lede{text-align:center;color:var(--ink-soft);font-size:15px;margin-top:6px}
+.lede+*,h2+.features,h2+.strip{margin-top:24px}
+.sec{padding-top:var(--pad);padding-bottom:var(--pad);position:relative}
+.sec::before{content:"";position:absolute;top:0;left:50%;width:min(920px,calc(100% - 40px));transform:translateX(-50%);border-top:1px solid color-mix(in srgb,var(--line) 45%,transparent)}
+.sec::after{content:"";position:absolute;top:-4px;left:50%;width:8px;height:8px;margin-left:-4px;border:1px solid var(--line);background:var(--paper);transform:rotate(45deg)}
+.rule{position:relative;width:180px;height:9px;margin:8px auto 10px;border-bottom:1px solid var(--line)}
+.rule::after{content:"";position:absolute;left:50%;bottom:-5px;width:8px;height:8px;margin-left:-4px;border:1px solid var(--line);background:var(--paper);transform:rotate(45deg)}
 
-  section { padding: 44px 0; }
-  section h2 {
-    text-align: center; font-size: 1.4rem; letter-spacing: 2px; margin-bottom: 8px;
-  }
-  section .lede { text-align: center; color: var(--faded-brown); font-size: 0.92rem; margin-bottom: 28px; font-style: italic; }
+.strip{margin-top:24px}
 
-  .features { display: grid; grid-template-columns: 1fr; gap: 16px; }
-  @media (min-width: 600px) { .features { grid-template-columns: 1fr 1fr; } }
-  .card {
-    background: var(--parchment-light); border: 1px solid rgba(92,64,51,0.2);
-    border-radius: 8px; padding: 20px; box-shadow: 0 3px 8px var(--shadow);
-  }
-  .card .icon { font-size: 1.6rem; margin-bottom: 6px; }
-  .card h3 { font-size: 1.05rem; margin-bottom: 6px; }
-  .card p { font-size: 0.9rem; color: var(--faded-brown); }
+.mapframe{position:relative;aspect-ratio:1;padding:10px;border:1px solid var(--ink);outline:1px solid color-mix(in srgb,var(--line) 53%,transparent);outline-offset:4px;--grid:color-mix(in srgb,var(--line) 9%,transparent);margin:0 auto;
+background:repeating-linear-gradient(90deg,transparent 0 24px,var(--grid) 24px 25px),repeating-linear-gradient(0deg,transparent 0 24px,var(--grid) 24px 25px),var(--paper-2)}
+.mapframe::before{content:"";position:absolute;inset:2px;pointer-events:none;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 12px) top/100% 5px no-repeat,repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 12px) bottom/100% 5px no-repeat,repeating-linear-gradient(0deg,var(--line) 0 1px,transparent 1px 12px) left/5px 100% no-repeat,repeating-linear-gradient(0deg,var(--line) 0 1px,transparent 1px 12px) right/5px 100% no-repeat}
+.art{width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply;border:1px solid var(--ink);filter:contrast(1.09)}
+.pin{position:absolute;width:9px;height:9px;background:var(--ink);outline:1px solid var(--ink);border:2px solid var(--paper-2);transform:rotate(45deg)}
+.pin.tl{top:-5px;left:-5px}.pin.tr{top:-5px;right:-5px}.pin.bl{bottom:-5px;left:-5px}
+.rose{position:absolute;width:21%;aspect-ratio:1;height:auto;right:-4%;bottom:-3.6%;color:var(--ink);fill:none;stroke:currentColor;stroke-width:1;filter:drop-shadow(1px 2px 1px #1f2a3340)}
 
-  .gallery {
-    display: flex; gap: 14px; overflow-x: auto; padding: 4px 20px 16px;
-    scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
-  }
-  .gallery figure {
-    flex: 0 0 240px; scroll-snap-align: start;
-    background: var(--parchment-light); border: 1px solid rgba(92,64,51,0.2);
-    border-radius: 8px; overflow: hidden; box-shadow: 0 3px 8px var(--shadow);
-  }
-  .gallery img { width: 240px; height: 240px; object-fit: cover; }
-  .gallery figcaption { font-size: 0.82rem; text-align: center; padding: 8px; color: var(--muted-brown); }
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}
+.actions.center{justify-content:center}
+body{overflow-wrap:break-word}
+.btn{position:relative;display:flex;align-items:center;justify-content:center;gap:11px;min-height:52px;min-width:190px;padding:7px 20px;border:1.5px solid var(--line);border-radius:12px 4px 11px 5px;background:color-mix(in srgb,var(--white) 39%,transparent);color:var(--ink);box-shadow:inset 0 0 14px color-mix(in srgb,var(--mid) 20%,transparent),1px 3px 0 #1f2a3326}
+.btn::before{content:"";position:absolute;inset:3px;border:1px solid color-mix(in srgb,var(--line) 33%,transparent);border-radius:9px 3px 8px 4px;pointer-events:none}
+.btn.primary{background:var(--ink);border-color:var(--ink);color:var(--paper);box-shadow:1px 3px 0 #1f2a3340}
+.btn.primary::before{border-color:color-mix(in srgb,var(--paper) 36%,transparent)}
+.btn .icon{width:28px;height:28px;stroke-width:2.4}
+.gp{width:22px;height:22px;fill:currentColor;flex:none}
+.btxt{display:flex;flex-direction:column;text-align:left;line-height:1.3}
+.btxt .big{font:700 18px/1.3 var(--kai);letter-spacing:.04em}
+.btxt{min-width:0}
+.btxt .small{font-size:13px}
+.btn{max-width:100%}
+.btn:active{transform:translateY(1px)}
+@media(hover:hover){.btn:not(.primary):hover{background:color-mix(in srgb,var(--white) 74%,transparent)}.btn.primary:hover{background:#35434f}
+}
 
-  .journal {
-    background: rgba(245, 235, 220, 0.9); border: 1px solid rgba(92,64,51,0.25);
-    border-radius: 8px; padding: 24px; max-width: 560px; margin: 0 auto;
-    box-shadow: 0 6px 16px var(--shadow);
-  }
-  .journal .day { text-align: center; color: var(--muted-brown); font-size: 0.85rem; letter-spacing: 2px; margin-bottom: 12px; }
-  .journal .narrative { font-size: 0.95rem; margin-bottom: 20px; }
-  .option {
-    border: 2px solid; border-radius: 8px; background: var(--parchment);
-    padding: 10px 14px; font-size: 0.9rem; margin-bottom: 10px; cursor: default;
-  }
-  .option.safe { border-color: var(--green); }
-  .option.risky { border-color: var(--amber); }
-  .option .cost { font-size: 0.78rem; color: var(--faded-brown); }
+/* hero B */
+.hero-b{padding-top:14px;padding-bottom:var(--pad)}
+.b-title{text-align:center;margin-bottom:16px}
+.hero-b h1{font-size:25px}
+.hero-b .tagline{font-size:15px;color:var(--ink-soft)}
+.stage{display:grid;gap:14px}
+.s-art .mapframe{width:calc(100% - 10px);max-width:520px}
+.mapframe.wide{aspect-ratio:auto;height:clamp(130px,calc(100vh - 610px),300px);height:clamp(130px,calc(100svh - 610px),300px)}
+.mapframe.wide .art{object-position:50% 40%}
+.mapframe.wide .rose{width:auto;height:30%;right:-6px;bottom:-8px}
+.stitle{font:700 22px/1.3 var(--kai);letter-spacing:.06em;text-align:center;margin-bottom:6px}
+.story{font:500 16px/1.7 var(--kai);letter-spacing:.015em;text-align:justify;line-break:strict}
+html:not([lang^=zh]) .story{text-align:left}
+.s-play{min-width:0}
+.facts{text-align:center;font-size:14px;color:var(--ink-soft);margin-top:14px}
+.hero-act{flex-direction:column;align-items:center;gap:10px;margin-top:14px}
+.hero-act .btn{width:min(100%,340px)}
+.hero-act .btn:not(.primary){width:min(100%,260px)}
+.hero-act .btn.primary{min-height:64px}
+.hero-act .btn.primary .big{font-size:21px}
+@media(min-width:720px){
+ .hero-b{padding-top:22px}.b-title{margin-bottom:22px}.hero-b h1{font-size:34px}
+ .stage{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}
+ .mapframe.wide{aspect-ratio:1;height:auto;width:min(100%,500px,calc(100vh - 230px));min-width:280px}
+ .mapframe.wide .rose{width:21%;height:auto;right:-4%;bottom:-3.6%}
+ .stitle{text-align:left}
+ .story{font-size:17px;line-height:1.75}
+ .hero-act{margin-top:18px}
+}
 
-  .langs { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; max-width: 640px; margin: 0 auto; }
-  .langs a, .langs span {
-    background: var(--parchment-light); border: 1px solid rgba(92,64,51,0.25);
-    border-radius: 20px; padding: 5px 14px; font-size: 0.85rem;
-    color: var(--muted-brown); text-decoration: none;
-  }
-  .langs a:hover, .langs a:focus-visible { background: var(--parchment); border-color: var(--faded-brown); }
-  .langs .current { background: var(--faded-brown); color: var(--parchment); border-color: var(--faded-brown); }
+.choices{display:grid;margin-top:12px;border-top:3px double color-mix(in srgb,var(--line) 70%,transparent)}
+.choice{display:flex;align-items:center;gap:10px;padding:9px 2px;border-bottom:1px dashed color-mix(in srgb,var(--line) 70%,transparent)}
+.wp{display:grid;place-items:center;flex:none;width:34px;height:34px;border:1.5px solid;border-radius:50%;outline:1px dashed currentColor;outline-offset:-5px}
+.wp .icon{width:65%;height:65%;stroke-width:1.6}
+.safe{color:var(--safe)}.mid{color:color-mix(in srgb,var(--mid) 72%,var(--ink))}
+.ctext{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;column-gap:10px;min-width:0;flex:1}
+.ctitle{font:700 17px/1.4 var(--kai);letter-spacing:.04em;min-width:0}
+.cdesc{display:none;font-size:14px;line-height:1.55;color:var(--ink-soft)}
+.cost{margin-left:auto;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(min-width:720px){.choice{align-items:flex-start;padding:12px 2px}.wp{width:40px;height:40px}.ctext{flex-direction:column;flex-wrap:nowrap;align-items:flex-start;gap:2px}.ctitle{font-size:18px}.cdesc{display:block}.cost{margin-left:0}}
 
-  .cta-final { text-align: center; background: var(--leather); color: var(--parchment); padding: 52px 20px; }
-  .cta-final h2 { color: var(--parchment); margin-bottom: 6px; }
-  .cta-final p { color: rgba(250,243,224,0.8); font-size: 0.92rem; margin-bottom: 24px; }
-  .cta-final .store-btn { background: var(--parchment); color: var(--ink); }
-  .cta-final .store-btn svg { fill: var(--ink); }
+.strip{display:flex;gap:18px;overflow-x:auto;padding-top:6px;padding-bottom:14px;scroll-snap-type:x proximity;scroll-padding:0 20px;scrollbar-width:thin;scrollbar-color:#95846A transparent}
+.strip:focus-visible{outline-offset:-3px}
+.lede+.strip,h2+.strip{margin-top:20px}
+.wrap>h2:last-child{margin-bottom:0}
+.sec>.wrap+.strip{margin-top:20px}
+.shot{flex:0 0 min(260px,70vw);scroll-snap-align:start}
+.screen{padding:7px;border:1px solid var(--ink);outline:1px solid color-mix(in srgb,var(--line) 53%,transparent);outline-offset:-4px;background:var(--paper-2)}
+.screen img{width:100%;height:auto;border:1px solid var(--ink)}
+figcaption{text-align:center;font-size:14px;color:var(--ink-soft);margin-top:9px}
+.shot figcaption{font-family:var(--kai);font-size:16px;font-weight:700;color:var(--ink);text-wrap:balance}
+@media(min-width:720px){.strip.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible}}
+.chap{min-width:0;align-self:start}
+.strip .chap{flex:0 0 200px;scroll-snap-align:start}
+.plate{padding:6px;border:1px solid var(--ink);background:var(--paper-2);aspect-ratio:1;display:grid;min-width:0}
+.plate img{width:100%;height:100%;min-width:0;min-height:0;aspect-ratio:1;object-fit:cover;border:1px solid var(--ink);mix-blend-mode:multiply;filter:contrast(1.09)}
+.chapgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px;margin-top:24px}
+@media(min-width:720px){.chapgrid{grid-template-columns:repeat(5,minmax(0,1fr))}}
 
-  footer { text-align: center; padding: 24px 20px; font-size: 0.8rem; color: var(--faded-brown); }
+.features{display:grid;gap:16px}
+@media(min-width:600px){.features{grid-template-columns:1fr 1fr}}
+.card>div{min-width:0}
+.card{display:flex;gap:14px;align-items:flex-start;padding:20px}
+.card p{font-size:15px;margin-top:4px;color:var(--ink-soft)}
+.icon.ficon{width:38px;height:38px;stroke-width:1.4}
+.ficon[class]{color:var(--line)}
+.cards .card{border:1px solid var(--line);background:color-mix(in srgb,var(--paper) 72%,var(--paper-2));box-shadow:inset 0 0 0 4px var(--paper),inset 0 0 0 5px color-mix(in srgb,var(--line) 35%,transparent)}
+.ledger{gap:0 40px}
+.ledger .card{padding:18px 0;border-bottom:1px dashed var(--line)}
+
+.langs{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:720px;margin:24px auto 0}
+.langlink{display:flex;align-items:center;justify-content:center;min-height:44px;min-width:64px;padding:4px 14px;border:1px solid var(--line);border-radius:10px 3px 9px 4px;font-size:14px}
+.langlink[aria-current]{background:var(--ink);color:var(--paper)}
+a.langlink:hover:not([aria-current]){background:var(--paper-2)}
+
+.cta{text-align:center;padding:32px 18px;background:var(--paper-2);border:1px solid var(--ink);outline:1px solid color-mix(in srgb,var(--line) 53%,transparent);outline-offset:4px}
+.cta .actions{margin-top:22px}
+.cta .btn{width:min(100%,320px)}
+@media(min-width:720px){.cta .btn{width:auto}}
+
+footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-top:20px;padding-bottom:20px;border-top:1px solid var(--line)}
+.flinks{display:flex;justify-content:center;gap:18px}
+.flinks a{display:flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;text-decoration:underline;text-underline-offset:4px}
+@media(min-width:720px){:root{--pad:48px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.tagline,.desc,.lede,h2,.facts{text-wrap:balance}
+
+.brand>span{min-width:0;hyphens:auto}
+.lang-switcher select{field-sizing:content;min-width:104px}
+
+.top{margin-inline:auto}.hero-b{padding-inline:20px}.stage{align-items:start}
+.s-art .mapframe{width:100%}.mapframe.wide{width:100%;min-width:0}
+.icon,.rose{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.rose{stroke-width:1}
+.story{font-family:var(--sans)}.lang-switcher select{min-height:44px}
+.choice{cursor:default}.choice .cdesc{display:block}.choice .ctext{display:block}.choice .cost{align-self:center}
+.hero-act{gap:8px;margin-top:10px}.hero-act .btn{min-height:48px}.hero-act .btn.primary{min-height:56px}
+.btn{cursor:pointer}.sec{margin:0 auto}.strip.shots{padding-inline:20px}
+.brand{overflow-wrap:anywhere}.brand>span{min-width:0}.sec .wrap h2{margin-top:0}
+.store-btn svg{width:22px;height:22px;fill:currentColor;flex:none}
+.store-btn .txt{display:flex;flex-direction:column;text-align:left;line-height:1.25}
+.store-btn .small{font-size:11px}.store-btn .big{font:700 18px/1.25 var(--kai)}
+.hero-act .store-btn{min-height:48px}.hero-act .store-btn .big{font-size:18px}
+.cta .btn{min-width:0}.choice .cdesc{font-size:15px}
+.langs .langlink{display:flex;align-items:center;justify-content:center;min-height:44px;min-width:64px;padding:4px 14px;border:1px solid var(--line);border-radius:10px 3px 9px 4px;font-size:15px}
+.choice .ctitle{color:var(--ink)}
+.langs [aria-current]{background:var(--ink);color:var(--paper)}
+.brand>span{hyphens:none}.top .brand{font-size:18px;line-height:1.25}
+footer p:last-child{display:flex;justify-content:center;align-items:center;gap:18px}
+footer p:last-child a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;justify-content:center;text-decoration:underline}
+@media(max-width:719px){
+.hero-b{padding-top:10px;padding-bottom:26px}.b-title{margin-bottom:10px}
+.hero-b h1{font-size:clamp(21px,6.2vw,25px)}.mapframe.wide{height:clamp(84px,calc(100svh - 640px),200px)}
+.stage{gap:8px}.story{font-size:15px;line-height:1.55}.choice{padding-block:5px;gap:7px}
+.wp{width:28px;height:28px}.ctitle{font-size:15px}.cdesc{font-size:14px;line-height:1.35}
+.choice{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:3px 7px;align-items:center}
+.choice .wp{grid-column:1;grid-row:1 / 3}.choice .ctext{display:contents}
+.choice .ctitle{grid-column:2;grid-row:1}.choice .cdesc{grid-column:2 / 4;grid-row:2;font-size:15px;line-height:1.35}
+.choice .cost{grid-column:3;grid-row:1;margin:0;font-size:12px}
+.mapframe.wide{height:clamp(84px,calc(100svh - 690px),160px)}
+.top .brand{font-size:14px;gap:5px}.top .brand>span{overflow-wrap:anywhere}.top .bicon{width:24px;height:24px}
+.hero-b h1{line-height:1.23}.hero-b .tagline{line-height:1.4}
+.cost{font-size:13px;white-space:normal}.hero-act .btn:not(.primary){min-height:44px}
+.hero-act .btn.primary .big{font-size:18px}.hero-act .btxt .small{font-size:14px}
+}
+@media(min-width:720px){
+.mapframe.wide{width:100%;min-width:0;height:auto;aspect-ratio:1}
+.stage{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-b{padding-bottom:30px}
+.choice{display:grid;grid-template-columns:40px minmax(0,1fr);gap:2px 10px;align-items:start}
+.choice .wp{grid-row:1 / 3}.choice .ctext{display:flex;flex-direction:column;gap:2px;align-items:flex-start}
+.choice .cost{grid-column:2;align-self:start;margin:0}
+}
+@media(max-width:719px) and (max-height:740px){
+.wrap{padding-inline:14px}.top{min-height:48px;padding-bottom:4px}
+.hero-b{padding-top:7px}.b-title{margin-bottom:7px}.stage{gap:5px}
+.mapframe.wide{height:clamp(64px,calc(100svh - 710px),140px);padding:7px}
+.choice{padding-block:3px;row-gap:2px}.choices{margin-top:7px}
+.hero-act{margin-top:5px;gap:6px}.hero-act .btn.primary{min-height:52px;padding-block:5px}
+}
+
 </style>
 </head>
 <body>
-
-<header>
-  <span class="brand">The Castaway&#39;s Journal</span>
-  <form class="lang-switcher">
+<svg class="sprite" aria-hidden="true">
+<symbol id="i-anchor" viewBox="0 0 32 32"><circle cx="16" cy="6" r="3"/><path d="M16 9v17m-8-8a8 8 0 0 0 16 0M5 18h3m16 0h3m-11 8-5-4m5 4 5-4"/></symbol>
+<symbol id="i-warning" viewBox="0 0 32 32"><path d="m16 4 13 23H3L16 4Z"/><path d="M16 12v7m0 4v.5"/></symbol>
+<symbol id="i-book" viewBox="0 0 32 32"><path d="M4 7c4-2 8-2 12 1 4-3 8-3 12-1v18c-4-2-8-2-12 1-4-3-8-3-12-1z"/><path d="M16 8v18M8 11c2 0 4 .3 6 1.3M8 16c2 0 4 .3 6 1.3M24 11c-2 0-4 .3-6 1.3M24 16c-2 0-4 .3-6 1.3"/></symbol>
+<symbol id="i-bag" viewBox="0 0 32 32"><path d="M9 11 7 27h18l-2-16-4-4h-6zM12 11V8a4 4 0 0 1 8 0v3M7 17h18M13 17v4m6-4v4"/></symbol>
+<symbol id="i-storm" viewBox="0 0 32 32"><path d="M9 17a6 6 0 0 1 1-12 8 8 0 0 1 14 3 4.5 4.5 0 0 1-1 9z"/><path d="m17 17-4 6h5l-3 5M8 21l-2 4m19-4-2 4"/></symbol>
+<symbol id="i-compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="27"/><circle cx="32" cy="32" r="22" stroke-dasharray="1 3"/><path d="m32 9 6 23-6 23-6-23z"/><path d="M9 32h11m24 0h11"/><circle cx="32" cy="32" r="3"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M2 12h20m-8-7 8 7-8 7"/></symbol>
+<symbol id="rose" viewBox="-60 -60 120 120"><circle r="47" fill="var(--paper-2)"/><circle r="42" stroke-width="4" stroke-dasharray="1 4.76"/><circle r="36"/><g transform="rotate(45)"><path d="M0 -35L5 0H-5Z" fill="var(--paper)"/><path d="M0 -35L5 0H0Z" fill="currentColor"/></g><g transform="rotate(135)"><path d="M0 -35L5 0H-5Z" fill="var(--paper)"/><path d="M0 -35L5 0H0Z" fill="currentColor"/></g><g transform="rotate(225)"><path d="M0 -35L5 0H-5Z" fill="var(--paper)"/><path d="M0 -35L5 0H0Z" fill="currentColor"/></g><g transform="rotate(315)"><path d="M0 -35L5 0H-5Z" fill="var(--paper)"/><path d="M0 -35L5 0H0Z" fill="currentColor"/></g><g transform="rotate(0)"><path d="M0 -56L8 0H-8Z" fill="var(--paper)"/><path d="M0 -56L8 0H0Z" fill="var(--danger)"/></g><g transform="rotate(90)"><path d="M0 -56L8 0H-8Z" fill="var(--paper)"/><path d="M0 -56L8 0H0Z" fill="currentColor"/></g><g transform="rotate(180)"><path d="M0 -56L8 0H-8Z" fill="var(--paper)"/><path d="M0 -56L8 0H0Z" fill="currentColor"/></g><g transform="rotate(270)"><path d="M0 -56L8 0H-8Z" fill="var(--paper)"/><path d="M0 -56L8 0H0Z" fill="currentColor"/></g><circle r="7" fill="var(--paper-2)"/><circle r="3.5" fill="currentColor"/></symbol><symbol id="i-diamond" viewBox="0 0 32 32"><path d="M16 3 29 16 16 29 3 16Z"/></symbol><symbol id="i-dot" viewBox="0 0 32 32"><circle cx="16" cy="16" r="6"/></symbol></svg>
+<header class="top wrap"><span class="brand"><svg class="icon bicon" aria-hidden="true"><use href="#i-compass"/></svg><span>The Castaway&#39;s Journal</span></span><form class="lang-switcher">
     <label class="visually-hidden" for="lang-select">Language</label>
     <select id="lang-select" data-lang-switcher>
     <option value="" lang="en" selected>English</option>
@@ -208,115 +287,76 @@
     <option value="id/" lang="id">Bahasa Indonesia</option>
     <option value="ru/" lang="ru">Русский</option>
     </select>
-  </form>
-</header>
-
-<section class="hero wrap">
-  <h1>Robinson Crusoe: The Castaway&#39;s Journal</h1>
-  <div class="divider">⚓ ⚓ ⚓</div>
-  <p class="tagline">Survive the island, one choice at a time.</p>
-  <p class="sub">A text adventure survival game across ten chapters. Every choice is written into your journal.</p>
-  <div class="hero-img"><img src="assets/hero.webp" alt="Robinson Crusoe: The Castaway&#39;s Journal cover art" width="900" height="900" fetchpriority="high"></div>
-  <div class="stores">
-    <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe" aria-label="Get it on Google Play">
-      <svg viewBox="0 0 24 24"><path d="M3 20.5v-17c0-.59.34-1.11.84-1.35l9.9 9.85-9.9 9.85c-.5-.25-.84-.76-.84-1.35m13.81-5.38L6.05 21.34l8.49-8.49 2.27 2.27m3.35-4.31c.34.27.59.69.59 1.19s-.22.9-.57 1.18l-2.29 1.32-2.5-2.5 2.5-2.5 2.27 1.31M6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z"/></svg>
+  </form></header>
+<main>
+<section class="hero-b wrap"><div class="b-title"><h1><span class="title-part">Robinson Crusoe:</span> <span class="title-part">The Castaway&#39;s Journal</span></h1><p class="tagline">A desert island survival text adventure with two choices per stage</p></div>
+<div class="stage"><div class="s-art"><div class="mapframe wide"><img class="art" src="assets/ch1.webp" alt="Opening illustration: a ship stranded on the beach of a deserted island" width="440" height="440" fetchpriority="high"><i class="pin tl"></i><i class="pin tr"></i><i class="pin bl"></i><svg class="rose" aria-hidden="true"><use href="#rose"/></svg></div></div>
+<div class="s-play"><h2 class="stitle">Stranded on the Island</h2><p class="story">The raging waves have washed you onto the beach. Soaking wet and utterly exhausted, you lie on the warm sand.</p><div class="choices"><div class="choice safe" data-option="1_1_1"><span class="wp"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-anchor"/></svg></span>
+      <div class="ctext"><span class="ctitle">Search the beach for supplies</span><span class="cdesc">Scour the coastline to see if any useful items have drifted ashore from the shipwreck</span></div>
+      <span class="cost safe">Stamina −10</span></div>
+<div class="choice mid" data-option="1_1_2"><span class="wp"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-diamond"/></svg></span>
+      <div class="ctext"><span class="ctitle">Venture inland to explore</span><span class="cdesc">Head into the jungle to find water and food, though unknown dangers may lurk</span></div>
+      <span class="cost mid">Stamina −13</span></div></div>
+<div class="actions hero-act"><a class="btn primary" href="https://robinson-crusoe.austronesia.tw/play/?lang=en" aria-label="Start playing free in your browser"><svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg><span class="btxt"><span class="big">Start playing</span><span class="small">Free in your browser, no download</span></span></a><a class="btn store-btn" data-store="googlePlay" href="https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe" aria-label="Get it on Google Play">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 20.5v-17c0-.59.34-1.11.84-1.35l9.9 9.85-9.9 9.85c-.5-.25-.84-.76-.84-1.35m13.81-5.38L6.05 21.34l8.49-8.49 2.27 2.27m3.35-4.31c.34.27.59.69.59 1.19s-.22.9-.57 1.18l-2.29 1.32-2.5-2.5 2.5-2.5 2.27 1.31M6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z"/></svg>
       <span class="txt"><span class="small">GET IT ON</span><span class="big">Google Play</span></span>
-    </a>
-    <a class="store-btn" href="https://robinson-crusoe.austronesia.tw/play/?lang=en" aria-label="Play free in your browser">
-      <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
-      <span class="txt"><span class="small">No download</span><span class="big">Play in Browser</span></span>
-    </a>
-  </div>
-</section>
-
-<section class="wrap">
-  <h2>Features</h2>
-  <p class="lede">— Your voyage unfolds on pages of parchment —</p>
-  <div class="features">
-    <div class="card">
-      <div class="icon">📖</div>
-      <h3>A Ten-Chapter Story</h3>
-      <p>Inspired by the classic novel — from shipwreck to rescue, ten chapters and dozens of choices shape your own survival story.</p>
+    </a></div></div></div></section>
+<section class="sec" aria-labelledby="h-shots"><div class="wrap"><h2 id="h-shots">Screenshots</h2></div><div class="strip shots wrap" data-scroll-label="Screenshots, scroll sideways"><figure class="shot"><div class="screen"><img src="assets/screenshots/en/02.webp" alt="Game screenshot: the night rainstorm scene with resources and two choices" width="540" height="930" loading="lazy" decoding="async"></div><figcaption>Limited supplies. Lasting consequences.</figcaption></figure>
+<figure class="shot"><div class="screen"><img src="assets/screenshots/en/03.webp" alt="Game screenshot: the crafting window listing tools you can make" width="540" height="930" loading="lazy" decoding="async"></div><figcaption>Turn gathered materials into tools</figcaption></figure>
+<figure class="shot"><div class="screen"><img src="assets/screenshots/en/04.webp" alt="Game screenshot: the mysterious footprint scene with its engraving" width="540" height="930" loading="lazy" decoding="async"></div><figcaption>Live a ten-chapter island adventure</figcaption></figure>
+<figure class="shot"><div class="screen"><img src="assets/screenshots/en/05.webp" alt="Game screenshot: the Captain&#39;s Log with career statistics and past runs" width="540" height="930" loading="lazy" decoding="async"></div><figcaption>Review your voyage. Plan your next.</figcaption></figure></div></section>
+<section class="sec" aria-labelledby="h-feat"><div class="wrap"><h2 id="h-feat">Features</h2><p class="lede">— Your voyage unfolds on pages of parchment —</p><div class="features ledger"><div class="card">
+      <svg class="icon ficon" aria-hidden="true" focusable="false"><use href="#i-book"/></svg>
+      <div><h3>A Ten-Chapter Story</h3>
+      <p>Inspired by the classic novel — from shipwreck to rescue, ten chapters and dozens of choices shape your own survival story.</p></div>
     </div>
     <div class="card">
-      <div class="icon">🎒</div>
-      <h3>Backpack &amp; Crafting</h3>
-      <p>Salvage supplies, gather island materials, and craft the tools you need. Any item might be the one that keeps you alive.</p>
+      <svg class="icon ficon" aria-hidden="true" focusable="false"><use href="#i-bag"/></svg>
+      <div><h3>Backpack &amp; Crafting</h3>
+      <p>Salvage supplies, gather island materials, and craft the tools you need. Any item might be the one that keeps you alive.</p></div>
     </div>
     <div class="card">
-      <div class="icon">🌊</div>
-      <h3>Random Events</h3>
-      <p>Storms, wild beasts, uninvited guests — no two voyages are alike. The same choice can lead to a very different fate.</p>
+      <svg class="icon ficon" aria-hidden="true" focusable="false"><use href="#i-storm"/></svg>
+      <div><h3>Random Events</h3>
+      <p>Storms, wild beasts, uninvited guests — no two voyages are alike. The same choice can lead to a very different fate.</p></div>
     </div>
     <div class="card">
-      <div class="icon">🏅</div>
-      <h3>Voyage Ratings</h3>
-      <p>Earn an S-to-F voyage grade with a written review of your run. Browse your voyage log and chase the perfect escape.</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <h2 class="wrap">Chapter Glimpses</h2>
-  <p class="lede wrap">— Ten chapters, ten journeys —</p>
-  <div class="gallery">
-    <figure><img src="assets/ch1.webp" alt="Chapter 1 illustration" loading="lazy" width="440" height="440"><figcaption>Ch. 1 · Shipwreck</figcaption></figure>
-    <figure><img src="assets/ch2.webp" alt="Chapter 2 illustration" loading="lazy" width="440" height="440"><figcaption>Ch. 2 · Salvage</figcaption></figure>
-    <figure><img src="assets/ch3.webp" alt="Chapter 3 illustration" loading="lazy" width="440" height="440"><figcaption>Ch. 3 · Shelter</figcaption></figure>
-    <figure><img src="assets/ch4.webp" alt="Chapter 4 illustration" loading="lazy" width="440" height="440"><figcaption>Ch. 4 · Exploration</figcaption></figure>
-    <figure><img src="assets/ch5.webp" alt="Chapter 5 illustration" loading="lazy" width="440" height="440"><figcaption>Ch. 5 · Self-Reliance</figcaption></figure>
-    <figure><img src="assets/ch6.webp" alt="Chapter 6 illustration" loading="lazy" width="440" height="440"><figcaption>Ch. 6 · The Far Shore</figcaption></figure>
-    <figure><img src="assets/ch7.webp" alt="Chapter 7 illustration" loading="lazy" width="440" height="440"><figcaption>Ch. 7 · The Footprint</figcaption></figure>
-    <figure><img src="assets/ch8.webp" alt="Chapter 8 illustration" loading="lazy" width="440" height="440"><figcaption>Ch. 8 · Friday</figcaption></figure>
-    <figure><img src="assets/ch9.webp" alt="Chapter 9 illustration" loading="lazy" width="440" height="440"><figcaption>Ch. 9 · Mutiny</figcaption></figure>
-    <figure><img src="assets/ch10.webp" alt="Chapter 10 illustration" loading="lazy" width="440" height="440"><figcaption>Ch. 10 · Homecoming</figcaption></figure>
-  </div>
-</section>
-
-<section class="wrap">
-  <h2>A Glimpse of Play</h2>
-  <p class="lede">— Read, choose, and live with it —</p>
-  <div class="journal">
-    <div class="day">— DAY 1 ADRIFT —</div>
-    <p class="narrative">The waves hurl you onto an unfamiliar shore. Out among the reefs, the wreck of your ship drifts in and out of view as storm clouds gather. You are soaked through — but alive.</p>
-    <div class="option risky">Swim to the wreck at low tide and salvage supplies<div class="cost">Stamina −20 · Possible tools and food</div></div>
-    <div class="option safe">Search the shoreline for fresh water and food<div class="cost">Stamina −10 · The steady path</div></div>
-  </div>
-</section>
-
-<section class="wrap">
-  <h2>Available in 13 Languages</h2>
-  <p class="lede">— Read your adventure in your own words —</p>
-  <div class="langs">
-    <a href="zh-TW/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="zh-CN/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><span class="current" lang="en" aria-current="page">English</span><a href="es/" hreflang="es" lang="es">Español</a><a href="pt/" hreflang="pt" lang="pt">Português</a><a href="fr/" hreflang="fr" lang="fr">Français</a><a href="it/" hreflang="it" lang="it">Italiano</a><a href="de/" hreflang="de" lang="de">Deutsch</a><a href="ja/" hreflang="ja" lang="ja">日本語</a><a href="ko/" hreflang="ko" lang="ko">한국어</a><a href="vi/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="id/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="ru/" hreflang="ru" lang="ru">Русский</a>
-  </div>
-</section>
-
-<section class="cta-final">
-  <h2>Your island is waiting</h2>
-  <p>Download for free and begin your castaway&#39;s journal.</p>
-  <div class="stores">
-    <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe" aria-label="Get it on Google Play">
-      <svg viewBox="0 0 24 24"><path d="M3 20.5v-17c0-.59.34-1.11.84-1.35l9.9 9.85-9.9 9.85c-.5-.25-.84-.76-.84-1.35m13.81-5.38L6.05 21.34l8.49-8.49 2.27 2.27m3.35-4.31c.34.27.59.69.59 1.19s-.22.9-.57 1.18l-2.29 1.32-2.5-2.5 2.5-2.5 2.27 1.31M6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z"/></svg>
+      <svg class="icon ficon" aria-hidden="true" focusable="false"><use href="#i-compass"/></svg>
+      <div><h3>Voyage Ratings</h3>
+      <p>Earn an S-to-F voyage grade with a written review of your run. Browse your voyage log and chase the perfect escape.</p></div>
+    </div></div></div></section>
+<section class="sec" aria-labelledby="h-chap"><div class="wrap"><h2 id="h-chap">Chapter Glimpses</h2><p class="lede">— Ten chapters, ten journeys —</p><div class="chapgrid"><figure class="chap"><div class="plate"><img src="assets/ch1.webp" alt="Chapter 1 illustration" loading="lazy" width="440" height="440"></div><figcaption>Ch. 1 · Shipwreck</figcaption></figure>
+    <figure class="chap"><div class="plate"><img src="assets/ch2.webp" alt="Chapter 2 illustration" loading="lazy" width="440" height="440"></div><figcaption>Ch. 2 · Salvage</figcaption></figure>
+    <figure class="chap"><div class="plate"><img src="assets/ch3.webp" alt="Chapter 3 illustration" loading="lazy" width="440" height="440"></div><figcaption>Ch. 3 · Shelter</figcaption></figure>
+    <figure class="chap"><div class="plate"><img src="assets/ch4.webp" alt="Chapter 4 illustration" loading="lazy" width="440" height="440"></div><figcaption>Ch. 4 · Exploration</figcaption></figure>
+    <figure class="chap"><div class="plate"><img src="assets/ch5.webp" alt="Chapter 5 illustration" loading="lazy" width="440" height="440"></div><figcaption>Ch. 5 · Self-Reliance</figcaption></figure>
+    <figure class="chap"><div class="plate"><img src="assets/ch6.webp" alt="Chapter 6 illustration" loading="lazy" width="440" height="440"></div><figcaption>Ch. 6 · The Far Shore</figcaption></figure>
+    <figure class="chap"><div class="plate"><img src="assets/ch7.webp" alt="Chapter 7 illustration" loading="lazy" width="440" height="440"></div><figcaption>Ch. 7 · The Footprint</figcaption></figure>
+    <figure class="chap"><div class="plate"><img src="assets/ch8.webp" alt="Chapter 8 illustration" loading="lazy" width="440" height="440"></div><figcaption>Ch. 8 · Friday</figcaption></figure>
+    <figure class="chap"><div class="plate"><img src="assets/ch9.webp" alt="Chapter 9 illustration" loading="lazy" width="440" height="440"></div><figcaption>Ch. 9 · Mutiny</figcaption></figure>
+    <figure class="chap"><div class="plate"><img src="assets/ch10.webp" alt="Chapter 10 illustration" loading="lazy" width="440" height="440"></div><figcaption>Ch. 10 · Homecoming</figcaption></figure></div></div></section>
+<section class="sec" aria-labelledby="h-lang"><div class="wrap"><h2 id="h-lang">Available in 13 Languages</h2><p class="lede">— Read your adventure in your own words —</p><div class="langs"><a class="langlink" href="zh-TW/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a class="langlink" href="zh-CN/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><span class="langlink current" lang="en" aria-current="page">English</span><a class="langlink" href="es/" hreflang="es" lang="es">Español</a><a class="langlink" href="pt/" hreflang="pt" lang="pt">Português</a><a class="langlink" href="fr/" hreflang="fr" lang="fr">Français</a><a class="langlink" href="it/" hreflang="it" lang="it">Italiano</a><a class="langlink" href="de/" hreflang="de" lang="de">Deutsch</a><a class="langlink" href="ja/" hreflang="ja" lang="ja">日本語</a><a class="langlink" href="ko/" hreflang="ko" lang="ko">한국어</a><a class="langlink" href="vi/" hreflang="vi" lang="vi">Tiếng Việt</a><a class="langlink" href="id/" hreflang="id" lang="id">Bahasa Indonesia</a><a class="langlink" href="ru/" hreflang="ru" lang="ru">Русский</a></div></div></section>
+<section class="sec" aria-labelledby="h-cta"><div class="wrap"><div class="cta"><h2 id="h-cta">Your island is waiting</h2><p class="lede">Start your adventure and make your first choice.</p><div class="actions center"><a class="btn primary" href="https://robinson-crusoe.austronesia.tw/play/?lang=en" aria-label="Start playing free in your browser"><svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg><span class="btxt"><span class="big">Start playing</span><span class="small">Free in your browser, no download</span></span></a><a class="btn store-btn" data-store="googlePlay" href="https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe" aria-label="Get it on Google Play">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 20.5v-17c0-.59.34-1.11.84-1.35l9.9 9.85-9.9 9.85c-.5-.25-.84-.76-.84-1.35m13.81-5.38L6.05 21.34l8.49-8.49 2.27 2.27m3.35-4.31c.34.27.59.69.59 1.19s-.22.9-.57 1.18l-2.29 1.32-2.5-2.5 2.5-2.5 2.27 1.31M6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z"/></svg>
       <span class="txt"><span class="small">GET IT ON</span><span class="big">Google Play</span></span>
-    </a>
-    <a class="store-btn" href="https://robinson-crusoe.austronesia.tw/play/?lang=en" aria-label="Play free in your browser">
-      <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
-      <span class="txt"><span class="small">No download</span><span class="big">Play in Browser</span></span>
-    </a>
-  </div>
-</section>
-
-<footer>
-  <p>© 2026 Robinson Crusoe: The Castaway&#39;s Journal · <a href="https://robinson-crusoe.austronesia.tw/privacy/">Privacy Policy</a> · <a href="https://x.com/CrusoeCastaway" target="_blank" rel="noopener noreferrer" aria-label="Robinson Crusoe: The Castaway&#39;s Journal on X">X</a></p>
-</footer>
-
+    </a></div></div></div></section>
+</main><footer><p>© 2026 Robinson Crusoe: The Castaway&#39;s Journal</p><p class="flinks"><a href="https://robinson-crusoe.austronesia.tw/privacy/">Privacy Policy</a><a href="https://x.com/CrusoeCastaway" target="_blank" rel="noopener noreferrer" aria-label="Robinson Crusoe: The Castaway&#39;s Journal on X">X</a></p></footer>
 <script>
-document.querySelectorAll('[data-lang-switcher]').forEach(function (select) {
-  select.addEventListener('change', function () {
-    if (this.value) window.location.href = this.value;
-  });
-});
+document.querySelector('[data-lang-switcher]').addEventListener('change', function () { if (this.value) window.location.href = this.value; });
+const strip = document.querySelector('.shots');
+function updateStripFocus() {
+  if (strip.scrollWidth > strip.clientWidth + 1) {
+    strip.tabIndex = 0;
+    strip.setAttribute('role', 'region');
+    strip.setAttribute('aria-label', strip.dataset.scrollLabel);
+  } else {
+    strip.removeAttribute('tabindex');
+    strip.removeAttribute('role');
+    strip.removeAttribute('aria-label');
+  }
+}
+updateStripFocus();
+window.addEventListener('resize', updateStripFocus);
+if ('ResizeObserver' in window) new ResizeObserver(updateStripFocus).observe(strip);
 </script>
-</body>
-</html>
+</body></html>

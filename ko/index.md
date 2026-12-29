@@ -7,13 +7,27 @@ lang: "ko"
 
 # 로빈슨 크루소: 조난자의 일지
 
-한 번에 하나씩 선택하여 섬에서 살아남으세요.
+매 단계 두 가지 선택지로 펼쳐지는 무인도 생존 텍스트 어드벤처
 
-10개의 챕터로 구성된 텍스트 어드벤처 생존 게임입니다. 모든 선택은 일지에 기록됩니다.
+## 무인도 상륙
 
-- [브라우저에서 플레이](https://robinson-crusoe.austronesia.tw/play/?lang=ko)
+거센 파도에 휩쓸려 해변으로 떠밀려 왔다. 온몸이 흠뻑 젖고 기진맥진한 채 따뜻한 모래 위에 누워 있다.
+
+- 해변을 탐색해 물자를 찾는다 — 해안선을 따라 수색하며 난파선에서 떠밀려 온 물건이 있는지 확인한다 (체력 −10)
+- 섬 내륙으로 탐험한다 — 정글 깊숙이 들어가 물과 식량을 찾지만 미지의 위험이 있을 수 있다 (체력 −13)
+
+브라우저에서 무료 · 다운로드 없이
+
+- [표류 시작하기](https://robinson-crusoe.austronesia.tw/play/?lang=ko)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [개인 정보 보호 정책](https://robinson-crusoe.austronesia.tw/ko/privacy/)
+
+## 게임 스크린샷
+
+- 부족한 물자, 모든 선택이 중요해요
+- 재료를 생존 도구로 바꾸세요
+- 10개 챕터, 무인도 이야기
+- 항해를 돌아보고 다음을 준비하세요
 
 ## 게임 특징
 
@@ -50,17 +64,6 @@ lang: "ko"
 - 9장 · 반란
 - 10장 · 귀환
 
-## 플레이 개요
-
-— 읽고, 선택하고, 그 결과를 받아들이세요 —
-
-— 표류 1일차 —
-
-파도는 당신을 낯선 해안으로 내던집니다. 암초 사이에서 폭풍 구름이 모이면 배의 난파선이 시야에 들락날락합니다. 당신은 흠뻑 젖었지만 살아 있습니다.
-
-- 썰물 때 난파선까지 수영하고 물품을 회수하세요 (체력 −20 · 사용 가능한 도구 및 음식)
-- 해안선에서 신선한 물과 음식을 찾아보세요. (체력 −10 · 안정된 길)
-
 ## 13개 언어로 이용 가능
 
 — 자신의 말로 모험을 읽어보세요 —
@@ -81,8 +84,10 @@ lang: "ko"
 
 ## 당신의 섬이 기다리고 있습니다
 
-무료로 다운로드하고 조난자의 일기를 시작해 보세요.
+모험을 시작하고 첫 번째 선택을 해 보세요.
 
-- [브라우저에서 플레이](https://robinson-crusoe.austronesia.tw/play/?lang=ko)
+브라우저에서 무료 · 다운로드 없이
+
+- [표류 시작하기](https://robinson-crusoe.austronesia.tw/play/?lang=ko)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [개인 정보 보호 정책](https://robinson-crusoe.austronesia.tw/ko/privacy/)

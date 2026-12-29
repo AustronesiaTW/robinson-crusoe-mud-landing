@@ -18,8 +18,9 @@
   },
   "hero": {
     "title": "Robinson Crusoe: El diario del náufrago",
-    "tagline": "Sobrevive a la isla, una elección a la vez.",
-    "sub": "Un juego de supervivencia de aventuras de texto en diez capítulos. Cada elección está escrita en tu diario.",
+    "tagline": "Aventura de texto de supervivencia en una isla desierta, con dos opciones por nivel",
+    "stageImageAlt": "Ilustración inicial: un velero encallado en la playa de una isla desierta",
+    "excerpt": "Las olas furiosas te arrojaron a la playa; empapado y exhausto, yaces sobre la arena tibia. Abres los ojos y ves el cielo azul y las palmeras de coco meciéndose.",
     "imageAlt": "Portada de Robinson Crusoe: El diario del náufrago"
   },
   "stores": {
@@ -34,9 +35,9 @@
       "big": "Google Play"
     },
     "web": {
-      "aria": "Juega gratis en tu navegador",
-      "small": "Sin descargas",
-      "big": "Jugar en el navegador"
+      "aria": "Empezar a jugar gratis en tu navegador",
+      "big": "Empezar a jugar",
+      "small": "Gratis en tu navegador, sin descargas"
     }
   },
   "features": {
@@ -78,29 +79,13 @@
       "ch10": "Cap. 10 · Regreso a casa"
     }
   },
-  "playPreview": {
-    "title": "Un vistazo al juego",
-    "lede": "— Lee, elige y afronta las consecuencias —",
-    "day": "— DÍA 1 A LA DERIVA —",
-    "narrative": "Las olas te arrojan a una costa desconocida. Entre los arrecifes, los restos de tu barco aparecen y desaparecen de la vista mientras se acumulan nubes de tormenta. Estás empapado, pero vivo.",
-    "options": {
-      "risky": {
-        "label": "Nadar hasta los restos del naufragio durante la marea baja y recuperar suministros",
-        "cost": "Resistencia −20 · Posibles herramientas y alimentos"
-      },
-      "safe": {
-        "label": "Busca en la costa agua dulce y alimentos",
-        "cost": "Resistencia −10 · El camino firme"
-      }
-    }
-  },
   "languages": {
     "title": "Disponible en 13 idiomas",
     "lede": "— Lee tu aventura con tus propias palabras —"
   },
   "finalCta": {
     "title": "Tu isla te está esperando",
-    "body": "Descárgalo gratis y comienza tu diario de náufrago.",
+    "body": "Empieza tu aventura y toma tu primera decisión.",
     "renderStores": true
   },
   "footer": {
@@ -247,5 +232,27 @@
         ]
       }
     ]
+  },
+  "screenshots": {
+    "title": "Capturas del juego",
+    "regionLabel": "Capturas del juego, desliza hacia los lados",
+    "items": {
+      "night": {
+        "caption": "Recursos limitados. Cada paso cuenta.",
+        "alt": "Captura del juego: la lluvia nocturna, los recursos y dos opciones"
+      },
+      "crafting": {
+        "caption": "Convierte materiales en herramientas",
+        "alt": "Captura del juego: la ventana de fabricación con las herramientas disponibles"
+      },
+      "footprint": {
+        "caption": "Diez capítulos en una isla salvaje",
+        "alt": "Captura del juego: la escena de la huella misteriosa con su grabado"
+      },
+      "logbook": {
+        "caption": "Revisa tu viaje. Prepárate para el próximo.",
+        "alt": "Captura del juego: la bitácora del capitán con estadísticas y partidas anteriores"
+      }
+    }
   }
 }

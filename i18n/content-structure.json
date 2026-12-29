@@ -14,27 +14,73 @@
     }
   ],
   "features": [
-    { "id": "story", "icon": "📖" },
-    { "id": "crafting", "icon": "🎒" },
-    { "id": "events", "icon": "🌊" },
-    { "id": "ratings", "icon": "🏅" }
+    {
+      "id": "story",
+      "icon": "i-book"
+    },
+    {
+      "id": "crafting",
+      "icon": "i-bag"
+    },
+    {
+      "id": "events",
+      "icon": "i-storm"
+    },
+    {
+      "id": "ratings",
+      "icon": "i-compass"
+    }
   ],
   "chapters": [
-    { "id": "ch1", "number": 1, "image": "ch1.webp" },
-    { "id": "ch2", "number": 2, "image": "ch2.webp" },
-    { "id": "ch3", "number": 3, "image": "ch3.webp" },
-    { "id": "ch4", "number": 4, "image": "ch4.webp" },
-    { "id": "ch5", "number": 5, "image": "ch5.webp" },
-    { "id": "ch6", "number": 6, "image": "ch6.webp" },
-    { "id": "ch7", "number": 7, "image": "ch7.webp" },
-    { "id": "ch8", "number": 8, "image": "ch8.webp" },
-    { "id": "ch9", "number": 9, "image": "ch9.webp" },
-    { "id": "ch10", "number": 10, "image": "ch10.webp" }
-  ],
-  "playPreview": {
-    "options": [
-      { "id": "risky", "className": "risky" },
-      { "id": "safe", "className": "safe" }
-    ]
-  }
+    {
+      "id": "ch1",
+      "number": 1,
+      "image": "ch1.webp"
+    },
+    {
+      "id": "ch2",
+      "number": 2,
+      "image": "ch2.webp"
+    },
+    {
+      "id": "ch3",
+      "number": 3,
+      "image": "ch3.webp"
+    },
+    {
+      "id": "ch4",
+      "number": 4,
+      "image": "ch4.webp"
+    },
+    {
+      "id": "ch5",
+      "number": 5,
+      "image": "ch5.webp"
+    },
+    {
+      "id": "ch6",
+      "number": 6,
+      "image": "ch6.webp"
+    },
+    {
+      "id": "ch7",
+      "number": 7,
+      "image": "ch7.webp"
+    },
+    {
+      "id": "ch8",
+      "number": 8,
+      "image": "ch8.webp"
+    },
+    {
+      "id": "ch9",
+      "number": 9,
+      "image": "ch9.webp"
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "image": "ch10.webp"
+    }
+  ]
 }

@@ -7,13 +7,27 @@ lang: "en"
 
 # Robinson Crusoe: The Castaway's Journal
 
-Survive the island, one choice at a time.
+A desert island survival text adventure with two choices per stage
 
-A text adventure survival game across ten chapters. Every choice is written into your journal.
+## Stranded on the Island
 
-- [Play in Browser](https://robinson-crusoe.austronesia.tw/play/?lang=en)
+The raging waves have washed you onto the beach. Soaking wet and utterly exhausted, you lie on the warm sand.
+
+- Search the beach for supplies — Scour the coastline to see if any useful items have drifted ashore from the shipwreck (Stamina −10)
+- Venture inland to explore — Head into the jungle to find water and food, though unknown dangers may lurk (Stamina −13)
+
+Free in your browser, no download
+
+- [Start playing](https://robinson-crusoe.austronesia.tw/play/?lang=en)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Privacy Policy](https://robinson-crusoe.austronesia.tw/privacy/)
+
+## Screenshots
+
+- Limited supplies. Lasting consequences.
+- Turn gathered materials into tools
+- Live a ten-chapter island adventure
+- Review your voyage. Plan your next.
 
 ## Features
 
@@ -50,17 +64,6 @@ Earn an S-to-F voyage grade with a written review of your run. Browse your voyag
 - Ch. 9 · Mutiny
 - Ch. 10 · Homecoming
 
-## A Glimpse of Play
-
-— Read, choose, and live with it —
-
-— DAY 1 ADRIFT —
-
-The waves hurl you onto an unfamiliar shore. Out among the reefs, the wreck of your ship drifts in and out of view as storm clouds gather. You are soaked through — but alive.
-
-- Swim to the wreck at low tide and salvage supplies (Stamina −20 · Possible tools and food)
-- Search the shoreline for fresh water and food (Stamina −10 · The steady path)
-
 ## Available in 13 Languages
 
 — Read your adventure in your own words —
@@ -81,8 +84,10 @@ The waves hurl you onto an unfamiliar shore. Out among the reefs, the wreck of y
 
 ## Your island is waiting
 
-Download for free and begin your castaway's journal.
+Start your adventure and make your first choice.
 
-- [Play in Browser](https://robinson-crusoe.austronesia.tw/play/?lang=en)
+Free in your browser, no download
+
+- [Start playing](https://robinson-crusoe.austronesia.tw/play/?lang=en)
 - [Google Play](https://play.google.com/store/apps/details?id=com.austronesiatw.robinsoncrusoe)
 - [Privacy Policy](https://robinson-crusoe.austronesia.tw/privacy/)
