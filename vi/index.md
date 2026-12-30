@@ -13,8 +13,8 @@ Game phiêu lưu sinh tồn bằng văn bản trên đảo hoang, mỗi màn có
 
 Sóng dữ dội hất bạn lên bãi biển, người ướt sũng, kiệt sức nằm trên lớp cát ấm. Mở mắt ra, bạn thấy bầu trời xanh thẳm và những hàng dừa đung đưa.
 
-- Khám phá bãi biển tìm vật tư — Dọc theo bờ biển tìm kiếm, xem có đồ hữu ích trôi từ xác tàu hay không (Thể lực −10)
-- Tiến vào nội đảo khám phá — Lún sâu vào rừng tìm nước và thức ăn, nhưng có thể gặp nguy hiểm chưa biết (Thể lực −13)
+- Khám phá bãi biển tìm vật tư — Dọc theo bờ biển tìm kiếm, xem có đồ hữu ích trôi từ xác tàu hay không (Sức bền −10)
+- Tiến vào nội đảo khám phá — Lún sâu vào rừng tìm nước và thức ăn, nhưng có thể gặp nguy hiểm chưa biết (Sức bền −13)
 
 Miễn phí trên trình duyệt, không cần tải
 

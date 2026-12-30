@@ -13,8 +13,8 @@ Aventura de sobrevivência em texto em uma ilha deserta, com duas opções por f
 
 Ondas furiosas o arremessam na praia. Encharcado e exausto, você cai sobre a areia morna.
 
-- Explorar a praia em busca de suprimentos — Vasculhe a costa para ver se há itens úteis trazidos pelo naufrágio (Vigor −10)
-- Ir para o interior da ilha — Entre na selva em busca de água e comida, mas talvez encontre perigos (Vigor −13)
+- Explorar a praia em busca de suprimentos — Vasculhe a costa para ver se há itens úteis trazidos pelo naufrágio (Resistência −10)
+- Ir para o interior da ilha — Entre na selva em busca de água e comida, mas talvez encontre perigos (Resistência −13)
 
 Grátis no navegador, sem download
 
